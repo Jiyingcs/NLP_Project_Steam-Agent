@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Steam Agent：启动并在 VS Code 中预览",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "program": "${workspaceFolder}/run.py",
+            "args": ["--no-browser"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "redirectOutput": true,
+            "justMyCode": true,
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            },
+            "serverReadyAction": {
+                "pattern": "(http://127\\.0\\.0\\.1:[0-9]+)",
+                "uriFormat": "%s",
+                "action": "openIntegratedBrowser"
+            }
+        }
+    ]
+}
