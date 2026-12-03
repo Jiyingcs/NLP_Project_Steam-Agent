@@ -1,0 +1,114 @@
+[
+  {
+    "id": "basic_recommendation",
+    "description": "提取预算、中文、单机与探索偏好",
+    "turns": [
+      {"message": "预算150元，需要中文和单机，喜欢探索，不想重复刷资源", "expect": {"fields": {"budget_minor": 15000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "contains": {"preferred_tags": ["探索"], "avoided_tags": ["重复刷资源"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "budget_feedback_preserves_conditions",
+    "description": "修改预算和排除类型时保留已确认条件",
+    "turns": [
+      {"message": "预算150元，需要中文和单机，喜欢探索", "expect": {"fields": {"budget_minor": 15000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "ok"}},
+      {"message": "预算改成100元，不要经营类", "expect": {"fields": {"budget_minor": 10000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "contains": {"excluded_tags": ["经营"], "preferred_tags": ["探索"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "required_genre_after_feedback",
+    "description": "追加塔防要求并重新计算预算",
+    "turns": [
+      {"message": "预算150元，需要中文和单机", "expect": {"fields": {"budget_minor": 15000, "play_mode": "singleplayer"}, "status": "ok"}},
+      {"message": "预算改为120元，需要塔防游戏", "expect": {"fields": {"budget_minor": 12000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "contains": {"required_tags": ["塔防"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "exclude_management",
+    "description": "经营类否定要求作为硬条件生效",
+    "turns": [
+      {"message": "预算150元，需要中文和单机，不要经营类", "expect": {"contains": {"excluded_tags": ["经营"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "negative_pixel_art",
+    "description": "不要像素风不能被解析成喜欢像素风",
+    "turns": [
+      {"message": "预算150元，需要中文，不要像素风", "expect": {"contains": {"excluded_tags": ["像素风"]}, "excludes": {"preferred_tags": ["像素风"], "required_tags": ["像素风"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "clear_budget",
+    "description": "明确取消预算时只清除预算",
+    "turns": [
+      {"message": "预算100元，需要中文和单机", "expect": {"fields": {"budget_minor": 10000}, "status": "ok"}},
+      {"message": "取消预算限制", "expect": {"fields": {"budget_minor": null, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "clear_language",
+    "description": "取消中文要求时保留预算和游玩方式",
+    "turns": [
+      {"message": "预算100元，需要中文和单机", "expect": {"fields": {"required_languages": ["简体中文"]}, "status": "ok"}},
+      {"message": "取消中文要求", "expect": {"fields": {"required_languages": [], "budget_minor": 10000, "play_mode": "singleplayer"}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "windows_platform",
+    "description": "Windows平台作为硬条件过滤",
+    "turns": [
+      {"message": "预算150元，需要中文，在Windows上玩", "expect": {"fields": {"platform": "windows", "required_languages": ["简体中文"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "mac_platform",
+    "description": "Mac平台要求不会默认为Windows",
+    "turns": [
+      {"message": "预算150元，需要中文，在Mac上玩", "expect": {"fields": {"platform": "mac", "required_languages": ["简体中文"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "replace_play_mode",
+    "description": "明确从联机切换为单机并保留其他条件",
+    "turns": [
+      {"message": "预算150元，需要中文和联机", "expect": {"fields": {"play_mode": "multiplayer"}, "status": "ok"}},
+      {"message": "改成单机", "expect": {"fields": {"play_mode": "singleplayer", "budget_minor": 15000, "required_languages": ["简体中文"]}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "ambiguous_preference_clarification",
+    "description": "太肝含义不明时追问，澄清后记录负偏好",
+    "turns": [
+      {"message": "预算150元，需要中文和单机，不要太肝", "expect": {"fields": {"budget_minor": 15000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "clarification"}},
+      {"message": "我是指重复刷资源", "expect": {"contains": {"avoided_tags": ["重复刷资源"]}, "fields": {"budget_minor": 15000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "zero_budget",
+    "description": "零预算保留为零，只允许免费候选或无匹配",
+    "turns": [
+      {"message": "预算0元，需要中文和单机", "expect": {"fields": {"budget_minor": 0, "required_languages": ["简体中文"], "play_mode": "singleplayer"}}}
+    ]
+  },
+  {
+    "id": "decimal_budget",
+    "description": "小数金额转换为整数分",
+    "turns": [
+      {"message": "预算49.90元，需要中文和单机", "expect": {"fields": {"budget_minor": 4990, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "ok"}}
+    ]
+  },
+  {
+    "id": "no_matches_never_relaxes_constraints",
+    "description": "预算不足时返回无匹配，不能静默放宽塔防要求",
+    "turns": [
+      {"message": "预算1元，需要中文和单机，必须是塔防", "expect": {"fields": {"budget_minor": 100, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "contains": {"required_tags": ["塔防"]}, "status": "no_matches"}}
+    ]
+  },
+  {
+    "id": "unrecognized_message",
+    "description": "未知输入触发澄清且不改变已有需求",
+    "turns": [
+      {"message": "预算100元，需要中文和单机", "expect": {"fields": {"budget_minor": 10000}, "status": "ok"}},
+      {"message": "???", "expect": {"fields": {"budget_minor": 10000, "required_languages": ["简体中文"], "play_mode": "singleplayer"}, "status": "clarification"}}
+    ]
+  }
+]
