@@ -1,0 +1,6 @@
+.deps/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+validation/

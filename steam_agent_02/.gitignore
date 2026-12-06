@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.sqlite3
+!data/steam_test100.sqlite3
+data/*.sqlite3-*
+data/*.db
+evaluation/results*.json
+evaluation/latest_results.json
+*.log
+.streamlit/secrets.toml

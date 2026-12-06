@@ -1,0 +1,152 @@
+﻿tag_a,tag_b,cooc,n_a,n_b,pmi,jaccard
+Adventure,Deckbuilder,1,2,2,-0.2877,0.3333
+Adventure,Farming Sim,2,2,3,0.0,0.6667
+Adventure,Indie,1,2,1,0.4055,0.5
+Adventure,Metroidvania,1,2,2,-0.2877,0.3333
+Adventure,Puzzle,1,2,2,-0.2877,0.3333
+Adventure,RPG,1,2,1,0.4055,0.5
+Adventure,Racing,2,2,3,0.0,0.6667
+Adventure,Roguelike,1,2,2,-0.2877,0.3333
+Adventure,Simulation,1,2,2,-0.2877,0.3333
+Adventure,Strategy,1,2,2,-0.2877,0.3333
+Adventure,Visual Novel,2,2,3,0.0,0.6667
+Deckbuilder,Farming Sim,2,2,3,0.0,0.6667
+Deckbuilder,Indie,1,2,1,0.4055,0.5
+Deckbuilder,Metroidvania,2,2,2,0.4055,1.0
+Deckbuilder,Puzzle,2,2,2,0.4055,1.0
+Deckbuilder,RPG,1,2,1,0.4055,0.5
+Deckbuilder,Racing,2,2,3,0.0,0.6667
+Deckbuilder,Roguelike,2,2,2,0.4055,1.0
+Deckbuilder,Simulation,2,2,2,0.4055,1.0
+Deckbuilder,Strategy,2,2,2,0.4055,1.0
+Deckbuilder,Visual Novel,2,2,3,0.0,0.6667
+Farming Sim,Indie,1,3,1,0.0,0.3333
+Farming Sim,Metroidvania,2,3,2,0.0,0.6667
+Farming Sim,Puzzle,2,3,2,0.0,0.6667
+Farming Sim,RPG,1,3,1,0.0,0.3333
+Farming Sim,Racing,3,3,3,0.0,1.0
+Farming Sim,Roguelike,2,3,2,0.0,0.6667
+Farming Sim,Simulation,2,3,2,0.0,0.6667
+Farming Sim,Strategy,2,3,2,0.0,0.6667
+Farming Sim,Visual Novel,3,3,3,0.0,1.0
+Indie,Metroidvania,1,1,2,0.4055,0.5
+Indie,Puzzle,1,1,2,0.4055,0.5
+Indie,RPG,1,1,1,1.0986,1.0
+Indie,Racing,1,1,3,0.0,0.3333
+Indie,Roguelike,1,1,2,0.4055,0.5
+Indie,Simulation,1,1,2,0.4055,0.5
+Indie,Strategy,1,1,2,0.4055,0.5
+Indie,Visual Novel,1,1,3,0.0,0.3333
+Metroidvania,Puzzle,2,2,2,0.4055,1.0
+Metroidvania,RPG,1,2,1,0.4055,0.5
+Metroidvania,Racing,2,2,3,0.0,0.6667
+Metroidvania,Roguelike,2,2,2,0.4055,1.0
+Metroidvania,Simulation,2,2,2,0.4055,1.0
+Metroidvania,Strategy,2,2,2,0.4055,1.0
+Metroidvania,Visual Novel,2,2,3,0.0,0.6667
+Puzzle,RPG,1,2,1,0.4055,0.5
+Puzzle,Racing,2,2,3,0.0,0.6667
+Puzzle,Roguelike,2,2,2,0.4055,1.0
+Puzzle,Simulation,2,2,2,0.4055,1.0
+Puzzle,Strategy,2,2,2,0.4055,1.0
+Puzzle,Visual Novel,2,2,3,0.0,0.6667
+RPG,Racing,1,1,3,0.0,0.3333
+RPG,Roguelike,1,1,2,0.4055,0.5
+RPG,Simulation,1,1,2,0.4055,0.5
+RPG,Strategy,1,1,2,0.4055,0.5
+RPG,Visual Novel,1,1,3,0.0,0.3333
+Racing,Roguelike,2,3,2,0.0,0.6667
+Racing,Simulation,2,3,2,0.0,0.6667
+Racing,Strategy,2,3,2,0.0,0.6667
+Racing,Visual Novel,3,3,3,0.0,1.0
+Roguelike,Simulation,2,2,2,0.4055,1.0
+Roguelike,Strategy,2,2,2,0.4055,1.0
+Roguelike,Visual Novel,2,2,3,0.0,0.6667
+Simulation,Strategy,2,2,2,0.4055,1.0
+Simulation,Visual Novel,2,2,3,0.0,0.6667
+Strategy,Visual Novel,2,2,3,0.0,0.6667
+Adventure,Roguelite,1,2,2,-0.2877,0.3333
+Farming Sim,Roguelite,2,3,2,0.0,0.6667
+Racing,Roguelite,2,3,2,0.0,0.6667
+Roguelite,Visual Novel,2,2,3,0.0,0.6667
+Action,City Builder,1,1,1,1.0986,1.0
+Action,Colony Sim,1,1,1,1.0986,1.0
+Action,Deckbuilder,1,1,2,0.4055,0.5
+Action,Farming Sim,1,1,3,0.0,0.3333
+Action,Metroidvania,1,1,2,0.4055,0.5
+Action,Platformer,1,1,1,1.0986,1.0
+Action,Puzzle,1,1,2,0.4055,0.5
+Action,Racing,1,1,3,0.0,0.3333
+Action,Roguelike,1,1,2,0.4055,0.5
+Action,Roguelite,1,1,2,0.4055,0.5
+Action,Shooter,1,1,1,1.0986,1.0
+Action,Simulation,1,1,2,0.4055,0.5
+Action,Souls-like,1,1,1,1.0986,1.0
+Action,Strategy,1,1,2,0.4055,0.5
+Action,Visual Novel,1,1,3,0.0,0.3333
+City Builder,Colony Sim,1,1,1,1.0986,1.0
+City Builder,Deckbuilder,1,1,2,0.4055,0.5
+City Builder,Farming Sim,1,1,3,0.0,0.3333
+City Builder,Metroidvania,1,1,2,0.4055,0.5
+City Builder,Platformer,1,1,1,1.0986,1.0
+City Builder,Puzzle,1,1,2,0.4055,0.5
+City Builder,Racing,1,1,3,0.0,0.3333
+City Builder,Roguelike,1,1,2,0.4055,0.5
+City Builder,Roguelite,1,1,2,0.4055,0.5
+City Builder,Shooter,1,1,1,1.0986,1.0
+City Builder,Simulation,1,1,2,0.4055,0.5
+City Builder,Souls-like,1,1,1,1.0986,1.0
+City Builder,Strategy,1,1,2,0.4055,0.5
+City Builder,Visual Novel,1,1,3,0.0,0.3333
+Colony Sim,Deckbuilder,1,1,2,0.4055,0.5
+Colony Sim,Farming Sim,1,1,3,0.0,0.3333
+Colony Sim,Metroidvania,1,1,2,0.4055,0.5
+Colony Sim,Platformer,1,1,1,1.0986,1.0
+Colony Sim,Puzzle,1,1,2,0.4055,0.5
+Colony Sim,Racing,1,1,3,0.0,0.3333
+Colony Sim,Roguelike,1,1,2,0.4055,0.5
+Colony Sim,Roguelite,1,1,2,0.4055,0.5
+Colony Sim,Shooter,1,1,1,1.0986,1.0
+Colony Sim,Simulation,1,1,2,0.4055,0.5
+Colony Sim,Souls-like,1,1,1,1.0986,1.0
+Colony Sim,Strategy,1,1,2,0.4055,0.5
+Colony Sim,Visual Novel,1,1,3,0.0,0.3333
+Deckbuilder,Platformer,1,2,1,0.4055,0.5
+Deckbuilder,Roguelite,1,2,2,-0.2877,0.3333
+Deckbuilder,Shooter,1,2,1,0.4055,0.5
+Deckbuilder,Souls-like,1,2,1,0.4055,0.5
+Farming Sim,Platformer,1,3,1,0.0,0.3333
+Farming Sim,Shooter,1,3,1,0.0,0.3333
+Farming Sim,Souls-like,1,3,1,0.0,0.3333
+Metroidvania,Platformer,1,2,1,0.4055,0.5
+Metroidvania,Roguelite,1,2,2,-0.2877,0.3333
+Metroidvania,Shooter,1,2,1,0.4055,0.5
+Metroidvania,Souls-like,1,2,1,0.4055,0.5
+Platformer,Puzzle,1,1,2,0.4055,0.5
+Platformer,Racing,1,1,3,0.0,0.3333
+Platformer,Roguelike,1,1,2,0.4055,0.5
+Platformer,Roguelite,1,1,2,0.4055,0.5
+Platformer,Shooter,1,1,1,1.0986,1.0
+Platformer,Simulation,1,1,2,0.4055,0.5
+Platformer,Souls-like,1,1,1,1.0986,1.0
+Platformer,Strategy,1,1,2,0.4055,0.5
+Platformer,Visual Novel,1,1,3,0.0,0.3333
+Puzzle,Roguelite,1,2,2,-0.2877,0.3333
+Puzzle,Shooter,1,2,1,0.4055,0.5
+Puzzle,Souls-like,1,2,1,0.4055,0.5
+Racing,Shooter,1,3,1,0.0,0.3333
+Racing,Souls-like,1,3,1,0.0,0.3333
+Roguelike,Roguelite,1,2,2,-0.2877,0.3333
+Roguelike,Shooter,1,2,1,0.4055,0.5
+Roguelike,Souls-like,1,2,1,0.4055,0.5
+Roguelite,Shooter,1,2,1,0.4055,0.5
+Roguelite,Simulation,1,2,2,-0.2877,0.3333
+Roguelite,Souls-like,1,2,1,0.4055,0.5
+Roguelite,Strategy,1,2,2,-0.2877,0.3333
+Shooter,Simulation,1,1,2,0.4055,0.5
+Shooter,Souls-like,1,1,1,1.0986,1.0
+Shooter,Strategy,1,1,2,0.4055,0.5
+Shooter,Visual Novel,1,1,3,0.0,0.3333
+Simulation,Souls-like,1,2,1,0.4055,0.5
+Souls-like,Strategy,1,1,2,0.4055,0.5
+Souls-like,Visual Novel,1,1,3,0.0,0.3333

@@ -1,0 +1,857 @@
+[
+  {
+    "path": "steam-rec-data/.gitignore",
+    "bytes": 53,
+    "sha256": "cddda0931ac7681253e29f32adcebc56d6e165fa87b4a86619a04eb34edfe276"
+  },
+  {
+    "path": "steam-rec-data/README.md",
+    "bytes": 11597,
+    "sha256": "4d1f3a76606df634a19b00ea56f20e281459d2632f3e56761e40a884ef3ccf75"
+  },
+  {
+    "path": "steam-rec-data/collect-reviews.ps1",
+    "bytes": 805,
+    "sha256": "1afa50f99574534923d0313190f3e930963d39e749602df656c675dcbe808883"
+  },
+  {
+    "path": "steam-rec-data/collect_reviews.py",
+    "bytes": 7502,
+    "sha256": "9bf31de770ce1583c58e257108887349dfe13437044d909a9321904abea84096"
+  },
+  {
+    "path": "steam-rec-data/pyproject.toml",
+    "bytes": 276,
+    "sha256": "306453ebab05c9d8b99a8b1ebee826aba1579c414558c38ef36e072f5a6bf9fa"
+  },
+  {
+    "path": "steam-rec-data/requirements.txt",
+    "bytes": 41,
+    "sha256": "9048b270165ad6b6017c7817f0319ae04a8bdea1ee083144e68b82fc7448126e"
+  },
+  {
+    "path": "steam-rec-data/run.py",
+    "bytes": 338,
+    "sha256": "a7ed0c5c6c604918ea35537904aae58d6b957fa197f0a91e72946a78ddfbd6ba"
+  },
+  {
+    "path": "steam-rec-data/start.ps1",
+    "bytes": 980,
+    "sha256": "766e29cac893d225fe26e37aa82a148162fc47dd30f7af8d2c2fdeb04f4bbd35"
+  },
+  {
+    "path": "steam-rec-data/uv.lock",
+    "bytes": 190294,
+    "sha256": "8c4a3c4ba692c6f7342e108e99440d4e2e8a6d5e88fbcfb38e530ad0a1e1b950"
+  },
+  {
+    "path": "steam-rec-data/交付说明.md",
+    "bytes": 3731,
+    "sha256": "627ce9a1b55a0e3cc50412fc022282de3262d2b3f157c2f01a36d875e1bdaf00"
+  },
+  {
+    "path": "steam-rec-data/agent/prompt.md",
+    "bytes": 5142,
+    "sha256": "12a95c31b349d4f1e61acc6d824f01dc30605cdfd5429724be014e4fc3f18815"
+  },
+  {
+    "path": "steam-rec-data/agent/tools.py",
+    "bytes": 8514,
+    "sha256": "f2b564e68ee73c2447eb92d5604f8f67cf7ba142a076165eb2e3d705c2482f89"
+  },
+  {
+    "path": "steam-rec-data/config/default.json",
+    "bytes": 1811,
+    "sha256": "999072424378de2267eefa0bbe50472612234158b4a6efcf1f94d63e70dba9e9"
+  },
+  {
+    "path": "steam-rec-data/config/smoke.json",
+    "bytes": 2307,
+    "sha256": "c9f4febdc20d01336f52ad9fb767dda8655c2566b3029b99e3e210aa4699a169"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/game_stats.csv",
+    "bytes": 806,
+    "sha256": "27c1fd1e17967eed80dbc5f8145b84b2d5f03bc492cffe6df5bb839aacadce9b"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/game_stats.parquet",
+    "bytes": 13268,
+    "sha256": "dfbfcb7bbeb101b8a7d8537c8a46d1141e032b2577ee5f0b1c1af0be7587a5f7"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/games.csv",
+    "bytes": 1895,
+    "sha256": "f4230a8dbcfbda8b49ce054a652e5a23137378e76bea44d9e7fd61fe249c387a"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/games.parquet",
+    "bytes": 18554,
+    "sha256": "ab8da7b86bcdbf343e0b761af85d625a2d460e91168a0b0e547d5abe0b289d7e"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/profile_meta.csv",
+    "bytes": 258,
+    "sha256": "cc6d923a962a51dce42ca41e3d32d54c72c3f805a48d5527dbc920bcc625424c"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/profile_meta.parquet",
+    "bytes": 5754,
+    "sha256": "a1b178807fc1ba949b93617f43cbf506f45b7ce13b21e1c3906c568ab7accee0"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/review_snapshot.csv",
+    "bytes": 372,
+    "sha256": "6408a81f6e28026969ff364c6a1647d422a1c9ee551021099173b497227ff4c3"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/review_snapshot.parquet",
+    "bytes": 7311,
+    "sha256": "dfab678dd02d6bb4025d8a9ece38c6ecc2e9e9bac73aaf19f84971d12fd7ee94"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/reviews.csv",
+    "bytes": 56925,
+    "sha256": "ad066e8e7b91a7391e7481cb7e76ec2f89f39655b941ada788f5c9c543a2106e"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/reviews.parquet",
+    "bytes": 29527,
+    "sha256": "9b54b893153aaef2eb499d23b09367893b9a82c4ce87e1146f650d5fb9d7d20a"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/sample_excluded.json",
+    "bytes": 110,
+    "sha256": "415ddae8adf33df37f6b8af2b2b36d868b4d1f4f596667c0cb8d7b578b80ed79"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/sample_list.csv",
+    "bytes": 775,
+    "sha256": "5c95f30376023a9697955d17c7c58d84978e412744e461884c95f01bd9b9e4ae"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/sample_list.parquet",
+    "bytes": 8893,
+    "sha256": "ab1eb40cbc6c707e88b9b5bd5fcc8da96e8c5a9e7afb8efdc6f970a587071bf7"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/sample_quota_check.csv",
+    "bytes": 811,
+    "sha256": "9ee354c1647c1b091982e2f2f9b67309eaebf105b06493c20750f98d6a4daaf4"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_alias.csv",
+    "bytes": 25,
+    "sha256": "5a7e4726ae44b012ba15e3b8dc8415327bc196e62733e1bfdce5d4a69c4e1905"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_alias.parquet",
+    "bytes": 1853,
+    "sha256": "dd04a46def889098d9eca41eb39dea29565475bb1e5e070eb70fc0c566e74c2e"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_cooccur.csv",
+    "bytes": 5799,
+    "sha256": "5e0b52ffa89ff8842559c7e0aca8fb63d69e2e0828ac189d0be10dcbe2b6c783"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_cooccur.parquet",
+    "bytes": 5170,
+    "sha256": "4ed6f97189bc46ad454b324c83e5d45e5c689dc68a09c07ded7c0e6dd96df7b0"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_stats.csv",
+    "bytes": 442,
+    "sha256": "52d9a6a6f5dd67d221197f3e85df8b66e1f14da42082fcb7f54ccd5f341c71de"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/tag_stats.parquet",
+    "bytes": 3155,
+    "sha256": "e5cc8b8212dd18802707e46eff4a2e79f13c790f5b6e26f34f08dbc1f250abb0"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/user_library.csv",
+    "bytes": 169,
+    "sha256": "1458bf44816823f33b3c0176fb7b2b408291c77fa711a77b6759483a6b37aa89"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/user_library.parquet",
+    "bytes": 4415,
+    "sha256": "8e8f52458d22c8e690aaf5a6345ec54f9f422c81b9dae8326e28e56a92fb5cdb"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/user_profile.csv",
+    "bytes": 978,
+    "sha256": "19e6c329eef77e5b6f78b03bf59a709a2c9ce7d402033c02e3bc54fa070b1254"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/user_profile.parquet",
+    "bytes": 5668,
+    "sha256": "e1b268a2b8a4e66cc361ba41e3115a28accafcc785c925f64aa37fc020ac7f4c"
+  },
+  {
+    "path": "steam-rec-data/data/demo-3/数据质量报告.md",
+    "bytes": 7096,
+    "sha256": "da50382b7fb20474687a2db378a9fe506fcad3d51e082c2f502f8a1a83f5300f"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/game_stats.csv",
+    "bytes": 137466,
+    "sha256": "3c1b4344a3ffd1a390b35dc09547008171a4a780290620cf81002c71b518aa32"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/game_stats.parquet",
+    "bytes": 69581,
+    "sha256": "7ce738f0a7d591944c1866971fda00954b342d1700c582d390f2a33cddd878a4"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/games.csv",
+    "bytes": 387525,
+    "sha256": "83f6b1b76d0e3a45b5897f128256e8a1f940579e685dd68f1ce72201cd16a81d"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/games.parquet",
+    "bytes": 103149,
+    "sha256": "eda5b5554fbc6984455f6b9d08a2130dac1b9ce3c9970479daa822f5212549bf"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/profile_meta.csv",
+    "bytes": 199,
+    "sha256": "89412e3e865bc61224edcaf6a7da6da5e90240f8fca956a9f48efa3c8c5a9638"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/profile_meta.parquet",
+    "bytes": 5440,
+    "sha256": "2f76dde031d3628c26efd5e4db2874f14dc7074a9ea089e8514b6896afd7c4a1"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/review_snapshot.csv",
+    "bytes": 55232,
+    "sha256": "8511102f2a50126bfa081ff1d11dbd46229f37d0dfa6b4f37305d96e95c52399"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/review_snapshot.parquet",
+    "bytes": 32199,
+    "sha256": "25dec93356038730ed78b9f9dde92c2dbec30a16609d715d6e014a8fbbf76da3"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/reviews.csv",
+    "bytes": 24149949,
+    "sha256": "29cc0cccb1feaa6ad3151d0d63f1129ff2e11e9c3ae9d1a30b8c4c57f83be483"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/reviews.parquet",
+    "bytes": 5252883,
+    "sha256": "a7468ddeb6b1a5b774eda3c5254607c26e61856189420393f530f02e6d79f0b8"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/sample_excluded.json",
+    "bytes": 313,
+    "sha256": "8a9afbb70dc4be6e212508f6cade3c0d6968670984522395726ede2e761f57e9"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/sample_list.csv",
+    "bytes": 154994,
+    "sha256": "012136a1ef2505ce0fb4efc32686c82a201a13bd11de20303c2e81a90dd18c96"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/sample_list.parquet",
+    "bytes": 45500,
+    "sha256": "45d2077d96280b19c8a15ba04e84c7fba55361d71c811b588fb65bfd65e99ebb"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/sample_quota_check.csv",
+    "bytes": 871,
+    "sha256": "d33094c71f920669c60f9e8ab3e3283990b15a5228579cb50b56445458602d76"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_alias.csv",
+    "bytes": 25,
+    "sha256": "5a7e4726ae44b012ba15e3b8dc8415327bc196e62733e1bfdce5d4a69c4e1905"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_alias.parquet",
+    "bytes": 1853,
+    "sha256": "dd04a46def889098d9eca41eb39dea29565475bb1e5e070eb70fc0c566e74c2e"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_cooccur.csv",
+    "bytes": 8899,
+    "sha256": "c81a19e1a1b0cbea0b47627e6467b2ece7232573385d97443e650b834fae3421"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_cooccur.parquet",
+    "bytes": 8762,
+    "sha256": "913ba3c214c8e61970d6488af0ba7ab1fb747826a14f09e67945d2bf153fcf9b"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_stats.csv",
+    "bytes": 552,
+    "sha256": "53dbdbb245589e8afc800289312da6ddfae7a645a0b8a348d876407463b983b8"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/tag_stats.parquet",
+    "bytes": 3411,
+    "sha256": "1a4e7544d095051372300ecc0ae146a3907c96a081fdfcd605cb0f7bb2fa99f9"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/user_library.csv",
+    "bytes": 16025,
+    "sha256": "15e3d8da5327e8189ddb427bb82054fb1fc15a8ecc70fe801c312ad4f5ae7672"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/user_library.parquet",
+    "bytes": 10581,
+    "sha256": "6ff98003808b41bb905397f86c64095d82eeb73860d0dd6ea606020e1d669468"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/user_profile.csv",
+    "bytes": 1154,
+    "sha256": "4dfc0c8cee23f79b6a0df850e41b244b008697bddba773e90b99ebd6c1a2bc58"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/user_profile.parquet",
+    "bytes": 5944,
+    "sha256": "e5b176e49418f79a0e380f141099d832245cebacb80a5e6898a5a423db23b19d"
+  },
+  {
+    "path": "steam-rec-data/data/demo-800/数据质量报告.md",
+    "bytes": 7406,
+    "sha256": "a2f7a05606aa3ba01d2e6373f0f3360bd3c150fa8b581e0db2e5b5c7f906fcd2"
+  },
+  {
+    "path": "steam-rec-data/data/player-reviews/570-schinese/reviews.csv",
+    "bytes": 35053,
+    "sha256": "aa133e1cbd68e06fd9d901d66f372ba75b3d6c905aacb0bd84913656eb842c43"
+  },
+  {
+    "path": "steam-rec-data/data/player-reviews/570-schinese/reviews.sqlite",
+    "bytes": 110592,
+    "sha256": "5a311b321df83410a37ac8d565472f6bba9be775b46e171717f4ac62c9b9cb7a"
+  },
+  {
+    "path": "steam-rec-data/data/player-reviews/570-schinese/summary.json",
+    "bytes": 418,
+    "sha256": "9f7eea2cdde11f2a1f19cd13488d187a9cda889e92ddf7924e113520776e0672"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/game_stats.csv",
+    "bytes": 127866,
+    "sha256": "5f521039daf488612fdd9a53ea34be6afb90e9dd0584e1a1789973804d0dfe17"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/game_stats.parquet",
+    "bytes": 68917,
+    "sha256": "c4aae4fe88718cb52bafaaa978fcea32a76cf442114e7f2d04766810408a5306"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/games.csv",
+    "bytes": 387525,
+    "sha256": "a48f6a3d7f672ad5804242dfdec743b6bbac4444d375598d1ea0eec38784ddca"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/games.parquet",
+    "bytes": 103149,
+    "sha256": "d6b58e5db8f665aa4e12bf0de4e84147785a1689d017ea077d884d118e0580bc"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/profile_meta.csv",
+    "bytes": 198,
+    "sha256": "ddead75ae7abca9bdbf40668464209710ec4f0faf3969be7a01dccc27e539649"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/profile_meta.parquet",
+    "bytes": 5430,
+    "sha256": "1979d7b904baae84451c3f5e2e9b8995812162555f32cf0244be3ad49847b3bf"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/review_snapshot.csv",
+    "bytes": 55232,
+    "sha256": "27f30120271d76b5fe4d61598d48b7b8ba1843299043e94d4c3bf327a5033619"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/review_snapshot.parquet",
+    "bytes": 32199,
+    "sha256": "3a6c82a47c27aed10ca3011741ad52e7dbb400970ac377bf7e275bba95d1de8a"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/reviews.csv",
+    "bytes": 24149949,
+    "sha256": "864822af1fc10c71500db7b68475136b4efd3b23a0494e2d94d633903f40c341"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/reviews.parquet",
+    "bytes": 5252884,
+    "sha256": "d01dde53b5dac016adff6b1f481a80ad1418920248d6d1fc395c05614017f396"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/sample_excluded.json",
+    "bytes": 313,
+    "sha256": "8a9afbb70dc4be6e212508f6cade3c0d6968670984522395726ede2e761f57e9"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/sample_list.csv",
+    "bytes": 154994,
+    "sha256": "012136a1ef2505ce0fb4efc32686c82a201a13bd11de20303c2e81a90dd18c96"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/sample_list.parquet",
+    "bytes": 45500,
+    "sha256": "a93d9a114f9c01af4ca47cf00fd81c6f10b5094761806fc98591e09efe4e5d8a"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/sample_quota_check.csv",
+    "bytes": 871,
+    "sha256": "d33094c71f920669c60f9e8ab3e3283990b15a5228579cb50b56445458602d76"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_alias.csv",
+    "bytes": 25,
+    "sha256": "5a7e4726ae44b012ba15e3b8dc8415327bc196e62733e1bfdce5d4a69c4e1905"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_alias.parquet",
+    "bytes": 1853,
+    "sha256": "28b47e20ae73da475bdea91fa9dc125dcfe10a285e6affba0baee1dc50c930fb"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_cooccur.csv",
+    "bytes": 8899,
+    "sha256": "c81a19e1a1b0cbea0b47627e6467b2ece7232573385d97443e650b834fae3421"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_cooccur.parquet",
+    "bytes": 8762,
+    "sha256": "8be9a74f671f4b589fad0c3277208df3207394444c513d2100467ffb66c50d1f"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_stats.csv",
+    "bytes": 552,
+    "sha256": "86e9517002c1887b45faa2b0b500dd8c85b833370575d802601486da3a9fe1cd"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/tag_stats.parquet",
+    "bytes": 3420,
+    "sha256": "5673997bddca96bae4bb421b88e1822a63aa56b171c32a0cb4944239987aeea2"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/user_library.csv",
+    "bytes": 16024,
+    "sha256": "6025fd116e8085d491d19fa7c90fb0e0da5ec29d1a15ff2556aa6226446c8fe7"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/user_library.parquet",
+    "bytes": 10582,
+    "sha256": "b8d8698e928343bea520e94cb4f3f82ed41f68502eb5d4750431ddab2674ce09"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/user_profile.csv",
+    "bytes": 1149,
+    "sha256": "263a325cddee7714aed6bc68f5e8602beb97f96e4c9738f3d60436147315bd40"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/user_profile.parquet",
+    "bytes": 5971,
+    "sha256": "2cfe4036eef4bc8c2ef3354082b8211f749c69ca9bde3967fc175c1c9441cc1a"
+  },
+  {
+    "path": "steam-rec-data/data/v0.1/数据质量报告.md",
+    "bytes": 7253,
+    "sha256": "d1a24c934cd0baac13935027824996e3187049e849374a8894b916fcd3b94557"
+  },
+  {
+    "path": "steam-rec-data/docs/数据字典.md",
+    "bytes": 14939,
+    "sha256": "5ab719c3425253ef345f065c6ce460fe6153b89dd51043daa0a2f29aab6856e7"
+  },
+  {
+    "path": "steam-rec-data/docs/运行验证记录.md",
+    "bytes": 4421,
+    "sha256": "c4d186b2c0c4b874267541b167e6e0658b20ab659527f25dfb60e7b3ad835a80"
+  },
+  {
+    "path": "steam-rec-data/scripts/package_release.py",
+    "bytes": 2493,
+    "sha256": "faa66431596c84d731312ef7f604b7c3769238cdebc31f97cfb42c1ea8cd6986"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/__init__.py",
+    "bytes": 69,
+    "sha256": "9f44fc03a12c08ee8d7461413c195ba2334b25b926c7eccedd363e9c6376b3bd"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/build.py",
+    "bytes": 8894,
+    "sha256": "ec62118f3d03dfd90edb8f04aa4c72c12de01ffd3666843d28760c167460bc94"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/clean.py",
+    "bytes": 6598,
+    "sha256": "8109ca6978fbbe5d57b9fde6555742eb2aa7100bd220cb9e608e3a0ca1d69edb"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/config.py",
+    "bytes": 1200,
+    "sha256": "64ed659aca4e31cd9ccba8d29116bf7b86996c0bd1bb9437d468050f56469a27"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/demo.py",
+    "bytes": 6800,
+    "sha256": "db11c77c8869f4d0b053019b1dd2bab1a97f663cbc80cc24eaecbc807e5baf36"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/export.py",
+    "bytes": 2032,
+    "sha256": "ad4ef3ce495a4c0e18fb7a5ad38ce10dccd9667088758d8f3347d67f1d38b2c1"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/http.py",
+    "bytes": 6874,
+    "sha256": "cbba522aed84f8555833d8e2564e0c555d71e22e9d0214e4d20b009b41fb60db"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/library.py",
+    "bytes": 7819,
+    "sha256": "12eef3ebd560e1e66fd2d3ae8d31742c75436d58dfbcbf259ec3f3abb3d13f2f"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/pipeline.py",
+    "bytes": 23171,
+    "sha256": "3f782ca4679bf125367ff7dcaab2a559ac14e33988053df2339969a5ed7b4067"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/profile.py",
+    "bytes": 6652,
+    "sha256": "6f9a7c7978c553bf0fdbac364d7713a128bf1174a8b835959997ef1c37fdfe50"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/report.py",
+    "bytes": 8665,
+    "sha256": "090ec66f1631b6d8cf2ed5b847e3feec1bca9b8cfb556546547a23110e90142d"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/sample.py",
+    "bytes": 8248,
+    "sha256": "dc637da6ad84e00823b261dcaf2b56d909f47e45e3da2f008b2e029e975dccdf"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/schemas.py",
+    "bytes": 7644,
+    "sha256": "b52b17e7a0495068855c617bb6a4608cbaf193d021f8fbdabe78a215d643eded"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/sources.py",
+    "bytes": 11459,
+    "sha256": "e2cd2a3f5dd9ebcec6311e638cd7056553c8220cb7563c0c01092acb05936bef"
+  },
+  {
+    "path": "steam-rec-data/src/steamdata/storepage.py",
+    "bytes": 5058,
+    "sha256": "f666e7b428ceb558e432adf4817438582dc22c3b7ab956cf0dbf88ee78d52553"
+  },
+  {
+    "path": "steam-rec-data/tests/check_artifacts.py",
+    "bytes": 1188,
+    "sha256": "7ad08a2378c0f7ec5966435803b6278d149289e443b9ade97c76da6f51699a33"
+  },
+  {
+    "path": "steam-rec-data/tests/reprocess_smoke.py",
+    "bytes": 1513,
+    "sha256": "ae8bf5823488ec2bd29e7d8b5810bc28ed8c976eb6c4983038862dc5e9ddb64b"
+  },
+  {
+    "path": "steam-rec-data/tests/test_pipeline.py",
+    "bytes": 5850,
+    "sha256": "76628da6463b91bf4f7e276687b5f9572d5bbab93dac0276a697f0daaa6bd994"
+  },
+  {
+    "path": "steam-rec-data/tests/test_review_collector.py",
+    "bytes": 2102,
+    "sha256": "d4930a3191291995986befe75c8c790fcf266b86539fc3d6114f723d31dd686f"
+  },
+  {
+    "path": "steam-rec-data/validation/demo-3.log",
+    "bytes": 9115,
+    "sha256": "064706de703060a50fc5aea42a6211eed530fae9849b2d54f4cc3c16c7311b44"
+  },
+  {
+    "path": "steam-rec-data/validation/demo-800.log",
+    "bytes": 9507,
+    "sha256": "d9d8321b188500aa4a7efd7440d437c37efbc63307a60ac3e3cb331d1c92d84f"
+  },
+  {
+    "path": "steam-rec-data/validation/doctor.log",
+    "bytes": 1610,
+    "sha256": "47a02225851b823a0acba89f0658cac1d6ba9ff1f9a2ccc1ea8717390efa2329"
+  },
+  {
+    "path": "steam-rec-data/validation/live-crawl.log",
+    "bytes": 1076,
+    "sha256": "0723d8e166da5a442e0cf706115f86a017068860b0e31dd888dbfff0bcaf2050"
+  },
+  {
+    "path": "steam-rec-data/validation/live-enrich.log",
+    "bytes": 220,
+    "sha256": "9fa17dcefde05bd93c8e6cc0701abe25a1d37445cec7202e54f48af9b3e3ee69"
+  },
+  {
+    "path": "steam-rec-data/validation/live-export.log",
+    "bytes": 1065,
+    "sha256": "f13b615a2b87804eb78b735825b5f7193fa89102e45ec946b93918445b701a92"
+  },
+  {
+    "path": "steam-rec-data/validation/live-pool.log",
+    "bytes": 243,
+    "sha256": "ed0a6ab480b21b9a517eb96c1965d36e430edeb89ce0e9694cf6306117907f6a"
+  },
+  {
+    "path": "steam-rec-data/validation/live-report.log",
+    "bytes": 5690,
+    "sha256": "ec63bad9065c917946bad6c05c58bb3c0ce360166732108328f95570d72e8df9"
+  },
+  {
+    "path": "steam-rec-data/validation/live-reprocessed.log",
+    "bytes": 5561,
+    "sha256": "62aecb20e436d55395d8d8c50c20213c0147ec77128a467f5a943bddca426912"
+  },
+  {
+    "path": "steam-rec-data/validation/live-sample.log",
+    "bytes": 934,
+    "sha256": "eff85249527b992480c8ffc7ddd04ddd8a18a355aaa36a1c6c75104df602391c"
+  },
+  {
+    "path": "steam-rec-data/validation/tests.log",
+    "bytes": 1887,
+    "sha256": "95358cbc025ea85d6c2b084593eef34be0a4318ed89c4e0a9cfb908f47f69edf"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/candidates.parquet",
+    "bytes": 9720,
+    "sha256": "63e06fb2b27bb0ceae4d12f8ea8bbf0001b10e5041ba7a1d46c526b2c10acfd3"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/pool.parquet",
+    "bytes": 4058,
+    "sha256": "f75a86f3c17af1d0338d4002ff8cf321bf275453e108ae2233f072108016d762"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/state.sqlite",
+    "bytes": 12288,
+    "sha256": "ca5d570519f6aa7c2118d7e06b87338ca782dd79419b66af55186463de4eaea3"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/21/215425bbc73e6cb1ef1dd8a4123227e3eaf9f27c.json",
+    "bytes": 16541,
+    "sha256": "16f17e74ac3ad159e5d4c24135c29cd8137f44204ff13f63023c451443fe986f"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/2a/2a1444b05b586738314270aa8756c1ab149db395.json",
+    "bytes": 46,
+    "sha256": "4cbbb87a10b76203cd7f06fb4d23ef873bf4a68002f76873e4882d0c1349fc89"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/45/4591f020b0c8f1519a461eff7084e9c26d0abb80.json",
+    "bytes": 32810,
+    "sha256": "f31bc93d5a37072f5923781746a07c20772b7a6faf031c6323701f4bfe71772c"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/4f/4f635ff8c3e5915ac75f30bf0581271f5de2a37a.json",
+    "bytes": 239166,
+    "sha256": "aaec1994107524e30ce943b9dd9a6f631487288eeabf3f107cc892e63da62695"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/5b/5b661839592dc68b7a11776c50f3b8bc8d366094.json",
+    "bytes": 29000,
+    "sha256": "083b28ce1320fa0e78389fb085f507bb0959702d681cc46efeca4b0483d0e2b0"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/71/718fe330b4a064a613ea7e576b120c0382ed0210.json",
+    "bytes": 191873,
+    "sha256": "04917eddae558c3ecf931cf4dd036a03d93d8a4177602e20104bfdc4cc561c88"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/78/78a5fd6d03d879fd94f2ee98551dc1a04236388b.json",
+    "bytes": 16891,
+    "sha256": "ebba9edead8601d33199bd70f5c5297bdbdb6463c1abe06864e5aad7adf67fda"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/7f/7f2ddc50a25b4633812a9a51e6024398fdf08f55.json",
+    "bytes": 41421,
+    "sha256": "03a2b65a825b55df25ec253d036e22cce669ce6933ac2dc5233d53e9599da90f"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/86/8656076f0c46e890a23bbaf168e100554c51609a.json",
+    "bytes": 29016,
+    "sha256": "a41810084f8c52e564b9fcc7ee3dbd8338f134fcacb3226c5b31ec3bbc2ad01b"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/8f/8f1e8aef3fa86be687140420d73752b2a0dffe4e.json",
+    "bytes": 28572,
+    "sha256": "4733e17fec97194a880f80f5d8ffe2b044a943b6adda75c9469d11327352658c"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/b8/b86b9d3102367c3788f41792e36b255d685e3c08.json",
+    "bytes": 33310,
+    "sha256": "f03ee07765713619f6fcf14d7f94e5a689d7ee45923890fc33d6956fa776ddb6"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/ce/cec7f515b9355cee64300e5957bb7a09d5ee7789.json",
+    "bytes": 253269,
+    "sha256": "831e92e7b61ecf6a7999dfda1cb2591f0e5e9d312aa6ee7511eacb8e5a3052e6"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/d9/d9107aa8b6d981c7789dfb90f5c3b92ad396398b.json",
+    "bytes": 51,
+    "sha256": "65e813add757fcbe2888df607a68578e28d05b1c35e0f9f876a7693eb983bc3f"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/d9/d9939283b09f782889b76ee2a55fdac66e13df75.json",
+    "bytes": 500556,
+    "sha256": "32eda5576eb13e8e3ebc5f4036f96c842da11741fd346266501d1d1ee6e2fa8a"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/da/da5fa54ee3ad1bd19a640f2001389593481a7643.json",
+    "bytes": 30,
+    "sha256": "305753346945117fb4557dfdc160bbbdbd0bd68a23ab769e9641fdccafc8af73"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/de/de4545cb75859f07a9129eeb2d57aecd1ca930ba.json",
+    "bytes": 24148,
+    "sha256": "8640eb0265cebc4ede9d76fa13b98347700f050d4fa12e813d41e5ae8f9bb4c8"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/df/df63dd047b27506ee919f5f36a3ad09936f628fd.json",
+    "bytes": 30703,
+    "sha256": "0bbf87e34a6a37e25dd2a769d4ac1de85133272ae72c0c79bda6e7965dd19026"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/ef/ef3ccc39959724a19e3c884cc9aba6e02624f0a1.json",
+    "bytes": 14269,
+    "sha256": "3c6001ec57e5b9876a8c170c36a447f7eac0ff5e73805f9f4f963d2b76cb79ed"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/ef/efd914897b84764fc4316ad781e222ec29d6c148.json",
+    "bytes": 17528,
+    "sha256": "aebe2541cbcb08278b9251b98d59526c4dbc9138a34879ad0f3f44333523ea25"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/fe/feaf5d75226333cc81e4c4945428634298243a3b.json",
+    "bytes": 50,
+    "sha256": "b1235119e8a882e8d593e19325ba7f850c39d64e9c881507e571197f252d1792"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/raw/227300.json",
+    "bytes": 2682,
+    "sha256": "43b30ab528387602c4af37c5efc161fce30d5c5df1e9f150b694040bb6132fe1"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/raw/4435490.json",
+    "bytes": 2674,
+    "sha256": "955d0b0ddfd0ed6ea117354ec34dc7514db4f3eb50ccaff11eeb38efd939c73e"
+  },
+  {
+    "path": "steam-rec-data/validation/live-cache/raw/570.json",
+    "bytes": 2454,
+    "sha256": "dba0c80c424ed87cbb58714f077f2bffaa10d4da438654512d3dd67021c07588"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/game_stats.csv",
+    "bytes": 741,
+    "sha256": "cee0615c42a4296fec8373ca392f42cc598cede201a37ef85cd0d66f3da073ae"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/game_stats.parquet",
+    "bytes": 12657,
+    "sha256": "083b4bb664110402b38e80f1d706576a45e22d074f349b3e1cdc09b80b22001b"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/games.csv",
+    "bytes": 3387,
+    "sha256": "67eda3c6026b31993493e4e91fdeaa922197c4624bbbaec496325624ba5b0675"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/games.parquet",
+    "bytes": 21744,
+    "sha256": "7485b574facbd02f62280c7e45c790f035259020edbfb8dd6e564bccd91de5d0"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/review_snapshot.csv",
+    "bytes": 340,
+    "sha256": "95baf6de34879612441756e71299d9a069cf6e1de05e34a236292ed898c22844"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/review_snapshot.parquet",
+    "bytes": 6891,
+    "sha256": "c610e1f41bbf113462be8479a3aced7b3f8786bcefe6b858e207038aade76cca"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/reviews.csv",
+    "bytes": 248,
+    "sha256": "fc7c2eaaa4b9ba62b7d9b523fd740ef4ab53ea46941c526cb36bb09ad330c5f3"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/reviews.parquet",
+    "bytes": 8639,
+    "sha256": "bf3d9b63eec38fc6f2c4b4371643a8c18394b258642bee631e8b77e9c65479b6"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/sample_excluded.json",
+    "bytes": 170,
+    "sha256": "879d011bcdbf66d93ae4d4dec3d7f5ff3b3075575f672d1edbf53d9354b8bd94"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/sample_list.csv",
+    "bytes": 939,
+    "sha256": "8dc12a9a811c0f4fadc7e992e68bebbcc04082e7833f76a851888b4e07584f47"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/sample_list.parquet",
+    "bytes": 9678,
+    "sha256": "2ce41050e02c362c295b32a4513fec653d71458b74d77a8fa9d4351880d928a1"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/sample_quota_check.csv",
+    "bytes": 788,
+    "sha256": "e9aa7f7206390a8bba930bfafc96f412b396e1a439927d1e779b0180bbfd85fa"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_alias.csv",
+    "bytes": 25,
+    "sha256": "5a7e4726ae44b012ba15e3b8dc8415327bc196e62733e1bfdce5d4a69c4e1905"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_alias.parquet",
+    "bytes": 1853,
+    "sha256": "dd04a46def889098d9eca41eb39dea29565475bb1e5e070eb70fc0c566e74c2e"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_cooccur.csv",
+    "bytes": 2471,
+    "sha256": "75388a937933e66a1f943ab8a780fc401140296b3b67172ebdc8f966eb51730f"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_cooccur.parquet",
+    "bytes": 4876,
+    "sha256": "5d418b4db48ae6440790b559412e8b029cc4912210304324fefa2378fcfa5f93"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_stats.csv",
+    "bytes": 482,
+    "sha256": "1ee5b26c0b8bced7c2230c14db7178941378985260c92423165ba4b1f0864c54"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/tag_stats.parquet",
+    "bytes": 3154,
+    "sha256": "d9c8d320053f5be7002a60bb11d57d53ee3a3eaec9e600f604b8fb5233d5f88f"
+  },
+  {
+    "path": "steam-rec-data/validation/live-data/smoke/数据质量报告.md",
+    "bytes": 5559,
+    "sha256": "19e1ad21c79b98aa9dbaca81d5ea2f1a7ef1369d17f3b7310fe48b4121aabb8a"
+  },
+  {
+    "path": "original/steam-rec-data-v0.1.zip",
+    "bytes": 9384096,
+    "sha256": "a95f5a8d5b1eec4f3a5ec0a552f4eaa8503fb75d14b89519b766f907934ff04e"
+  }
+]

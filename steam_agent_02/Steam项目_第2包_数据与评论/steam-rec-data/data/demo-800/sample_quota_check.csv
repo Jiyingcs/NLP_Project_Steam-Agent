@@ -1,0 +1,28 @@
+﻿level,key,planned,actual,share,delta
+bucket,1-9,96,133,0.1663,37
+bucket,10-49,120,123,0.1537,3
+bucket,50-199,144,137,0.1713,-7
+bucket,200-999,160,140,0.175,-20
+bucket,1k-5k,160,124,0.155,-36
+bucket,5k+,120,143,0.1787,23
+tag,Roguelike,30,30,0.47,0
+tag,Roguelite,30,30,0.4913,0
+tag,Deckbuilder,30,30,0.4725,0
+tag,Metroidvania,30,30,0.4625,0
+tag,Souls-like,30,30,0.4575,0
+tag,Colony Sim,30,30,0.465,0
+tag,Farming Sim,30,30,0.455,0
+tag,City Builder,30,30,0.4575,0
+tag,Visual Novel,30,30,0.4675,0
+tag,Tower Defense,30,30,0.4788,0
+tag,Action,30,30,0.48,0
+tag,Adventure,30,30,0.4688,0
+tag,RPG,30,30,0.4838,0
+tag,Strategy,30,30,0.4713,0
+tag,Simulation,30,30,0.47,0
+tag,Indie,30,30,0.4713,0
+tag,Puzzle,30,30,0.4512,0
+tag,Platformer,30,30,0.5,0
+tag,Shooter,30,30,0.4637,0
+tag,Racing,30,30,0.4838,0
+health,long_tail_share(<200 reviews),0,393,0.4913,0

@@ -1,0 +1,801 @@
+﻿appid,name,type,review_count,tag_count,tag_names,is_adult,is_vr,has_schinese,price_cny,genres,unavailable,review_bucket,sample_layer
+100007,Sample Game 100007,game,265,3,Puzzle|Action|RPG,False,False,False,198.0,动作|模拟,False,200-999,fill
+100033,Sample Game 100033,game,2346,0,,False,False,True,0.0,模拟|策略,False,1k-5k,fill
+100101,Sample Game 100101,game,1731,0,,False,False,True,98.0,角色扮演|动作,False,1k-5k,fill
+100109,Sample Game 100109,game,77,3,Colony Sim|Racing|Souls-like,False,False,False,98.0,休闲|角色扮演,False,50-199,fill
+100119,Sample Game 100119,game,11,16,Souls-like|Racing|Simulation|Colony Sim|Shooter|Farming Sim|Roguelike|Platformer|Visual Novel|Action|Strategy|RPG|Deckbuilder|Adventure|City Builder|Roguelite,False,False,True,98.0,动作|策略,False,10-49,fill
+100203,Sample Game 100203,game,2,12,Visual Novel|Roguelite|City Builder|Farming Sim|Indie|Deckbuilder|Platformer|Tower Defense|Souls-like|Metroidvania|Simulation|Racing,False,False,True,48.0,冒险|休闲,False,1-9,tag:City Builder
+100275,Sample Game 100275,game,8372,3,Racing|Indie|Metroidvania,False,False,True,18.0,动作|独立,False,5k+,tag:Racing
+100313,Sample Game 100313,game,13258,16,Metroidvania|Tower Defense|City Builder|Souls-like|Visual Novel|Adventure|Indie|Puzzle|Colony Sim|Roguelike|RPG|Action|Deckbuilder|Farming Sim|Platformer|Strategy,False,False,False,18.0,动作|冒险,False,5k+,tag:Roguelike
+100445,Sample Game 100445,game,36788,5,Simulation|Visual Novel|Adventure|Strategy|Puzzle,False,False,True,198.0,冒险|角色扮演,False,5k+,tag:Simulation
+100457,Sample Game 100457,game,17371,8,City Builder|Adventure|Deckbuilder|Simulation|Metroidvania|Shooter|Platformer|Strategy,False,False,True,48.0,动作|角色扮演,False,5k+,tag:Shooter
+100692,Sample Game 100692,game,349,0,,False,False,True,18.0,独立|模拟,False,200-999,fill
+100812,Sample Game 100812,game,2,8,Indie|Platformer|Farming Sim|Shooter|Strategy|RPG|Puzzle|Action,False,False,False,0.0,独立|模拟,False,1-9,tag:Shooter
+101164,Sample Game 101164,game,722,3,City Builder|Puzzle|Roguelike,False,False,True,98.0,角色扮演|策略,False,200-999,fill
+101187,Sample Game 101187,game,15847,16,Deckbuilder|Indie|Colony Sim|Simulation|Souls-like|Puzzle|Shooter|RPG|City Builder|Action|Adventure|Racing|Platformer|Roguelike|Tower Defense|Strategy,False,False,True,18.0,策略|模拟,False,5k+,fill
+101337,Sample Game 101337,game,827,5,Deckbuilder|Adventure|Farming Sim|Metroidvania|City Builder,False,False,True,48.0,冒险|策略,False,200-999,fill
+101450,Sample Game 101450,game,43,16,Shooter|Platformer|Roguelike|Puzzle|City Builder|Deckbuilder|Racing|RPG|Tower Defense|Souls-like|Colony Sim|Roguelite|Indie|Action|Strategy|Visual Novel,False,False,True,198.0,策略|模拟,False,10-49,fill
+101497,Sample Game 101497,game,1000,16,Action|Colony Sim|Roguelike|Indie|Farming Sim|City Builder|Simulation|Deckbuilder|Puzzle|Souls-like|Roguelite|Shooter|Platformer|RPG|Adventure|Strategy,False,False,True,198.0,冒险|独立,False,1k-5k,fill
+101550,Sample Game 101550,game,8,16,Indie|Roguelite|Simulation|Strategy|Roguelike|Metroidvania|Colony Sim|Souls-like|RPG|City Builder|Tower Defense|Shooter|Platformer|Action|Racing|Puzzle,False,False,False,18.0,休闲|动作,False,1-9,tag:RPG
+101552,Sample Game 101552,game,8464,12,Farming Sim|Visual Novel|Roguelike|Racing|Strategy|Roguelite|Tower Defense|Colony Sim|Shooter|Deckbuilder|City Builder|Platformer,False,False,False,0.0,策略|冒险,False,5k+,tag:Platformer
+101588,Sample Game 101588,game,7,3,Roguelite|Souls-like|Racing,False,False,True,18.0,策略|休闲,False,1-9,fill
+101641,Sample Game 101641,game,1,3,RPG|Tower Defense|Adventure,False,False,False,98.0,独立|休闲,False,1-9,fill
+101642,Sample Game 101642,game,1504,5,Puzzle|Action|Roguelite|Adventure|Deckbuilder,False,False,True,0.0,模拟|策略,False,1k-5k,fill
+101704,Sample Game 101704,game,2277,0,,False,False,True,98.0,冒险|角色扮演,False,1k-5k,fill
+101731,Sample Game 101731,game,174,12,Roguelike|Indie|Strategy|Roguelite|Action|Racing|Souls-like|Adventure|City Builder|RPG|Puzzle|Shooter,False,False,False,18.0,冒险|模拟,False,50-199,fill
+101841,Sample Game 101841,game,588,8,Action|Colony Sim|Deckbuilder|Shooter|Souls-like|Visual Novel|Adventure|Puzzle,False,False,False,198.0,独立|冒险,False,200-999,fill
+101898,Sample Game 101898,game,1724,0,,False,False,True,98.0,策略|独立,False,1k-5k,fill
+102060,Sample Game 102060,game,1994,12,Racing|City Builder|Strategy|Metroidvania|Roguelike|Simulation|Roguelite|Deckbuilder|Visual Novel|RPG|Platformer|Farming Sim,False,False,True,48.0,角色扮演|独立,False,1k-5k,fill
+102073,Sample Game 102073,game,2510,12,Indie|Adventure|RPG|Visual Novel|City Builder|Racing|Deckbuilder|Metroidvania|Colony Sim|Souls-like|Roguelite|Simulation,False,False,True,0.0,策略|模拟,False,1k-5k,fill
+102116,Sample Game 102116,game,280,12,Visual Novel|Metroidvania|Indie|Roguelike|Tower Defense|Puzzle|Roguelite|Platformer|Souls-like|City Builder|Action|Racing,False,False,True,0.0,角色扮演|冒险,False,200-999,fill
+102240,Sample Game 102240,game,6,3,Puzzle|Colony Sim|RPG,False,False,True,18.0,独立|休闲,False,1-9,fill
+102259,Sample Game 102259,game,5692,16,Deckbuilder|Platformer|Indie|City Builder|Action|Roguelite|Roguelike|Racing|Tower Defense|Metroidvania|Shooter|Souls-like|Farming Sim|Strategy|Simulation|Visual Novel,False,False,True,18.0,休闲|模拟,False,5k+,tag:Indie
+102295,Sample Game 102295,game,33948,0,,False,False,True,98.0,角色扮演|休闲,False,5k+,fill
+102419,Sample Game 102419,game,6080,12,City Builder|Racing|Farming Sim|Adventure|Roguelike|Colony Sim|Simulation|Souls-like|RPG|Shooter|Metroidvania|Indie,False,False,False,0.0,模拟|休闲,False,5k+,fill
+102449,Sample Game 102449,game,42659,12,Racing|Deckbuilder|Roguelite|Farming Sim|Puzzle|Visual Novel|Metroidvania|Strategy|Tower Defense|Indie|RPG|Adventure,False,False,True,48.0,策略|冒险,False,5k+,tag:Metroidvania
+102479,Sample Game 102479,game,198944,16,Action|Deckbuilder|RPG|Racing|Colony Sim|Strategy|Platformer|Roguelite|Shooter|City Builder|Metroidvania|Tower Defense|Adventure|Roguelike|Simulation|Puzzle,False,False,True,48.0,策略|角色扮演,False,5k+,tag:Roguelite
+102554,Sample Game 102554,game,3,16,Deckbuilder|Simulation|Indie|Metroidvania|Colony Sim|Puzzle|Roguelike|Shooter|Action|Tower Defense|Racing|City Builder|Roguelite|Farming Sim|Visual Novel|Souls-like,False,False,True,48.0,独立|角色扮演,False,1-9,fill
+102642,Sample Game 102642,game,100444,5,Metroidvania|Adventure|RPG|Deckbuilder|Colony Sim,False,False,True,48.0,角色扮演|动作,False,5k+,tag:RPG
+102697,Sample Game 102697,game,73052,16,Farming Sim|Metroidvania|Puzzle|Strategy|Platformer|Tower Defense|Roguelike|Deckbuilder|Colony Sim|Indie|Racing|Visual Novel|Simulation|RPG|Shooter|Roguelite,False,False,False,198.0,独立|策略,False,5k+,tag:Deckbuilder
+102750,Sample Game 102750,game,68101,16,Deckbuilder|Puzzle|Indie|Strategy|Platformer|City Builder|Shooter|Metroidvania|Farming Sim|Colony Sim|Roguelike|Visual Novel|Racing|Action|RPG|Tower Defense,False,False,True,0.0,动作|模拟,False,5k+,tag:Action
+102761,Sample Game 102761,game,299,3,Farming Sim|Tower Defense|Action,False,False,False,98.0,休闲|独立,False,200-999,fill
+102762,Sample Game 102762,game,22,0,,False,False,True,198.0,休闲|策略,False,10-49,fill
+102874,Sample Game 102874,game,4,8,Puzzle|Racing|City Builder|Indie|RPG|Farming Sim|Deckbuilder|Roguelite,False,False,False,198.0,冒险|休闲,False,1-9,tag:City Builder
+102916,Sample Game 102916,game,980,8,City Builder|Roguelike|Strategy|Farming Sim|Visual Novel|RPG|Adventure|Deckbuilder,False,False,True,198.0,角色扮演|模拟,False,200-999,fill
+102990,Sample Game 102990,game,52760,3,Indie|Simulation|Visual Novel,False,False,False,18.0,休闲|角色扮演,False,5k+,tag:Simulation
+103277,Sample Game 103277,game,280,16,Racing|Visual Novel|Deckbuilder|Puzzle|Metroidvania|Platformer|Adventure|RPG|Colony Sim|Shooter|City Builder|Roguelike|Tower Defense|Simulation|Farming Sim|Indie,False,False,False,18.0,冒险|独立,False,200-999,fill
+103369,Sample Game 103369,game,24956,12,Deckbuilder|RPG|City Builder|Indie|Action|Visual Novel|Colony Sim|Platformer|Simulation|Tower Defense|Farming Sim|Racing,False,False,False,0.0,冒险|策略,False,5k+,tag:Indie
+103430,Sample Game 103430,game,122251,3,Platformer|Colony Sim|Puzzle,False,False,False,48.0,冒险|模拟,False,5k+,tag:Puzzle
+103435,Sample Game 103435,game,125,3,Indie|Metroidvania|Puzzle,False,False,True,198.0,独立|休闲,False,50-199,fill
+103590,Sample Game 103590,game,99118,3,Adventure|Indie|Roguelite,False,False,False,48.0,模拟|动作,False,5k+,tag:Roguelite
+103663,Sample Game 103663,game,69,5,Strategy|RPG|Deckbuilder|Adventure|Action,False,False,True,48.0,休闲|冒险,False,50-199,fill
+103676,Sample Game 103676,game,60418,8,Strategy|Shooter|Action|Adventure|City Builder|Farming Sim|Deckbuilder|Metroidvania,False,False,True,198.0,策略|休闲,False,5k+,tag:Deckbuilder
+103700,Sample Game 103700,game,14,16,Racing|Deckbuilder|Puzzle|Simulation|Shooter|Metroidvania|Strategy|Souls-like|Tower Defense|Roguelike|Indie|RPG|Roguelite|Colony Sim|Visual Novel|Platformer,False,False,False,48.0,休闲|冒险,False,10-49,tag:Deckbuilder
+103724,Sample Game 103724,game,17,12,Roguelite|Roguelike|Farming Sim|Colony Sim|Indie|Metroidvania|Tower Defense|Racing|Visual Novel|City Builder|Simulation|Adventure,False,False,False,48.0,角色扮演|休闲,False,10-49,tag:City Builder
+103760,Sample Game 103760,game,1,3,Simulation|Strategy|Deckbuilder,False,False,True,98.0,策略|模拟,False,1-9,fill
+103856,Sample Game 103856,game,1,16,Deckbuilder|Action|Puzzle|Roguelike|Roguelite|Souls-like|Indie|Visual Novel|Strategy|Colony Sim|Shooter|Metroidvania|City Builder|Simulation|Farming Sim|Platformer,False,False,True,0.0,策略|独立,False,1-9,fill
+104087,Sample Game 104087,game,3319,3,RPG|Adventure|Strategy,False,False,False,48.0,休闲|角色扮演,False,1k-5k,fill
+104170,Sample Game 104170,game,4066,8,Racing|Metroidvania|Shooter|Simulation|Platformer|Colony Sim|Puzzle|Visual Novel,False,False,True,48.0,模拟|休闲,False,1k-5k,tag:Visual Novel
+104277,Sample Game 104277,game,115,5,Colony Sim|Visual Novel|Roguelike|City Builder|Action,False,False,False,0.0,休闲|动作,False,50-199,fill
+104347,Sample Game 104347,game,1121,0,,False,False,True,0.0,策略|模拟,False,1k-5k,fill
+104371,Sample Game 104371,game,5514,16,Roguelike|Indie|Action|Roguelite|Simulation|Colony Sim|Adventure|Strategy|Shooter|Tower Defense|RPG|Visual Novel|Racing|Metroidvania|Souls-like|Platformer,False,False,True,0.0,策略|冒险,False,5k+,fill
+104389,Sample Game 104389,game,191,12,Shooter|RPG|City Builder|Tower Defense|Colony Sim|Souls-like|Adventure|Racing|Metroidvania|Roguelike|Deckbuilder|Action,False,False,False,198.0,冒险|独立,False,50-199,fill
+104395,Sample Game 104395,game,3,16,Roguelike|Tower Defense|Colony Sim|Strategy|Action|Racing|Indie|Adventure|Deckbuilder|Souls-like|Simulation|Shooter|City Builder|Visual Novel|Platformer|RPG,False,False,True,48.0,冒险|策略,False,1-9,tag:RPG
+104452,Sample Game 104452,game,28,16,Metroidvania|Farming Sim|Indie|Action|Platformer|Strategy|Visual Novel|Simulation|Tower Defense|Deckbuilder|Roguelite|Racing|City Builder|Colony Sim|Roguelike|Souls-like,False,False,True,18.0,冒险|角色扮演,False,10-49,tag:Farming Sim
+104481,Sample Game 104481,game,22,5,Action|Colony Sim|Farming Sim|Deckbuilder|Souls-like,False,False,True,48.0,策略|冒险,False,10-49,tag:Action
+104540,Sample Game 104540,game,112,5,Adventure|Tower Defense|Action|Puzzle|Colony Sim,False,False,False,0.0,策略|独立,False,50-199,fill
+104560,Sample Game 104560,game,16139,16,RPG|Souls-like|Adventure|Roguelike|Shooter|Visual Novel|Action|Racing|Indie|Farming Sim|Roguelite|Colony Sim|Tower Defense|Metroidvania|Deckbuilder|Strategy,False,False,True,48.0,角色扮演|独立,False,5k+,fill
+104803,Sample Game 104803,game,1315,8,Metroidvania|Souls-like|Simulation|RPG|Puzzle|Strategy|Action|Colony Sim,False,False,False,98.0,角色扮演|冒险,False,1k-5k,tag:RPG
+104854,Sample Game 104854,game,21,16,Simulation|Farming Sim|Indie|Metroidvania|Adventure|Roguelite|Tower Defense|Deckbuilder|RPG|Racing|Colony Sim|Action|Visual Novel|Platformer|City Builder|Roguelike,False,False,False,98.0,动作|策略,False,10-49,tag:Colony Sim
+104909,Sample Game 104909,game,418,0,,False,False,True,0.0,模拟|休闲,False,200-999,fill
+105194,Sample Game 105194,game,1731,8,Souls-like|Tower Defense|Puzzle|Strategy|Racing|Shooter|Deckbuilder|Simulation,False,False,True,18.0,休闲|角色扮演,False,1k-5k,tag:Simulation
+105234,Sample Game 105234,game,119592,16,Farming Sim|Indie|Shooter|Deckbuilder|Roguelite|Strategy|RPG|Racing|Action|City Builder|Souls-like|Platformer|Simulation|Roguelike|Visual Novel|Tower Defense,False,False,True,18.0,冒险|休闲,False,5k+,fill
+105436,Sample Game 105436,game,41,16,Visual Novel|Metroidvania|Deckbuilder|Shooter|Indie|RPG|Platformer|Farming Sim|Roguelike|Colony Sim|Adventure|Puzzle|Racing|Action|Simulation|Roguelite,False,False,True,98.0,动作|角色扮演,False,10-49,tag:Deckbuilder
+105439,Sample Game 105439,game,55,16,Strategy|Puzzle|Platformer|Simulation|Roguelite|Souls-like|Deckbuilder|Colony Sim|Visual Novel|Shooter|Farming Sim|RPG|Action|Adventure|City Builder|Roguelike,False,False,True,198.0,冒险|休闲,False,50-199,fill
+105484,Sample Game 105484,game,9947,12,Indie|Simulation|City Builder|Roguelike|Adventure|Metroidvania|Colony Sim|Racing|Platformer|Action|Roguelite|Farming Sim,False,False,True,18.0,策略|模拟,False,5k+,fill
+105506,Sample Game 105506,game,27,12,RPG|Strategy|Platformer|Roguelike|Metroidvania|Adventure|Shooter|Souls-like|Racing|Puzzle|Deckbuilder|Indie,False,False,True,198.0,策略|动作,False,10-49,tag:Adventure
+105627,Sample Game 105627,game,59,3,Tower Defense|Indie|Shooter,False,False,True,18.0,冒险|角色扮演,False,50-199,fill
+105628,Sample Game 105628,game,37968,12,Farming Sim|Roguelite|Roguelike|Visual Novel|Adventure|Puzzle|Strategy|Tower Defense|City Builder|Platformer|Simulation|Colony Sim,False,False,True,198.0,策略|休闲,False,5k+,fill
+105636,Sample Game 105636,game,6,12,Racing|Deckbuilder|Tower Defense|Platformer|Simulation|City Builder|Shooter|Adventure|Souls-like|Visual Novel|Action|Roguelite,False,False,True,0.0,冒险|休闲,False,1-9,tag:City Builder
+105694,Sample Game 105694,game,2,5,Deckbuilder|Visual Novel|Metroidvania|Action|Tower Defense,False,False,True,198.0,动作|角色扮演,False,1-9,tag:Deckbuilder
+105802,Sample Game 105802,game,3,16,Tower Defense|Platformer|City Builder|Action|Roguelite|Indie|Souls-like|Shooter|Farming Sim|Visual Novel|Colony Sim|Metroidvania|Roguelike|RPG|Adventure|Racing,False,False,True,18.0,模拟|策略,False,1-9,tag:Farming Sim
+105830,Sample Game 105830,game,1889,12,Tower Defense|Strategy|Platformer|Metroidvania|Roguelike|Shooter|RPG|Deckbuilder|City Builder|Souls-like|Visual Novel|Racing,False,False,False,98.0,休闲|独立,False,1k-5k,tag:Deckbuilder
+105948,Sample Game 105948,game,31,16,Strategy|Souls-like|Adventure|City Builder|Roguelike|Simulation|Action|Deckbuilder|Puzzle|RPG|Roguelite|Racing|Tower Defense|Farming Sim|Indie|Platformer,False,False,True,48.0,动作|独立,False,10-49,tag:Roguelike
+106054,Sample Game 106054,game,15,5,Colony Sim|Simulation|RPG|City Builder|Action,False,False,False,48.0,策略|冒险,False,10-49,tag:Action
+106207,Sample Game 106207,game,4027,16,City Builder|Roguelite|Adventure|Souls-like|Platformer|Farming Sim|Indie|Puzzle|RPG|Visual Novel|Action|Deckbuilder|Shooter|Roguelike|Simulation|Strategy,False,False,False,0.0,休闲|策略,False,1k-5k,tag:Visual Novel
+106458,Sample Game 106458,game,2,8,Racing|Shooter|Strategy|Colony Sim|Indie|Puzzle|City Builder|Action,False,False,True,48.0,独立|冒险,False,1-9,tag:Indie
+106541,Sample Game 106541,game,127,12,Indie|Strategy|Platformer|Action|Farming Sim|Colony Sim|Roguelike|Deckbuilder|Souls-like|Metroidvania|RPG|Racing,False,False,False,48.0,休闲|策略,False,50-199,tag:RPG
+106619,Sample Game 106619,game,562,8,Strategy|Action|Puzzle|Simulation|Colony Sim|Farming Sim|RPG|Adventure,False,False,False,48.0,策略|模拟,False,200-999,tag:Simulation
+106685,Sample Game 106685,game,32,3,Puzzle|Farming Sim|RPG,False,False,True,18.0,冒险|模拟,False,10-49,tag:RPG
+106696,Sample Game 106696,game,22,8,Indie|Roguelite|Action|Strategy|Racing|Puzzle|Metroidvania|Adventure,False,False,True,98.0,动作|策略,False,10-49,tag:Puzzle
+106760,Sample Game 106760,game,2670,16,RPG|Puzzle|Metroidvania|Shooter|Roguelike|Platformer|Adventure|Indie|Visual Novel|Colony Sim|Tower Defense|Simulation|Roguelite|Action|Strategy|Farming Sim,False,False,True,18.0,策略|动作,False,1k-5k,tag:Action
+106809,Sample Game 106809,game,2263,8,Action|Strategy|Racing|Metroidvania|Indie|Simulation|Farming Sim|Shooter,False,False,True,48.0,休闲|冒险,False,1k-5k,tag:Simulation
+106856,Sample Game 106856,game,69,12,Action|Adventure|Souls-like|Platformer|Metroidvania|Indie|Tower Defense|Deckbuilder|Visual Novel|Roguelite|Simulation|Racing,False,False,False,98.0,角色扮演|冒险,False,50-199,tag:Action
+106875,Sample Game 106875,game,124,3,Roguelike|City Builder|Simulation,False,False,True,18.0,冒险|策略,False,50-199,tag:City Builder
+107038,Sample Game 107038,game,1374,3,Souls-like|Roguelite|Roguelike,False,False,False,0.0,独立|角色扮演,False,1k-5k,tag:Roguelike
+107075,Sample Game 107075,game,4,16,Adventure|Action|Colony Sim|Shooter|Roguelite|Souls-like|Racing|Indie|Farming Sim|Metroidvania|Platformer|Roguelike|City Builder|Deckbuilder|Strategy|Visual Novel,False,False,True,98.0,动作|角色扮演,False,1-9,tag:Roguelite
+107107,Sample Game 107107,game,1,16,City Builder|Souls-like|Platformer|Racing|Deckbuilder|Action|Farming Sim|Roguelike|Simulation|RPG|Visual Novel|Tower Defense|Indie|Colony Sim|Shooter|Strategy,False,False,True,98.0,动作|冒险,False,1-9,tag:Souls-like
+107371,Sample Game 107371,game,10,8,Souls-like|Puzzle|Visual Novel|Racing|City Builder|Platformer|Indie|Adventure,False,False,True,98.0,动作|模拟,False,10-49,tag:Visual Novel
+107413,Sample Game 107413,game,25,5,Deckbuilder|Action|Racing|Strategy|Platformer,False,False,True,0.0,模拟|角色扮演,False,10-49,fill
+107520,Sample Game 107520,game,31,12,Racing|Colony Sim|Roguelike|Indie|RPG|Strategy|Shooter|Souls-like|Roguelite|Action|Simulation|Metroidvania,False,False,True,98.0,冒险|角色扮演,False,10-49,tag:Colony Sim
+107633,Sample Game 107633,game,93,16,Farming Sim|Indie|Platformer|Colony Sim|Deckbuilder|Roguelike|Action|Visual Novel|Roguelite|Shooter|Adventure|Metroidvania|Puzzle|Simulation|City Builder|Souls-like,False,False,True,48.0,休闲|冒险,False,50-199,tag:Roguelite
+107652,Sample Game 107652,game,78312,12,Indie|Action|Metroidvania|Souls-like|Visual Novel|Shooter|RPG|Farming Sim|Colony Sim|Tower Defense|Puzzle|Simulation,False,False,True,98.0,动作|独立,False,5k+,fill
+107705,Sample Game 107705,game,4180,0,,False,False,True,48.0,角色扮演|独立,False,1k-5k,fill
+107732,Sample Game 107732,game,2,12,Colony Sim|Puzzle|Deckbuilder|Racing|Visual Novel|Action|Platformer|RPG|Souls-like|City Builder|Adventure|Farming Sim,False,False,True,98.0,冒险|策略,False,1-9,tag:Visual Novel
+107808,Sample Game 107808,game,598,16,Simulation|Colony Sim|Roguelike|Action|Tower Defense|Visual Novel|Farming Sim|Puzzle|Shooter|RPG|Indie|Platformer|Souls-like|Roguelite|Metroidvania|Strategy,False,False,True,18.0,独立|冒险,False,200-999,tag:Platformer
+107950,Sample Game 107950,game,2,8,Roguelite|Puzzle|City Builder|RPG|Visual Novel|Action|Tower Defense|Roguelike,False,False,True,48.0,独立|休闲,False,1-9,tag:Roguelite
+107962,Sample Game 107962,game,3431,12,Deckbuilder|Platformer|Shooter|Racing|Action|RPG|Metroidvania|Farming Sim|Visual Novel|Adventure|Puzzle|Souls-like,False,False,False,0.0,角色扮演|动作,False,1k-5k,tag:Deckbuilder
+107963,Sample Game 107963,game,59,12,Roguelite|Tower Defense|Colony Sim|Roguelike|Souls-like|Deckbuilder|Shooter|Adventure|Action|Indie|Visual Novel|RPG,False,False,True,198.0,角色扮演|模拟,False,50-199,tag:Roguelike
+108074,Sample Game 108074,game,14872,3,Souls-like|Strategy|Roguelike,False,False,False,48.0,休闲|策略,False,5k+,fill
+108242,Sample Game 108242,game,1,16,City Builder|Strategy|Roguelike|Shooter|Tower Defense|Roguelite|Action|Platformer|Indie|Puzzle|Colony Sim|Souls-like|Simulation|Metroidvania|Visual Novel|RPG,False,False,False,98.0,冒险|策略,False,1-9,tag:Simulation
+108398,Sample Game 108398,game,79,5,Farming Sim|Indie|Racing|Adventure|Platformer,False,False,True,18.0,动作|模拟,False,50-199,tag:Indie
+108463,Sample Game 108463,game,6,3,Action|Puzzle|Shooter,False,False,False,0.0,策略|独立,False,1-9,tag:Shooter
+108564,Sample Game 108564,game,1290,16,Puzzle|Roguelite|Platformer|City Builder|Simulation|Deckbuilder|Colony Sim|Racing|Roguelike|Visual Novel|Indie|Souls-like|Tower Defense|Farming Sim|RPG|Adventure,False,False,True,98.0,休闲|动作,False,1k-5k,tag:Souls-like
+108573,Sample Game 108573,game,10,8,Puzzle|Simulation|Shooter|Adventure|Farming Sim|Tower Defense|Visual Novel|Indie,False,False,True,18.0,角色扮演|模拟,False,10-49,tag:Adventure
+108606,Sample Game 108606,game,5540,16,Shooter|Metroidvania|Tower Defense|Strategy|Visual Novel|Souls-like|Deckbuilder|City Builder|Action|Roguelike|Colony Sim|RPG|Roguelite|Puzzle|Simulation|Indie,False,False,True,98.0,角色扮演|冒险,False,5k+,tag:RPG
+108623,Sample Game 108623,game,358,12,Action|Metroidvania|RPG|City Builder|Roguelite|Simulation|Farming Sim|Racing|Indie|Visual Novel|Tower Defense|Souls-like,False,False,False,0.0,模拟|角色扮演,False,200-999,tag:Simulation
+108654,Sample Game 108654,game,83,16,City Builder|RPG|Indie|Deckbuilder|Tower Defense|Colony Sim|Action|Metroidvania|Platformer|Farming Sim|Strategy|Visual Novel|Adventure|Racing|Roguelite|Roguelike,False,False,False,0.0,休闲|动作,False,50-199,tag:Action
+108830,Sample Game 108830,game,1,16,Simulation|Shooter|Tower Defense|Puzzle|RPG|Visual Novel|Souls-like|Adventure|Indie|Strategy|Deckbuilder|Colony Sim|Roguelite|Roguelike|Platformer|Racing,False,False,True,18.0,策略|动作,False,1-9,tag:Colony Sim
+108842,Sample Game 108842,game,135,16,Racing|Adventure|Puzzle|Souls-like|Simulation|RPG|Roguelite|Platformer|Farming Sim|City Builder|Indie|Roguelike|Shooter|Strategy|Colony Sim|Visual Novel,False,False,True,0.0,角色扮演|冒险,False,50-199,tag:Roguelite
+108866,Sample Game 108866,game,151,8,Tower Defense|Simulation|Strategy|Visual Novel|Deckbuilder|City Builder|Colony Sim|Roguelite,False,False,True,18.0,角色扮演|策略,False,50-199,tag:Visual Novel
+108896,Sample Game 108896,game,66,8,Souls-like|City Builder|Puzzle|Roguelite|Simulation|Roguelike|Strategy|Farming Sim,False,False,False,198.0,策略|模拟,False,50-199,tag:Strategy
+108993,Sample Game 108993,game,740,16,RPG|Racing|Simulation|Visual Novel|Roguelite|Action|Adventure|Tower Defense|Roguelike|City Builder|Platformer|Souls-like|Metroidvania|Farming Sim|Shooter|Indie,False,False,True,0.0,休闲|策略,False,200-999,tag:Visual Novel
+109138,Sample Game 109138,game,733,16,Metroidvania|Shooter|RPG|Visual Novel|Tower Defense|Roguelite|Adventure|Puzzle|Roguelike|Farming Sim|Racing|Deckbuilder|Simulation|Strategy|Indie|Colony Sim,False,False,True,18.0,独立|策略,False,200-999,tag:RPG
+109316,Sample Game 109316,game,101,3,Indie|RPG|Tower Defense,False,False,True,98.0,模拟|动作,False,50-199,tag:Tower Defense
+109342,Sample Game 109342,game,47747,5,Roguelite|Simulation|Puzzle|Metroidvania|Action,False,False,True,0.0,独立|角色扮演,False,5k+,tag:Metroidvania
+109372,Sample Game 109372,game,25971,16,Simulation|Racing|City Builder|Action|RPG|Colony Sim|Platformer|Metroidvania|Shooter|Roguelite|Farming Sim|Deckbuilder|Adventure|Puzzle|Indie|Tower Defense,False,False,False,48.0,角色扮演|独立,False,5k+,tag:Adventure
+109382,Sample Game 109382,game,9,3,Metroidvania|Simulation|Roguelike,False,False,False,48.0,独立|休闲,False,1-9,tag:Roguelike
+109404,Sample Game 109404,game,73,8,Adventure|Simulation|Platformer|Roguelike|Metroidvania|Indie|RPG|Action,False,False,True,48.0,冒险|策略,False,50-199,tag:Roguelike
+109514,Sample Game 109514,game,695,12,Tower Defense|Racing|Farming Sim|Deckbuilder|Roguelite|Puzzle|Roguelike|Metroidvania|Action|Simulation|RPG|Strategy,False,False,True,48.0,动作|独立,False,200-999,tag:Puzzle
+109534,Sample Game 109534,game,1,12,Roguelike|Metroidvania|RPG|Colony Sim|City Builder|Adventure|Simulation|Strategy|Indie|Puzzle|Deckbuilder|Farming Sim,False,False,False,48.0,模拟|动作,False,1-9,tag:Roguelike
+109649,Sample Game 109649,game,1063,12,City Builder|Deckbuilder|Puzzle|Indie|Metroidvania|Racing|Roguelite|Roguelike|Visual Novel|Farming Sim|Colony Sim|RPG,False,False,True,48.0,模拟|角色扮演,False,1k-5k,tag:Roguelike
+109670,Sample Game 109670,game,19817,8,Platformer|RPG|Simulation|Puzzle|Farming Sim|Indie|Deckbuilder|Strategy,False,False,True,98.0,动作|休闲,False,5k+,tag:Simulation
+109734,Sample Game 109734,game,2,16,City Builder|Platformer|Indie|RPG|Adventure|Puzzle|Visual Novel|Metroidvania|Racing|Farming Sim|Roguelite|Action|Souls-like|Strategy|Tower Defense|Colony Sim,False,False,False,98.0,动作|模拟,False,1-9,tag:Tower Defense
+109833,Sample Game 109833,game,6143,16,Racing|Platformer|Adventure|Indie|Metroidvania|Colony Sim|Visual Novel|Farming Sim|Roguelite|Roguelike|RPG|Tower Defense|Souls-like|Shooter|Simulation|Strategy,False,False,True,48.0,独立|冒险,False,5k+,tag:Indie
+109908,Sample Game 109908,game,21438,12,Shooter|Deckbuilder|Visual Novel|Souls-like|Roguelite|Simulation|City Builder|Colony Sim|RPG|Platformer|Adventure|Tower Defense,False,False,False,198.0,角色扮演|模拟,False,5k+,tag:Colony Sim
+109939,Sample Game 109939,game,63787,8,RPG|Shooter|Deckbuilder|Colony Sim|Roguelike|City Builder|Roguelite|Farming Sim,False,False,True,18.0,策略|动作,False,5k+,tag:Roguelike
+110001,Sample Game 110001,game,3,3,Roguelite|Tower Defense|Adventure,False,False,False,198.0,独立|休闲,False,1-9,tag:Tower Defense
+110117,Sample Game 110117,game,51162,12,RPG|Simulation|Visual Novel|Racing|Strategy|Indie|City Builder|Tower Defense|Souls-like|Action|Roguelite|Farming Sim,False,False,True,98.0,策略|独立,False,5k+,tag:Racing
+110118,Sample Game 110118,game,122761,0,,False,False,False,198.0,休闲|动作,False,5k+,fill
+110135,Sample Game 110135,game,6492,5,Simulation|Puzzle|Visual Novel|Farming Sim|Tower Defense,False,False,True,48.0,模拟|动作,False,5k+,tag:Puzzle
+110186,Sample Game 110186,game,50,0,,False,False,True,48.0,角色扮演|策略,False,50-199,fill
+110208,Sample Game 110208,game,15,16,Visual Novel|Action|Roguelike|Deckbuilder|Colony Sim|RPG|Indie|City Builder|Adventure|Shooter|Platformer|Simulation|Strategy|Metroidvania|Roguelite|Racing,False,False,False,198.0,独立|休闲,False,10-49,tag:Strategy
+110245,Sample Game 110245,game,15,12,Platformer|Roguelite|Deckbuilder|Racing|Farming Sim|Simulation|Shooter|City Builder|Indie|Visual Novel|Adventure|Strategy,False,False,True,198.0,独立|模拟,False,10-49,tag:Strategy
+110350,Sample Game 110350,game,38,12,City Builder|Puzzle|Metroidvania|Tower Defense|Deckbuilder|Racing|Farming Sim|Platformer|Roguelite|Action|Indie|RPG,False,False,True,0.0,策略|角色扮演,False,10-49,tag:Platformer
+110403,Sample Game 110403,game,2,16,City Builder|Platformer|Roguelike|Souls-like|Colony Sim|Strategy|Indie|Farming Sim|Adventure|RPG|Shooter|Simulation|Racing|Deckbuilder|Action|Puzzle,False,False,True,198.0,休闲|动作,False,1-9,tag:Action
+110496,Sample Game 110496,game,72,16,Tower Defense|Adventure|Action|Shooter|Deckbuilder|Indie|Colony Sim|Souls-like|Racing|City Builder|Puzzle|Simulation|Visual Novel|Roguelite|Farming Sim|RPG,False,False,False,18.0,模拟|独立,False,50-199,tag:Deckbuilder
+110618,Sample Game 110618,game,1194,12,Roguelite|Roguelike|Farming Sim|Colony Sim|Shooter|Strategy|Visual Novel|Puzzle|Simulation|Adventure|RPG|Action,False,False,True,198.0,独立|冒险,False,1k-5k,tag:Roguelite
+110683,Sample Game 110683,game,1,16,City Builder|Visual Novel|RPG|Adventure|Strategy|Roguelike|Shooter|Platformer|Colony Sim|Puzzle|Action|Simulation|Tower Defense|Racing|Souls-like|Metroidvania,False,False,False,198.0,角色扮演|冒险,False,1-9,tag:Platformer
+110721,Sample Game 110721,game,2042,12,City Builder|Action|Adventure|Visual Novel|Metroidvania|Farming Sim|Deckbuilder|Strategy|Roguelike|Roguelite|Souls-like|Platformer,False,False,True,18.0,模拟|动作,False,1k-5k,tag:Souls-like
+110766,Sample Game 110766,game,451,5,Souls-like|Action|Visual Novel|Shooter|Racing,False,False,True,98.0,角色扮演|休闲,False,200-999,tag:Shooter
+110826,Sample Game 110826,game,32,8,Puzzle|Simulation|Roguelite|Strategy|Visual Novel|Metroidvania|Tower Defense|Souls-like,False,False,True,18.0,动作|策略,False,10-49,tag:Roguelite
+110877,Sample Game 110877,game,56,5,Souls-like|Racing|Action|Tower Defense|Farming Sim,False,False,False,18.0,策略|动作,False,50-199,tag:Racing
+110978,Sample Game 110978,game,116,8,Indie|Platformer|Souls-like|Puzzle|Deckbuilder|Racing|Colony Sim|Roguelite,False,False,True,98.0,冒险|动作,False,50-199,tag:Souls-like
+111007,Sample Game 111007,game,1,8,Souls-like|Platformer|Roguelite|Farming Sim|City Builder|Shooter|Deckbuilder|Adventure,False,False,False,98.0,模拟|策略,False,1-9,tag:Farming Sim
+111012,Sample Game 111012,game,1575,3,Visual Novel|Indie|Racing,False,False,False,18.0,冒险|模拟,False,1k-5k,tag:Indie
+111029,Sample Game 111029,game,61,5,Roguelite|Souls-like|Strategy|Colony Sim|Deckbuilder,False,False,False,98.0,独立|冒险,False,50-199,fill
+111056,Sample Game 111056,game,869,16,Shooter|Souls-like|Action|RPG|Puzzle|Farming Sim|Deckbuilder|Tower Defense|Metroidvania|Roguelite|Indie|Roguelike|Visual Novel|Platformer|Colony Sim|Racing,False,False,True,48.0,休闲|动作,False,200-999,tag:Roguelike
+111127,Sample Game 111127,game,302,16,Platformer|Souls-like|Tower Defense|Deckbuilder|Racing|City Builder|Metroidvania|Roguelite|Simulation|Puzzle|Shooter|RPG|Strategy|Colony Sim|Action|Roguelike,False,False,False,18.0,独立|休闲,False,200-999,tag:City Builder
+111184,Sample Game 111184,game,39,12,Platformer|Puzzle|Roguelike|Deckbuilder|Shooter|Tower Defense|City Builder|Metroidvania|Farming Sim|Strategy|Simulation|Racing,False,False,True,198.0,模拟|冒险,False,10-49,tag:Shooter
+111268,Sample Game 111268,game,175,16,RPG|Metroidvania|Roguelite|Deckbuilder|Farming Sim|Puzzle|Tower Defense|Racing|Adventure|Strategy|Simulation|Action|City Builder|Shooter|Platformer|Indie,False,False,True,0.0,休闲|独立,False,50-199,tag:Metroidvania
+111370,Sample Game 111370,game,101944,8,Visual Novel|Roguelike|Adventure|Strategy|RPG|Tower Defense|Souls-like|Shooter,False,False,True,0.0,冒险|动作,False,5k+,fill
+111402,Sample Game 111402,game,112,8,Souls-like|Strategy|Platformer|Action|Indie|Shooter|RPG|Tower Defense,False,False,True,0.0,独立|模拟,False,50-199,tag:Tower Defense
+111455,Sample Game 111455,game,122,0,,False,False,False,98.0,动作|休闲,False,50-199,fill
+111508,Sample Game 111508,game,361,5,Puzzle|City Builder|Colony Sim|Metroidvania|Racing,False,False,True,48.0,模拟|冒险,False,200-999,tag:Metroidvania
+111527,Sample Game 111527,game,51415,3,Souls-like|Deckbuilder|Colony Sim,False,False,False,198.0,模拟|角色扮演,False,5k+,fill
+111559,Sample Game 111559,game,1103,3,Adventure|Indie|Visual Novel,False,False,True,198.0,策略|模拟,False,1k-5k,tag:Adventure
+111765,Sample Game 111765,game,1455,12,Shooter|Adventure|Tower Defense|Action|Puzzle|Visual Novel|Racing|Roguelike|Simulation|Deckbuilder|Metroidvania|Strategy,False,False,False,48.0,休闲|动作,False,1k-5k,tag:Metroidvania
+111781,Sample Game 111781,game,9,5,Souls-like|Platformer|Visual Novel|Racing|Roguelite,False,False,False,18.0,休闲|策略,False,1-9,tag:Souls-like
+111804,Sample Game 111804,game,2,16,Farming Sim|Simulation|Racing|Platformer|Indie|RPG|Action|City Builder|Deckbuilder|Roguelite|Tower Defense|Roguelike|Metroidvania|Shooter|Adventure|Puzzle,False,False,False,198.0,动作|冒险,False,1-9,tag:Metroidvania
+112003,Sample Game 112003,game,2598,5,Action|Visual Novel|Simulation|Indie|Platformer,False,False,False,18.0,策略|休闲,False,1k-5k,tag:Indie
+112079,Sample Game 112079,game,800,0,,False,False,False,98.0,策略|冒险,False,200-999,fill
+112093,Sample Game 112093,game,38,12,Roguelite|Racing|City Builder|Tower Defense|Simulation|Farming Sim|Indie|Roguelike|Strategy|Colony Sim|Adventure|Souls-like,False,False,True,0.0,角色扮演|独立,False,10-49,tag:Souls-like
+112134,Sample Game 112134,game,31,3,Strategy|Platformer|Roguelike,False,False,False,0.0,冒险|动作,False,10-49,fill
+112156,Sample Game 112156,game,1354,16,Farming Sim|Strategy|Action|City Builder|Souls-like|Roguelike|Shooter|Adventure|Racing|Indie|Visual Novel|Puzzle|Roguelite|Simulation|RPG|Tower Defense,False,False,False,48.0,独立|角色扮演,False,1k-5k,tag:Shooter
+112271,Sample Game 112271,game,1,16,Visual Novel|Puzzle|Simulation|Roguelite|Indie|Farming Sim|Action|Tower Defense|Colony Sim|Adventure|Souls-like|Racing|RPG|Strategy|Roguelike|City Builder,False,False,False,0.0,休闲|冒险,False,1-9,tag:Simulation
+112276,Sample Game 112276,game,2,5,Tower Defense|Action|Roguelike|Shooter|Strategy,False,False,False,98.0,独立|策略,False,1-9,tag:Strategy
+112535,Sample Game 112535,game,3,12,Roguelite|Action|Deckbuilder|Shooter|Tower Defense|Souls-like|Racing|Simulation|Puzzle|Platformer|Roguelike|RPG,False,False,True,198.0,策略|休闲,False,1-9,tag:Deckbuilder
+112579,Sample Game 112579,game,26758,8,City Builder|Roguelike|Indie|Metroidvania|Action|RPG|Tower Defense|Racing,False,False,True,48.0,模拟|休闲,False,5k+,fill
+112613,Sample Game 112613,game,3714,12,Visual Novel|Strategy|Colony Sim|Puzzle|Racing|Metroidvania|Platformer|Indie|Action|RPG|Deckbuilder|Farming Sim,False,False,False,98.0,休闲|策略,False,1k-5k,tag:Metroidvania
+112648,Sample Game 112648,game,328,12,Action|Indie|Puzzle|Adventure|Shooter|Souls-like|Racing|Platformer|Colony Sim|Roguelite|Strategy|Farming Sim,False,False,True,48.0,独立|角色扮演,False,200-999,tag:Farming Sim
+112660,Sample Game 112660,game,3,12,Visual Novel|Metroidvania|Deckbuilder|Roguelite|Souls-like|Platformer|Puzzle|Roguelike|RPG|Adventure|Farming Sim|City Builder,False,False,True,18.0,动作|独立,False,1-9,tag:Puzzle
+112676,Sample Game 112676,game,989,16,Farming Sim|Strategy|Platformer|Indie|Colony Sim|Visual Novel|Souls-like|Roguelike|Tower Defense|Roguelite|Adventure|Racing|Simulation|Action|Shooter|City Builder,False,False,True,48.0,独立|冒险,False,200-999,tag:Platformer
+112686,Sample Game 112686,game,34,12,Tower Defense|Adventure|Roguelite|Simulation|Roguelike|Platformer|Farming Sim|Action|Visual Novel|Colony Sim|RPG|Indie,False,False,True,0.0,策略|模拟,False,10-49,tag:Roguelite
+112722,Sample Game 112722,game,53,8,Deckbuilder|Platformer|Colony Sim|Roguelike|City Builder|Adventure|Strategy|Roguelite,False,False,False,98.0,独立|冒险,False,50-199,tag:Colony Sim
+112776,Sample Game 112776,game,254,12,Action|Souls-like|Racing|Platformer|Farming Sim|City Builder|Colony Sim|Adventure|Puzzle|Strategy|Visual Novel|Roguelike,False,False,True,98.0,动作|冒险,False,200-999,tag:Souls-like
+112877,Sample Game 112877,game,29,5,Strategy|Roguelike|Metroidvania|City Builder|Visual Novel,False,False,True,98.0,角色扮演|冒险,False,10-49,tag:Metroidvania
+112926,Sample Game 112926,game,69,3,Platformer|Souls-like|Roguelite,False,False,False,18.0,模拟|独立,False,50-199,tag:Platformer
+113044,Sample Game 113044,game,18,12,Indie|Souls-like|Colony Sim|Simulation|Visual Novel|Shooter|Adventure|Roguelike|Strategy|Tower Defense|Racing|City Builder,False,False,False,0.0,独立|策略,False,10-49,tag:Tower Defense
+113088,Sample Game 113088,game,548,8,Souls-like|Colony Sim|Racing|Roguelike|Visual Novel|Farming Sim|Metroidvania|Roguelite,False,False,True,48.0,策略|独立,False,200-999,tag:Racing
+113138,Sample Game 113138,game,126,16,Roguelite|Indie|Souls-like|Strategy|Tower Defense|City Builder|Action|Farming Sim|Racing|Shooter|Platformer|Metroidvania|Simulation|Roguelike|Visual Novel|Puzzle,False,False,False,18.0,模拟|独立,False,50-199,tag:Visual Novel
+113159,Sample Game 113159,game,1902,5,Roguelike|Visual Novel|Tower Defense|Platformer|RPG,False,False,False,0.0,冒险|动作,False,1k-5k,tag:Tower Defense
+113347,Sample Game 113347,game,184,8,Souls-like|Metroidvania|Platformer|Racing|Colony Sim|Adventure|Farming Sim|Simulation,False,False,False,198.0,休闲|独立,False,50-199,tag:Simulation
+113425,Sample Game 113425,game,584,5,Deckbuilder|Platformer|RPG|Visual Novel|Indie,False,False,True,18.0,角色扮演|独立,False,200-999,tag:Deckbuilder
+113457,Sample Game 113457,game,46,3,Roguelike|Shooter|Adventure,False,False,False,198.0,角色扮演|独立,False,10-49,tag:Shooter
+113570,Sample Game 113570,game,455,16,Shooter|Strategy|RPG|Visual Novel|Souls-like|Colony Sim|Roguelite|Tower Defense|Adventure|Indie|Puzzle|Metroidvania|Action|Deckbuilder|City Builder|Platformer,False,False,False,98.0,独立|动作,False,200-999,tag:Strategy
+113706,Sample Game 113706,game,28,16,Tower Defense|Colony Sim|RPG|Indie|Souls-like|Roguelite|City Builder|Farming Sim|Roguelike|Action|Simulation|Adventure|Metroidvania|Puzzle|Visual Novel|Strategy,False,False,False,198.0,冒险|策略,False,10-49,tag:Metroidvania
+113734,Sample Game 113734,game,380,8,Racing|Roguelite|Metroidvania|Colony Sim|Indie|Souls-like|Visual Novel|Adventure,False,False,False,18.0,休闲|独立,False,200-999,tag:Visual Novel
+113758,Sample Game 113758,game,123,8,Shooter|Puzzle|RPG|Indie|Tower Defense|Visual Novel|Deckbuilder|Simulation,False,False,False,198.0,休闲|模拟,False,50-199,tag:Visual Novel
+113788,Sample Game 113788,game,126,5,Tower Defense|City Builder|Roguelite|Platformer|Visual Novel,False,False,True,198.0,独立|模拟,False,50-199,tag:Visual Novel
+113902,Sample Game 113902,game,92,8,Indie|Platformer|Metroidvania|Strategy|Roguelike|City Builder|Visual Novel|Farming Sim,False,False,True,98.0,休闲|模拟,False,50-199,tag:Metroidvania
+113939,Sample Game 113939,game,5809,16,Action|Puzzle|Roguelike|Indie|Racing|Tower Defense|Souls-like|Adventure|Metroidvania|Roguelite|Farming Sim|City Builder|RPG|Strategy|Simulation|Shooter,False,False,False,48.0,独立|冒险,False,5k+,tag:RPG
+113972,Sample Game 113972,game,17,3,Tower Defense|Colony Sim|Puzzle,False,False,False,0.0,动作|策略,False,10-49,tag:Tower Defense
+114041,Sample Game 114041,game,723,5,Shooter|Farming Sim|City Builder|Indie|Strategy,False,False,True,0.0,休闲|冒险,False,200-999,fill
+114063,Sample Game 114063,game,9930,16,Colony Sim|Deckbuilder|Adventure|Roguelite|Souls-like|Platformer|RPG|Tower Defense|City Builder|Farming Sim|Strategy|Visual Novel|Roguelike|Simulation|Metroidvania|Racing,False,False,False,18.0,独立|动作,False,5k+,fill
+114088,Sample Game 114088,game,2699,8,Visual Novel|Roguelite|Farming Sim|Colony Sim|Roguelike|Shooter|Deckbuilder|Strategy,False,False,True,98.0,冒险|策略,False,1k-5k,tag:Colony Sim
+114173,Sample Game 114173,game,113,5,Roguelike|Tower Defense|Indie|Racing|Puzzle,False,False,True,0.0,冒险|动作,False,50-199,tag:Puzzle
+114406,Sample Game 114406,game,210,5,Visual Novel|Platformer|Racing|Farming Sim|Puzzle,False,False,True,0.0,冒险|动作,False,200-999,tag:Farming Sim
+114424,Sample Game 114424,game,1,16,Colony Sim|Deckbuilder|Roguelite|Roguelike|RPG|Indie|Shooter|Strategy|Souls-like|Farming Sim|Metroidvania|Tower Defense|Puzzle|Racing|Adventure|Simulation,False,False,True,0.0,动作|休闲,False,1-9,tag:Racing
+114431,Sample Game 114431,game,6,8,Roguelike|Puzzle|Deckbuilder|Visual Novel|Colony Sim|Farming Sim|Tower Defense|Metroidvania,False,False,False,98.0,策略|休闲,False,1-9,fill
+114528,Sample Game 114528,game,110,16,Roguelite|Roguelike|RPG|Simulation|Indie|Racing|Strategy|Action|Souls-like|Shooter|Puzzle|Farming Sim|Colony Sim|Adventure|Metroidvania|Tower Defense,False,False,False,0.0,模拟|独立,False,50-199,tag:Strategy
+114601,Sample Game 114601,game,2,8,RPG|City Builder|Shooter|Puzzle|Racing|Tower Defense|Visual Novel|Adventure,False,False,True,18.0,冒险|独立,False,1-9,tag:Adventure
+114615,Sample Game 114615,game,2943,16,RPG|Strategy|Souls-like|Roguelite|Metroidvania|City Builder|Platformer|Indie|Tower Defense|Simulation|Racing|Puzzle|Shooter|Farming Sim|Colony Sim|Roguelike,False,False,True,0.0,独立|休闲,False,1k-5k,tag:Colony Sim
+114677,Sample Game 114677,game,92,12,RPG|Farming Sim|Platformer|Souls-like|Shooter|Roguelite|Strategy|Metroidvania|Racing|Action|Roguelike|City Builder,False,False,True,18.0,独立|策略,False,50-199,tag:Shooter
+114898,Sample Game 114898,game,83,3,Deckbuilder|Tower Defense|Adventure,False,False,True,48.0,冒险|休闲,False,50-199,tag:Adventure
+115016,Sample Game 115016,game,183,8,Simulation|Deckbuilder|Souls-like|Visual Novel|Puzzle|Racing|Farming Sim|Platformer,False,False,False,18.0,策略|冒险,False,50-199,tag:Farming Sim
+115112,Sample Game 115112,game,3354,3,RPG|Puzzle|Visual Novel,False,False,False,48.0,动作|休闲,False,1k-5k,fill
+115366,Sample Game 115366,game,1782,12,Platformer|Strategy|Roguelike|Souls-like|Tower Defense|Simulation|Adventure|Deckbuilder|Colony Sim|City Builder|Puzzle|Shooter,False,False,True,0.0,休闲|动作,False,1k-5k,tag:Tower Defense
+115394,Sample Game 115394,game,1667,12,Farming Sim|Colony Sim|Deckbuilder|Souls-like|Metroidvania|Platformer|Puzzle|Simulation|City Builder|Visual Novel|Shooter|Racing,False,False,True,198.0,独立|模拟,False,1k-5k,tag:Platformer
+115421,Sample Game 115421,game,4501,5,City Builder|Puzzle|Action|Roguelite|Colony Sim,False,False,False,198.0,策略|动作,False,1k-5k,tag:Roguelite
+115472,Sample Game 115472,game,92,5,Visual Novel|Strategy|Simulation|Tower Defense|City Builder,False,False,False,18.0,策略|角色扮演,False,50-199,tag:Strategy
+115548,Sample Game 115548,game,232,5,Adventure|Strategy|Deckbuilder|Souls-like|Metroidvania,False,False,False,198.0,动作|休闲,False,200-999,fill
+115590,Sample Game 115590,game,55,3,Racing|Roguelite|Metroidvania,False,False,True,48.0,独立|动作,False,50-199,tag:Racing
+115615,Sample Game 115615,game,301,16,Roguelite|Tower Defense|Farming Sim|Strategy|Platformer|Metroidvania|Roguelike|RPG|Puzzle|Colony Sim|Simulation|Shooter|Indie|Racing|Deckbuilder|City Builder,False,False,True,98.0,冒险|独立,False,200-999,tag:Tower Defense
+115652,Sample Game 115652,game,23,12,Puzzle|Roguelite|Adventure|Visual Novel|Souls-like|Deckbuilder|Simulation|Metroidvania|Colony Sim|Platformer|Roguelike|Shooter,False,False,True,48.0,冒险|动作,False,10-49,fill
+115691,Sample Game 115691,game,254,0,,False,False,True,18.0,休闲|冒险,False,200-999,fill
+115706,Sample Game 115706,game,2129,12,RPG|Farming Sim|Adventure|Roguelike|Metroidvania|Deckbuilder|Racing|Visual Novel|Indie|Platformer|City Builder|Shooter,False,False,False,18.0,角色扮演|休闲,False,1k-5k,tag:Shooter
+115757,Sample Game 115757,game,62,8,Farming Sim|Adventure|City Builder|Shooter|Souls-like|Puzzle|Deckbuilder|Colony Sim,False,False,True,98.0,动作|策略,False,50-199,tag:Shooter
+115906,Sample Game 115906,game,32207,8,Roguelite|Farming Sim|Action|RPG|City Builder|Deckbuilder|Indie|Puzzle,False,False,False,48.0,策略|独立,False,5k+,tag:Farming Sim
+115936,Sample Game 115936,game,5439,5,Platformer|Visual Novel|Roguelike|Shooter|Souls-like,False,False,True,198.0,独立|休闲,False,5k+,tag:Shooter
+115965,Sample Game 115965,game,111592,12,Metroidvania|Indie|Farming Sim|Racing|RPG|Visual Novel|Action|Platformer|Shooter|Deckbuilder|Roguelite|Simulation,False,False,True,0.0,角色扮演|冒险,False,5k+,tag:RPG
+116042,Sample Game 116042,game,88929,16,City Builder|Adventure|Metroidvania|Racing|Simulation|Tower Defense|Indie|Action|Visual Novel|Colony Sim|Platformer|Strategy|Roguelike|RPG|Farming Sim|Shooter,False,False,False,18.0,角色扮演|休闲,False,5k+,tag:Adventure
+116097,Sample Game 116097,game,2,16,Roguelite|Puzzle|Adventure|Farming Sim|Colony Sim|Racing|Indie|Strategy|Platformer|Tower Defense|Metroidvania|Visual Novel|Roguelike|Simulation|Souls-like|Shooter,False,False,True,48.0,角色扮演|独立,False,1-9,tag:Platformer
+116180,Sample Game 116180,game,90680,16,Souls-like|Tower Defense|Metroidvania|Roguelike|Roguelite|RPG|Action|Deckbuilder|Indie|Shooter|Farming Sim|Strategy|Colony Sim|Racing|Adventure|Simulation,False,False,False,18.0,休闲|策略,False,5k+,tag:Farming Sim
+116362,Sample Game 116362,game,120,16,Puzzle|Roguelite|Adventure|Shooter|Indie|Visual Novel|Colony Sim|Roguelike|Platformer|Deckbuilder|Souls-like|Metroidvania|RPG|City Builder|Action|Simulation,False,False,True,18.0,动作|休闲,False,50-199,tag:Colony Sim
+116415,Sample Game 116415,game,47,12,Farming Sim|Tower Defense|Action|Souls-like|Indie|Visual Novel|Roguelite|Metroidvania|Roguelike|Shooter|Simulation|Adventure,False,False,True,0.0,独立|角色扮演,False,10-49,tag:Roguelite
+116425,Sample Game 116425,game,16210,12,Farming Sim|Simulation|Puzzle|Shooter|Metroidvania|Platformer|Souls-like|Visual Novel|Action|Colony Sim|Deckbuilder|City Builder,False,False,True,198.0,休闲|动作,False,5k+,tag:Platformer
+116431,Sample Game 116431,game,529,16,Visual Novel|Platformer|Roguelike|Shooter|City Builder|Strategy|Metroidvania|Roguelite|Puzzle|RPG|Indie|Colony Sim|Tower Defense|Racing|Adventure|Farming Sim,False,False,False,48.0,独立|休闲,False,200-999,tag:City Builder
+116454,Sample Game 116454,game,1,16,Farming Sim|Shooter|Roguelike|Tower Defense|Adventure|Racing|RPG|Strategy|Simulation|Deckbuilder|Platformer|Puzzle|City Builder|Metroidvania|Indie|Roguelite,False,False,False,198.0,冒险|独立,False,1-9,tag:City Builder
+116493,Sample Game 116493,game,39668,16,Deckbuilder|Farming Sim|Colony Sim|Roguelite|Action|Indie|Souls-like|Adventure|Strategy|Visual Novel|RPG|Puzzle|Platformer|Shooter|City Builder|Roguelike,False,False,True,198.0,策略|动作,False,5k+,tag:RPG
+116529,Sample Game 116529,game,746,0,,False,False,True,198.0,模拟|冒险,False,200-999,fill
+116550,Sample Game 116550,game,198064,12,Indie|Souls-like|Colony Sim|Action|Farming Sim|Tower Defense|Visual Novel|Strategy|Simulation|Shooter|Platformer|Racing,False,False,True,18.0,冒险|动作,False,5k+,tag:Tower Defense
+116620,Sample Game 116620,game,42,16,Simulation|Indie|Shooter|Adventure|Action|RPG|Puzzle|Visual Novel|Platformer|Roguelite|Souls-like|City Builder|Colony Sim|Tower Defense|Deckbuilder|Farming Sim,False,False,False,18.0,角色扮演|动作,False,10-49,tag:Indie
+116686,Sample Game 116686,game,1470,0,,False,False,True,98.0,休闲|冒险,False,1k-5k,fill
+116718,Sample Game 116718,game,164,3,Colony Sim|Puzzle|Simulation,False,False,True,198.0,冒险|动作,False,50-199,tag:Puzzle
+116785,Sample Game 116785,game,31754,0,,False,False,False,198.0,休闲|冒险,False,5k+,fill
+116804,Sample Game 116804,game,8,12,Roguelite|RPG|Tower Defense|Puzzle|Adventure|Strategy|Colony Sim|Racing|Deckbuilder|Farming Sim|Indie|Shooter,False,False,True,98.0,模拟|角色扮演,False,1-9,tag:Adventure
+116965,Sample Game 116965,game,25165,16,RPG|Colony Sim|City Builder|Tower Defense|Puzzle|Adventure|Shooter|Action|Platformer|Strategy|Metroidvania|Deckbuilder|Racing|Simulation|Visual Novel|Roguelite,False,False,True,198.0,冒险|模拟,False,5k+,tag:Action
+116996,Sample Game 116996,game,119,16,Roguelike|City Builder|Visual Novel|Souls-like|Shooter|Metroidvania|Strategy|Action|Tower Defense|Simulation|RPG|Racing|Farming Sim|Adventure|Platformer|Roguelite,False,False,False,18.0,动作|模拟,False,50-199,tag:Visual Novel
+117074,Sample Game 117074,game,7,3,Tower Defense|Colony Sim|Racing,False,False,False,198.0,模拟|角色扮演,False,1-9,fill
+117102,Sample Game 117102,game,1,12,Racing|Visual Novel|Platformer|Simulation|Strategy|Adventure|RPG|Shooter|Deckbuilder|Colony Sim|Farming Sim|Indie,False,False,True,18.0,独立|动作,False,1-9,tag:Shooter
+117128,Sample Game 117128,game,28,5,Platformer|Roguelike|Indie|Visual Novel|Action,False,False,False,98.0,策略|模拟,False,10-49,tag:Roguelike
+117203,Sample Game 117203,game,16683,12,Indie|Farming Sim|Action|Racing|Colony Sim|Souls-like|Roguelite|RPG|Deckbuilder|Simulation|Shooter|City Builder,False,False,True,48.0,动作|休闲,False,5k+,tag:Colony Sim
+117304,Sample Game 117304,game,76,5,Roguelite|Platformer|Racing|Action|Colony Sim,False,False,True,0.0,角色扮演|策略,False,50-199,tag:Colony Sim
+117307,Sample Game 117307,game,3093,5,Shooter|Metroidvania|Colony Sim|Tower Defense|Visual Novel,False,False,True,198.0,策略|角色扮演,False,1k-5k,tag:Metroidvania
+117337,Sample Game 117337,game,7166,12,City Builder|Farming Sim|Adventure|RPG|Metroidvania|Platformer|Action|Visual Novel|Puzzle|Souls-like|Shooter|Racing,False,False,False,18.0,冒险|动作,False,5k+,tag:Platformer
+117340,Sample Game 117340,game,90,5,Strategy|Shooter|Indie|Roguelike|Racing,False,False,False,198.0,模拟|策略,False,50-199,tag:Shooter
+117368,Sample Game 117368,game,2461,16,Action|Strategy|Adventure|RPG|Metroidvania|Puzzle|Racing|Souls-like|Shooter|Tower Defense|Platformer|Deckbuilder|Visual Novel|Colony Sim|Indie|Farming Sim,False,False,True,198.0,动作|冒险,False,1k-5k,tag:Indie
+117382,Sample Game 117382,game,1,16,Colony Sim|Indie|RPG|Simulation|Racing|Platformer|Deckbuilder|Farming Sim|Souls-like|Roguelike|Adventure|Visual Novel|Strategy|Puzzle|City Builder|Metroidvania,False,False,False,0.0,角色扮演|动作,False,1-9,tag:RPG
+117690,Sample Game 117690,game,28,5,Racing|Colony Sim|Deckbuilder|Roguelite|Metroidvania,False,False,True,48.0,策略|冒险,False,10-49,tag:Roguelite
+117822,Sample Game 117822,game,1709,16,Action|Tower Defense|Simulation|Shooter|RPG|Strategy|City Builder|Visual Novel|Platformer|Indie|Racing|Colony Sim|Adventure|Roguelike|Souls-like|Deckbuilder,False,False,True,98.0,休闲|模拟,False,1k-5k,tag:Visual Novel
+117868,Sample Game 117868,game,360,3,City Builder|Racing|Platformer,False,False,False,198.0,冒险|动作,False,200-999,fill
+117947,Sample Game 117947,game,188,8,Shooter|RPG|Indie|Tower Defense|Roguelike|Strategy|Puzzle|City Builder,False,False,True,18.0,角色扮演|模拟,False,50-199,tag:Puzzle
+117981,Sample Game 117981,game,457,3,City Builder|Shooter|Strategy,False,False,False,0.0,休闲|冒险,False,200-999,tag:Strategy
+118062,Sample Game 118062,game,6,5,Tower Defense|Simulation|Indie|RPG|Farming Sim,False,False,True,48.0,休闲|策略,False,1-9,fill
+118407,Sample Game 118407,game,588,5,Puzzle|Indie|Tower Defense|Colony Sim|Visual Novel,False,False,True,18.0,策略|冒险,False,200-999,tag:Puzzle
+118414,Sample Game 118414,game,2908,16,Platformer|Deckbuilder|Tower Defense|RPG|Indie|Strategy|Roguelite|Adventure|Action|City Builder|Colony Sim|Roguelike|Metroidvania|Farming Sim|Souls-like|Shooter,False,False,True,98.0,动作|角色扮演,False,1k-5k,fill
+118513,Sample Game 118513,game,2687,16,Farming Sim|Tower Defense|Racing|Strategy|Platformer|City Builder|Roguelike|Action|Metroidvania|Shooter|Indie|Colony Sim|Roguelite|Visual Novel|Souls-like|RPG,False,False,False,98.0,动作|冒险,False,1k-5k,tag:Metroidvania
+118581,Sample Game 118581,game,38,16,Indie|Action|RPG|Deckbuilder|City Builder|Simulation|Souls-like|Colony Sim|Metroidvania|Shooter|Farming Sim|Roguelike|Racing|Visual Novel|Strategy|Roguelite,False,False,True,18.0,冒险|角色扮演,False,10-49,tag:Simulation
+118588,Sample Game 118588,game,314,0,,False,False,True,198.0,模拟|策略,False,200-999,fill
+118633,Sample Game 118633,game,47974,5,Roguelike|Platformer|Tower Defense|Adventure|Visual Novel,False,False,True,48.0,角色扮演|策略,False,5k+,fill
+118642,Sample Game 118642,game,32280,12,Indie|Racing|Colony Sim|Roguelike|Adventure|Platformer|Shooter|Roguelite|Deckbuilder|Tower Defense|Puzzle|Simulation,False,False,True,198.0,休闲|冒险,False,5k+,tag:Puzzle
+118664,Sample Game 118664,game,12,16,RPG|Simulation|Strategy|Puzzle|Deckbuilder|Platformer|Roguelike|Action|Racing|Colony Sim|Indie|Roguelite|Metroidvania|Adventure|Farming Sim|Visual Novel,False,False,True,18.0,独立|模拟,False,10-49,tag:Visual Novel
+118717,Sample Game 118717,game,15,3,Roguelite|Adventure|Strategy,False,False,True,18.0,策略|独立,False,10-49,fill
+118747,Sample Game 118747,game,20,0,,False,False,True,48.0,模拟|策略,False,10-49,fill
+118765,Sample Game 118765,game,3126,3,Colony Sim|Racing|Souls-like,False,False,True,48.0,角色扮演|冒险,False,1k-5k,fill
+118798,Sample Game 118798,game,3,12,Strategy|Metroidvania|Adventure|Tower Defense|Racing|Platformer|Colony Sim|Deckbuilder|Roguelite|Farming Sim|City Builder|Indie,False,False,False,198.0,角色扮演|独立,False,1-9,tag:Indie
+118846,Sample Game 118846,game,79223,8,Deckbuilder|Puzzle|Farming Sim|City Builder|Action|RPG|Platformer|Roguelike,False,False,False,48.0,独立|动作,False,5k+,tag:Puzzle
+118855,Sample Game 118855,game,24,3,Souls-like|Roguelite|Simulation,False,False,True,18.0,动作|模拟,False,10-49,fill
+118958,Sample Game 118958,game,1642,3,Deckbuilder|Racing|Metroidvania,False,False,True,198.0,独立|动作,False,1k-5k,fill
+119114,Sample Game 119114,game,18,12,Metroidvania|Simulation|Colony Sim|City Builder|Action|Souls-like|Strategy|Roguelike|Deckbuilder|Visual Novel|Platformer|Farming Sim,False,False,True,198.0,模拟|动作,False,10-49,tag:Colony Sim
+119189,Sample Game 119189,game,14775,3,Strategy|Farming Sim|Platformer,False,False,True,18.0,角色扮演|动作,False,5k+,tag:Farming Sim
+119209,Sample Game 119209,game,963,16,Tower Defense|Action|Metroidvania|Roguelite|Souls-like|Visual Novel|Puzzle|Simulation|Indie|Strategy|Racing|Farming Sim|Platformer|Colony Sim|RPG|Shooter,False,False,True,98.0,休闲|独立,False,200-999,tag:Visual Novel
+119238,Sample Game 119238,game,2,16,Strategy|Metroidvania|Racing|Action|Puzzle|Shooter|Simulation|Visual Novel|Platformer|Deckbuilder|Colony Sim|Souls-like|Adventure|Roguelike|Roguelite|City Builder,False,False,True,0.0,角色扮演|独立,False,1-9,tag:Puzzle
+119261,Sample Game 119261,game,598,16,Platformer|Colony Sim|City Builder|Racing|Roguelike|Action|Strategy|Metroidvania|Tower Defense|Shooter|RPG|Deckbuilder|Roguelite|Adventure|Farming Sim|Visual Novel,False,False,False,98.0,冒险|休闲,False,200-999,tag:Colony Sim
+119472,Sample Game 119472,game,16,16,Tower Defense|Indie|Visual Novel|Shooter|Metroidvania|Farming Sim|Racing|City Builder|Action|Souls-like|Simulation|Roguelite|Platformer|Adventure|Colony Sim|Deckbuilder,False,False,False,98.0,冒险|策略,False,10-49,tag:Farming Sim
+119518,Sample Game 119518,game,2,12,Colony Sim|City Builder|Racing|Shooter|Puzzle|Roguelike|Metroidvania|Simulation|Souls-like|Roguelite|Tower Defense|RPG,False,False,True,48.0,独立|角色扮演,False,1-9,tag:Racing
+119558,Sample Game 119558,game,4289,0,,False,False,False,98.0,模拟|休闲,False,1k-5k,fill
+119587,Sample Game 119587,game,732,8,RPG|Souls-like|Simulation|Deckbuilder|Racing|Indie|Visual Novel|Colony Sim,False,False,True,0.0,模拟|动作,False,200-999,fill
+119655,Sample Game 119655,game,4,8,Action|Tower Defense|Puzzle|Metroidvania|Racing|Roguelite|Adventure|Shooter,False,False,True,98.0,休闲|独立,False,1-9,fill
+119666,Sample Game 119666,game,1,16,Farming Sim|Platformer|Indie|Action|Racing|Colony Sim|Strategy|Simulation|RPG|Roguelite|Souls-like|Puzzle|Roguelike|Visual Novel|Adventure|Deckbuilder,False,False,False,198.0,冒险|动作,False,1-9,tag:Visual Novel
+119709,Sample Game 119709,game,6457,8,Tower Defense|Deckbuilder|City Builder|Simulation|Puzzle|Souls-like|Platformer|Strategy,False,False,True,48.0,角色扮演|休闲,False,5k+,tag:Platformer
+119713,Sample Game 119713,game,12097,12,Adventure|Simulation|Roguelike|Racing|Strategy|Platformer|Puzzle|City Builder|Colony Sim|RPG|Metroidvania|Indie,False,False,False,98.0,模拟|休闲,False,5k+,tag:Racing
+119735,Sample Game 119735,game,429,16,Farming Sim|Action|Souls-like|Deckbuilder|RPG|Colony Sim|Adventure|Indie|Puzzle|Racing|City Builder|Tower Defense|Strategy|Simulation|Platformer|Shooter,False,False,False,18.0,模拟|动作,False,200-999,tag:Adventure
+119788,Sample Game 119788,game,801,16,Simulation|Metroidvania|Deckbuilder|Farming Sim|Strategy|Tower Defense|RPG|Shooter|Roguelite|Adventure|Racing|Indie|City Builder|Roguelike|Souls-like|Puzzle,False,False,True,18.0,模拟|角色扮演,False,200-999,fill
+119831,Sample Game 119831,game,23,12,Puzzle|Souls-like|Roguelite|Platformer|Deckbuilder|Action|Adventure|Simulation|Strategy|Metroidvania|Racing|Shooter,False,False,False,0.0,模拟|动作,False,10-49,tag:Souls-like
+120073,Sample Game 120073,game,6501,12,Racing|Platformer|Adventure|City Builder|Shooter|Metroidvania|Tower Defense|Deckbuilder|Roguelite|Colony Sim|Action|Visual Novel,False,False,False,198.0,冒险|休闲,False,5k+,tag:Platformer
+120129,Sample Game 120129,game,98834,3,Racing|Tower Defense|RPG,False,False,True,48.0,休闲|冒险,False,5k+,tag:Tower Defense
+120256,Sample Game 120256,game,32,3,Souls-like|RPG|Puzzle,False,False,False,48.0,冒险|休闲,False,10-49,fill
+120286,Sample Game 120286,game,1123,3,Farming Sim|Metroidvania|Adventure,False,False,True,98.0,独立|冒险,False,1k-5k,fill
+120310,Sample Game 120310,game,78,0,,False,False,True,0.0,冒险|独立,False,50-199,fill
+120338,Sample Game 120338,game,37,12,Roguelite|Puzzle|Tower Defense|Roguelike|Visual Novel|Souls-like|Adventure|Colony Sim|Metroidvania|Deckbuilder|Simulation|RPG,False,False,False,18.0,策略|冒险,False,10-49,tag:Puzzle
+120360,Sample Game 120360,game,4959,3,Adventure|Metroidvania|Platformer,False,False,True,0.0,角色扮演|模拟,False,1k-5k,fill
+120585,Sample Game 120585,game,374,12,Tower Defense|Visual Novel|Roguelite|Colony Sim|Platformer|Action|Puzzle|Strategy|Shooter|Deckbuilder|Farming Sim|Souls-like,False,False,False,48.0,独立|策略,False,200-999,tag:Puzzle
+120613,Sample Game 120613,game,53,5,City Builder|Adventure|Platformer|Roguelite|Simulation,False,False,True,0.0,动作|冒险,False,50-199,tag:Simulation
+120646,Sample Game 120646,game,154,8,Roguelike|Metroidvania|Indie|City Builder|Simulation|Racing|Deckbuilder|Adventure,False,False,True,98.0,休闲|策略,False,50-199,tag:Metroidvania
+120685,Sample Game 120685,game,50,12,Deckbuilder|Roguelite|RPG|Platformer|Simulation|Colony Sim|Metroidvania|Action|Visual Novel|Souls-like|Adventure|Indie,False,False,True,18.0,独立|休闲,False,50-199,fill
+120697,Sample Game 120697,game,129,16,Metroidvania|Tower Defense|Puzzle|Farming Sim|Simulation|RPG|Indie|Shooter|Roguelite|Adventure|City Builder|Action|Visual Novel|Platformer|Souls-like|Colony Sim,False,False,True,98.0,冒险|动作,False,50-199,tag:City Builder
+120788,Sample Game 120788,game,646,12,Deckbuilder|Roguelite|Indie|Platformer|Visual Novel|Colony Sim|Metroidvania|Strategy|Adventure|Roguelike|Simulation|Tower Defense,False,False,False,0.0,策略|模拟,False,200-999,tag:Platformer
+120821,Sample Game 120821,game,1743,8,Deckbuilder|Platformer|Indie|Metroidvania|Adventure|Simulation|Farming Sim|Strategy,False,False,False,0.0,角色扮演|模拟,False,1k-5k,tag:Adventure
+120970,Sample Game 120970,game,41544,16,Strategy|Farming Sim|Platformer|Adventure|Roguelike|Colony Sim|Shooter|Metroidvania|Indie|RPG|Puzzle|City Builder|Racing|Simulation|Action|Souls-like,False,False,True,198.0,动作|模拟,False,5k+,tag:Shooter
+121037,Sample Game 121037,game,188,12,RPG|Tower Defense|Shooter|Puzzle|Roguelite|Action|Indie|Adventure|Simulation|Colony Sim|Deckbuilder|Strategy,False,False,True,0.0,冒险|模拟,False,50-199,tag:Adventure
+121055,Sample Game 121055,game,1,16,Tower Defense|Racing|Colony Sim|Deckbuilder|Roguelike|Metroidvania|Farming Sim|Strategy|Action|Indie|RPG|Souls-like|Visual Novel|Simulation|Adventure|Puzzle,False,False,False,198.0,模拟|策略,False,1-9,tag:Farming Sim
+121179,Sample Game 121179,game,75,16,Souls-like|Roguelite|Farming Sim|Racing|Platformer|Simulation|Deckbuilder|City Builder|Visual Novel|Tower Defense|Roguelike|Strategy|Shooter|Action|Indie|Adventure,False,False,True,198.0,冒险|策略,False,50-199,tag:Roguelite
+121306,Sample Game 121306,game,157773,5,City Builder|Roguelite|Platformer|Strategy|Puzzle,False,False,True,18.0,休闲|模拟,False,5k+,tag:Strategy
+121307,Sample Game 121307,game,50755,12,Strategy|Indie|Platformer|Shooter|Adventure|Metroidvania|Action|Simulation|RPG|Farming Sim|Colony Sim|Tower Defense,False,False,True,18.0,角色扮演|动作,False,5k+,tag:Shooter
+121323,Sample Game 121323,game,1246,5,Puzzle|Platformer|Racing|Strategy|Deckbuilder,False,False,False,98.0,动作|角色扮演,False,1k-5k,tag:Puzzle
+121369,Sample Game 121369,game,6,8,Metroidvania|Tower Defense|Adventure|Simulation|Indie|Roguelike|Strategy|RPG,False,False,True,48.0,动作|独立,False,1-9,tag:RPG
+121547,Sample Game 121547,game,349,5,Strategy|Action|Adventure|Roguelite|Platformer,False,False,True,98.0,动作|独立,False,200-999,tag:Action
+121584,Sample Game 121584,game,10,8,Adventure|Souls-like|Indie|Action|Deckbuilder|Tower Defense|RPG|Platformer,False,False,True,48.0,独立|模拟,False,10-49,tag:RPG
+121642,Sample Game 121642,game,146126,12,RPG|Metroidvania|Action|Adventure|Strategy|Roguelite|Souls-like|Deckbuilder|Simulation|Colony Sim|Shooter|Visual Novel,False,False,False,98.0,独立|休闲,False,5k+,fill
+121669,Sample Game 121669,game,2091,16,Souls-like|Puzzle|Strategy|Action|Adventure|RPG|Racing|City Builder|Tower Defense|Roguelike|Indie|Platformer|Simulation|Roguelite|Deckbuilder|Farming Sim,False,False,True,18.0,模拟|冒险,False,1k-5k,fill
+121702,Sample Game 121702,game,31,8,Simulation|Indie|RPG|Platformer|Roguelite|City Builder|Racing|Farming Sim,False,False,True,198.0,独立|策略,False,10-49,tag:Platformer
+121719,Sample Game 121719,game,173,16,Tower Defense|City Builder|Deckbuilder|Indie|Action|Metroidvania|Colony Sim|RPG|Strategy|Shooter|Souls-like|Roguelike|Platformer|Adventure|Roguelite|Farming Sim,False,False,True,48.0,模拟|独立,False,50-199,tag:Souls-like
+121782,Sample Game 121782,game,59,16,Indie|Racing|Strategy|Souls-like|City Builder|Action|Simulation|Deckbuilder|Adventure|Metroidvania|Farming Sim|RPG|Platformer|Roguelike|Shooter|Visual Novel,False,False,False,48.0,动作|策略,False,50-199,tag:Platformer
+121954,Sample Game 121954,game,6,8,Deckbuilder|Souls-like|Roguelike|Visual Novel|Roguelite|RPG|Colony Sim|Platformer,False,False,True,18.0,冒险|休闲,False,1-9,fill
+121972,Sample Game 121972,game,19075,8,Platformer|Tower Defense|Racing|Farming Sim|Adventure|Simulation|City Builder|Shooter,False,False,True,0.0,独立|休闲,False,5k+,tag:Adventure
+122072,Sample Game 122072,game,26,8,Shooter|Tower Defense|Colony Sim|City Builder|Racing|Platformer|Indie|RPG,False,False,True,48.0,角色扮演|独立,False,10-49,fill
+122096,Sample Game 122096,game,63,8,Action|Farming Sim|Platformer|Indie|RPG|City Builder|Tower Defense|Souls-like,False,False,True,18.0,休闲|独立,False,50-199,tag:Platformer
+122167,Sample Game 122167,game,18,5,Puzzle|City Builder|Simulation|Tower Defense|Colony Sim,False,False,False,198.0,角色扮演|独立,False,10-49,tag:City Builder
+122396,Sample Game 122396,game,182,16,Puzzle|Farming Sim|Souls-like|Platformer|Strategy|Visual Novel|Tower Defense|RPG|Simulation|Roguelike|Indie|Action|Roguelite|City Builder|Colony Sim|Adventure,False,False,False,198.0,独立|休闲,False,50-199,tag:Action
+122410,Sample Game 122410,game,231,5,Shooter|Farming Sim|Puzzle|Simulation|RPG,False,False,False,98.0,动作|冒险,False,200-999,tag:RPG
+122435,Sample Game 122435,game,3722,12,Roguelite|Roguelike|Souls-like|Indie|Metroidvania|City Builder|Visual Novel|Tower Defense|Shooter|Adventure|Racing|Puzzle,False,False,True,18.0,冒险|策略,False,1k-5k,tag:Puzzle
+122437,Sample Game 122437,game,2056,16,Adventure|Tower Defense|Puzzle|Racing|Shooter|Platformer|Indie|Metroidvania|Visual Novel|Roguelike|Simulation|Roguelite|Souls-like|Strategy|City Builder|Farming Sim,False,False,True,48.0,模拟|角色扮演,False,1k-5k,tag:Indie
+122489,Sample Game 122489,game,4,12,Roguelite|City Builder|Visual Novel|Platformer|Metroidvania|Action|RPG|Souls-like|Puzzle|Deckbuilder|Indie|Strategy,False,False,False,198.0,角色扮演|独立,False,1-9,fill
+122547,Sample Game 122547,game,1,8,Strategy|Deckbuilder|City Builder|Colony Sim|Shooter|Metroidvania|Adventure|Visual Novel,False,False,True,18.0,冒险|休闲,False,1-9,tag:Strategy
+122554,Sample Game 122554,game,4,12,Colony Sim|Action|Visual Novel|Tower Defense|Roguelite|Farming Sim|Adventure|Shooter|Indie|Souls-like|Roguelike|Metroidvania,False,False,True,18.0,冒险|动作,False,1-9,fill
+122730,Sample Game 122730,game,30,8,Visual Novel|Colony Sim|Indie|Tower Defense|Platformer|City Builder|Simulation|Farming Sim,False,False,False,198.0,角色扮演|休闲,False,10-49,fill
+122753,Sample Game 122753,game,3474,12,Platformer|City Builder|Visual Novel|Farming Sim|Strategy|Racing|Roguelike|Simulation|RPG|Action|Souls-like|Puzzle,False,False,False,18.0,角色扮演|冒险,False,1k-5k,fill
+122762,Sample Game 122762,game,94016,12,Roguelite|Action|Tower Defense|Colony Sim|Strategy|City Builder|Roguelike|Racing|Shooter|Metroidvania|Farming Sim|Simulation,False,False,True,0.0,角色扮演|独立,False,5k+,tag:City Builder
+122788,Sample Game 122788,game,189,8,Farming Sim|Roguelike|Strategy|Puzzle|Roguelite|Platformer|Simulation|Racing,False,False,True,98.0,模拟|休闲,False,50-199,tag:Racing
+122818,Sample Game 122818,game,2730,12,Roguelite|Adventure|Visual Novel|Shooter|Roguelike|Platformer|Souls-like|Racing|Indie|Deckbuilder|RPG|Strategy,False,False,True,98.0,策略|休闲,False,1k-5k,tag:Adventure
+122832,Sample Game 122832,game,882,12,City Builder|Roguelite|Tower Defense|Adventure|Roguelike|Shooter|Indie|Racing|Visual Novel|Puzzle|Colony Sim|Deckbuilder,False,False,True,18.0,冒险|角色扮演,False,200-999,tag:Racing
+122924,Sample Game 122924,game,4,8,Metroidvania|RPG|Racing|Tower Defense|Simulation|Action|Souls-like|Colony Sim,False,False,True,0.0,策略|独立,False,1-9,tag:Souls-like
+122954,Sample Game 122954,game,152,3,Adventure|Colony Sim|Racing,False,False,True,48.0,冒险|动作,False,50-199,tag:Adventure
+123005,Sample Game 123005,game,11634,0,,False,False,True,0.0,动作|策略,False,5k+,fill
+123070,Sample Game 123070,game,9168,16,Shooter|Adventure|Puzzle|Deckbuilder|Souls-like|Visual Novel|Roguelite|Farming Sim|RPG|Racing|Simulation|Platformer|Strategy|Roguelike|Indie|Metroidvania,False,False,False,48.0,休闲|冒险,False,5k+,tag:Roguelike
+123100,Sample Game 123100,game,392,5,Action|Farming Sim|Shooter|Metroidvania|Strategy,False,False,True,98.0,策略|角色扮演,False,200-999,tag:Strategy
+123195,Sample Game 123195,game,43,8,Roguelite|Shooter|Simulation|Deckbuilder|Indie|Puzzle|Platformer|City Builder,False,False,True,0.0,动作|模拟,False,10-49,tag:Roguelite
+123215,Sample Game 123215,game,1583,12,Visual Novel|Colony Sim|Platformer|Deckbuilder|Metroidvania|RPG|Adventure|Action|City Builder|Strategy|Tower Defense|Roguelite,False,False,True,18.0,冒险|模拟,False,1k-5k,tag:RPG
+123216,Sample Game 123216,game,14,12,Metroidvania|Roguelike|Adventure|Shooter|RPG|Tower Defense|Deckbuilder|Puzzle|Platformer|Simulation|Strategy|Action,False,False,True,18.0,模拟|休闲,False,10-49,tag:Deckbuilder
+123263,Sample Game 123263,game,1218,12,Simulation|Colony Sim|Deckbuilder|Indie|RPG|Adventure|Tower Defense|Action|Metroidvania|Roguelite|Racing|City Builder,False,False,False,198.0,策略|休闲,False,1k-5k,fill
+123283,Sample Game 123283,game,613,16,Action|Colony Sim|Roguelike|Souls-like|Indie|Adventure|Shooter|Roguelite|Strategy|Racing|Simulation|Deckbuilder|RPG|City Builder|Platformer|Farming Sim,False,False,True,98.0,休闲|策略,False,200-999,tag:Roguelite
+123287,Sample Game 123287,game,4656,0,,False,False,True,198.0,动作|策略,False,1k-5k,fill
+123333,Sample Game 123333,game,3,12,Metroidvania|Tower Defense|City Builder|Farming Sim|RPG|Indie|Simulation|Shooter|Racing|Platformer|Action|Puzzle,False,False,False,0.0,冒险|策略,False,1-9,tag:Platformer
+123376,Sample Game 123376,game,240,16,Tower Defense|Platformer|Shooter|City Builder|Metroidvania|Simulation|Farming Sim|Puzzle|Strategy|Action|Racing|Visual Novel|Indie|Colony Sim|Roguelike|Deckbuilder,False,False,True,98.0,独立|动作,False,200-999,tag:Strategy
+123405,Sample Game 123405,game,152,5,Visual Novel|Strategy|Indie|Puzzle|Action,False,False,True,0.0,模拟|动作,False,50-199,tag:Action
+123589,Sample Game 123589,game,130,8,RPG|Tower Defense|Colony Sim|Deckbuilder|Shooter|Strategy|Simulation|Puzzle,False,False,True,48.0,独立|模拟,False,50-199,tag:Simulation
+123639,Sample Game 123639,game,112,8,Platformer|Farming Sim|Strategy|Adventure|Tower Defense|Puzzle|Shooter|Colony Sim,False,False,True,0.0,模拟|独立,False,50-199,tag:Strategy
+123668,Sample Game 123668,game,46,5,Visual Novel|Tower Defense|Roguelike|Puzzle|Shooter,False,False,False,0.0,动作|策略,False,10-49,fill
+123697,Sample Game 123697,game,1106,12,Indie|Simulation|RPG|Visual Novel|Metroidvania|Adventure|Shooter|Tower Defense|Colony Sim|Platformer|Roguelike|City Builder,False,False,True,48.0,冒险|模拟,False,1k-5k,tag:RPG
+123753,Sample Game 123753,game,4,0,,False,False,True,0.0,角色扮演|策略,False,1-9,fill
+123805,Sample Game 123805,game,93,5,Shooter|Tower Defense|Action|Metroidvania|Colony Sim,False,False,True,48.0,动作|角色扮演,False,50-199,tag:Shooter
+123843,Sample Game 123843,game,381,3,Simulation|Puzzle|City Builder,False,False,False,98.0,动作|策略,False,200-999,tag:City Builder
+123872,Sample Game 123872,game,125,16,Visual Novel|Indie|Tower Defense|City Builder|Platformer|Strategy|Colony Sim|Souls-like|Roguelike|Racing|Roguelite|Deckbuilder|RPG|Metroidvania|Action|Shooter,False,False,False,0.0,冒险|模拟,False,50-199,tag:Tower Defense
+123942,Sample Game 123942,game,25,16,Deckbuilder|City Builder|Farming Sim|Tower Defense|Shooter|Souls-like|Visual Novel|Simulation|Metroidvania|Platformer|Puzzle|Roguelite|RPG|Racing|Adventure|Strategy,False,False,False,18.0,角色扮演|模拟,False,10-49,tag:RPG
+123951,Sample Game 123951,game,102,16,Tower Defense|Souls-like|Simulation|Platformer|Colony Sim|Adventure|Roguelike|Roguelite|Deckbuilder|City Builder|RPG|Visual Novel|Puzzle|Shooter|Indie|Racing,False,False,False,98.0,模拟|动作,False,50-199,tag:Colony Sim
+123961,Sample Game 123961,game,1390,16,Adventure|City Builder|Shooter|Puzzle|Metroidvania|Tower Defense|RPG|Platformer|Indie|Racing|Farming Sim|Roguelite|Visual Novel|Action|Deckbuilder|Colony Sim,False,False,True,98.0,独立|模拟,False,1k-5k,tag:City Builder
+124028,Sample Game 124028,game,1629,16,Simulation|RPG|Puzzle|Roguelike|Indie|Adventure|Deckbuilder|Metroidvania|Shooter|Racing|City Builder|Visual Novel|Tower Defense|Farming Sim|Platformer|Roguelite,False,False,True,18.0,休闲|策略,False,1k-5k,tag:Roguelite
+124043,Sample Game 124043,game,51,8,Puzzle|Action|Farming Sim|Colony Sim|Racing|Roguelite|City Builder|Shooter,False,False,False,198.0,动作|冒险,False,50-199,tag:Farming Sim
+124069,Sample Game 124069,game,18,16,Souls-like|Roguelite|Shooter|Farming Sim|Visual Novel|Adventure|Indie|Roguelike|Action|Simulation|Deckbuilder|Racing|Metroidvania|Strategy|Platformer|Puzzle,False,False,True,198.0,角色扮演|休闲,False,10-49,tag:Metroidvania
+124080,Sample Game 124080,game,1087,8,Visual Novel|Metroidvania|Farming Sim|Tower Defense|RPG|Roguelite|Adventure|Deckbuilder,False,False,False,98.0,冒险|模拟,False,1k-5k,tag:Adventure
+124136,Sample Game 124136,game,349,8,Tower Defense|Action|Indie|Platformer|Deckbuilder|Roguelike|Racing|Metroidvania,False,False,True,0.0,独立|动作,False,200-999,tag:Deckbuilder
+124157,Sample Game 124157,game,1099,16,Racing|Indie|Farming Sim|Colony Sim|Shooter|Puzzle|Strategy|RPG|Metroidvania|Roguelite|Adventure|Platformer|Tower Defense|Action|Roguelike|Souls-like,False,False,False,48.0,冒险|策略,False,1k-5k,tag:Tower Defense
+124316,Sample Game 124316,game,28,0,,False,False,False,98.0,冒险|休闲,False,10-49,fill
+124338,Sample Game 124338,game,14,8,Shooter|Metroidvania|Roguelite|Racing|Strategy|Tower Defense|Colony Sim|Farming Sim,False,False,True,18.0,独立|冒险,False,10-49,tag:Tower Defense
+124366,Sample Game 124366,game,2093,8,Platformer|Souls-like|RPG|Visual Novel|Colony Sim|Metroidvania|Action|Deckbuilder,False,False,True,98.0,休闲|策略,False,1k-5k,fill
+124371,Sample Game 124371,game,22486,12,Platformer|Shooter|Souls-like|Visual Novel|Roguelite|Strategy|Action|Indie|Metroidvania|Farming Sim|Puzzle|City Builder,False,False,True,198.0,独立|角色扮演,False,5k+,tag:Strategy
+124387,Sample Game 124387,game,345,12,Roguelite|Indie|Platformer|Shooter|Action|RPG|Roguelike|Metroidvania|Colony Sim|Deckbuilder|Simulation|Visual Novel,False,False,True,18.0,策略|模拟,False,200-999,tag:Roguelike
+124436,Sample Game 124436,game,5423,8,Tower Defense|Indie|Roguelike|Colony Sim|Souls-like|Roguelite|Puzzle|Adventure,False,False,True,18.0,动作|角色扮演,False,5k+,tag:Souls-like
+124488,Sample Game 124488,game,43,16,Roguelike|Deckbuilder|Metroidvania|Tower Defense|Simulation|Strategy|Indie|Action|Puzzle|Shooter|Roguelite|Visual Novel|Platformer|Souls-like|City Builder|Farming Sim,False,False,True,0.0,冒险|模拟,False,10-49,fill
+124537,Sample Game 124537,game,27,16,Souls-like|Puzzle|Colony Sim|RPG|Visual Novel|Racing|Indie|Tower Defense|Roguelike|Deckbuilder|Simulation|Adventure|Platformer|Shooter|Farming Sim|Roguelite,False,False,True,48.0,角色扮演|冒险,False,10-49,tag:Indie
+124544,Sample Game 124544,game,9438,16,Souls-like|Roguelike|Puzzle|Simulation|Visual Novel|Racing|Roguelite|Metroidvania|Tower Defense|Colony Sim|Adventure|Platformer|Deckbuilder|Strategy|Indie|Action,False,False,True,0.0,冒险|策略,False,5k+,fill
+124546,Sample Game 124546,game,8,12,RPG|Simulation|Roguelite|Racing|City Builder|Shooter|Platformer|Souls-like|Indie|Farming Sim|Deckbuilder|Strategy,False,False,True,18.0,独立|角色扮演,False,1-9,tag:Platformer
+124573,Sample Game 124573,game,5,16,Adventure|Puzzle|Farming Sim|Racing|Action|Souls-like|RPG|Simulation|Visual Novel|Roguelite|Indie|Shooter|Roguelike|Deckbuilder|Strategy|Platformer,False,False,False,98.0,模拟|冒险,False,1-9,tag:Adventure
+124628,Sample Game 124628,game,30,5,RPG|Puzzle|Deckbuilder|Metroidvania|Simulation,False,False,False,48.0,模拟|独立,False,10-49,tag:Deckbuilder
+124656,Sample Game 124656,game,3810,16,Roguelike|Tower Defense|Farming Sim|Strategy|City Builder|Simulation|RPG|Colony Sim|Action|Adventure|Racing|Indie|Metroidvania|Souls-like|Roguelite|Visual Novel,False,False,True,0.0,模拟|动作,False,1k-5k,tag:Souls-like
+124718,Sample Game 124718,game,33676,12,Farming Sim|Indie|Roguelite|Simulation|Platformer|City Builder|Souls-like|Racing|Strategy|Tower Defense|Deckbuilder|Visual Novel,False,False,True,198.0,独立|模拟,False,5k+,tag:Farming Sim
+124771,Sample Game 124771,game,135,12,Roguelike|Action|Strategy|Deckbuilder|Colony Sim|Roguelite|Souls-like|Farming Sim|Simulation|Tower Defense|Adventure|Racing,False,False,True,0.0,模拟|休闲,False,50-199,tag:Simulation
+124810,Sample Game 124810,game,6,8,Souls-like|Strategy|RPG|Puzzle|Roguelike|Colony Sim|Metroidvania|Adventure,False,False,True,198.0,独立|模拟,False,1-9,tag:Adventure
+124860,Sample Game 124860,game,14,3,Shooter|Roguelike|Visual Novel,False,False,True,198.0,角色扮演|休闲,False,10-49,tag:Roguelike
+125110,Sample Game 125110,game,501,3,Simulation|Souls-like|Racing,False,False,False,98.0,冒险|模拟,False,200-999,tag:Simulation
+125183,Sample Game 125183,game,137,12,Deckbuilder|Souls-like|Simulation|Visual Novel|Colony Sim|RPG|City Builder|Platformer|Shooter|Adventure|Roguelike|Strategy,False,False,False,48.0,模拟|角色扮演,False,50-199,fill
+125359,Sample Game 125359,game,23,0,,False,False,True,198.0,冒险|休闲,False,10-49,fill
+125431,Sample Game 125431,game,321,16,Farming Sim|Platformer|Action|Colony Sim|Simulation|Tower Defense|City Builder|Roguelite|Shooter|RPG|Deckbuilder|Metroidvania|Adventure|Indie|Puzzle|Visual Novel,False,False,True,0.0,模拟|策略,False,200-999,tag:Shooter
+125616,Sample Game 125616,game,43,16,Roguelike|Adventure|Farming Sim|Action|Shooter|Simulation|Colony Sim|Metroidvania|Strategy|Roguelite|RPG|Racing|Visual Novel|Platformer|Deckbuilder|City Builder,False,False,True,48.0,动作|策略,False,10-49,tag:Metroidvania
+125638,Sample Game 125638,game,13942,3,Puzzle|Strategy|Farming Sim,False,False,True,0.0,冒险|独立,False,5k+,fill
+125845,Sample Game 125845,game,13923,8,RPG|Indie|Simulation|City Builder|Shooter|Tower Defense|Roguelike|Visual Novel,False,False,True,48.0,角色扮演|动作,False,5k+,tag:Shooter
+125864,Sample Game 125864,game,5,16,Strategy|Action|Roguelite|Tower Defense|Visual Novel|Adventure|Farming Sim|Puzzle|Simulation|Deckbuilder|Indie|City Builder|Colony Sim|Metroidvania|Souls-like|Racing,False,False,False,48.0,策略|冒险,False,1-9,tag:Colony Sim
+125883,Sample Game 125883,game,1,16,Visual Novel|Simulation|Roguelike|City Builder|Platformer|Souls-like|Roguelite|Puzzle|Adventure|Colony Sim|Farming Sim|Tower Defense|Metroidvania|Shooter|Racing|RPG,False,False,False,18.0,独立|角色扮演,False,1-9,tag:Colony Sim
+125906,Sample Game 125906,game,5,0,,False,False,False,18.0,策略|冒险,False,1-9,fill
+126056,Sample Game 126056,game,346,5,Roguelite|RPG|Farming Sim|Platformer|Colony Sim,False,False,True,0.0,角色扮演|动作,False,200-999,fill
+126114,Sample Game 126114,game,1278,0,,False,False,True,198.0,冒险|动作,False,1k-5k,fill
+126303,Sample Game 126303,game,64,5,Souls-like|Puzzle|Farming Sim|Metroidvania|Racing,False,False,False,18.0,角色扮演|冒险,False,50-199,tag:Farming Sim
+126349,Sample Game 126349,game,8,16,Indie|Action|Simulation|Souls-like|Roguelite|Roguelike|RPG|City Builder|Shooter|Adventure|Farming Sim|Colony Sim|Platformer|Racing|Deckbuilder|Puzzle,False,False,False,48.0,动作|休闲,False,1-9,tag:Indie
+126358,Sample Game 126358,game,15055,16,Tower Defense|Roguelike|Farming Sim|Roguelite|Platformer|Metroidvania|Puzzle|Strategy|Souls-like|Action|Racing|Simulation|Deckbuilder|Colony Sim|Shooter|City Builder,False,False,False,0.0,休闲|冒险,False,5k+,tag:Puzzle
+126371,Sample Game 126371,game,1714,0,,False,False,True,98.0,休闲|角色扮演,False,1k-5k,fill
+126399,Sample Game 126399,game,135791,12,Puzzle|Indie|Action|Platformer|Strategy|Shooter|Souls-like|Adventure|Deckbuilder|Farming Sim|Colony Sim|Roguelite,False,False,True,18.0,冒险|休闲,False,5k+,tag:Action
+126422,Sample Game 126422,game,33,16,Simulation|Deckbuilder|Adventure|Shooter|Tower Defense|Visual Novel|Farming Sim|Strategy|City Builder|Colony Sim|Souls-like|RPG|Platformer|Racing|Roguelike|Indie,False,False,True,98.0,模拟|冒险,False,10-49,tag:Tower Defense
+126480,Sample Game 126480,game,2,5,Deckbuilder|Souls-like|Platformer|Colony Sim|Adventure,False,False,True,18.0,策略|模拟,False,1-9,tag:Colony Sim
+126612,Sample Game 126612,game,3085,3,Racing|Colony Sim|Shooter,False,False,True,18.0,独立|角色扮演,False,1k-5k,tag:Colony Sim
+126656,Sample Game 126656,game,37,3,Strategy|RPG|Action,False,False,False,18.0,角色扮演|休闲,False,10-49,tag:Strategy
+126681,Sample Game 126681,game,27,0,,False,False,True,48.0,模拟|休闲,False,10-49,fill
+126718,Sample Game 126718,game,6,16,Deckbuilder|Tower Defense|Farming Sim|Metroidvania|Roguelike|Colony Sim|Strategy|RPG|Puzzle|Action|Shooter|Simulation|Adventure|Souls-like|City Builder|Platformer,False,False,True,18.0,策略|模拟,False,1-9,tag:City Builder
+126754,Sample Game 126754,game,1335,16,Strategy|Racing|Puzzle|City Builder|Metroidvania|Visual Novel|Action|Shooter|Souls-like|RPG|Simulation|Farming Sim|Roguelite|Roguelike|Deckbuilder|Colony Sim,False,False,True,198.0,动作|策略,False,1k-5k,tag:Simulation
+126814,Sample Game 126814,game,528,16,Puzzle|City Builder|Indie|Adventure|Simulation|Strategy|Action|Farming Sim|Roguelite|Tower Defense|Deckbuilder|Roguelike|Souls-like|Visual Novel|Colony Sim|Shooter,False,False,True,18.0,策略|角色扮演,False,200-999,fill
+126835,Sample Game 126835,game,92696,0,,False,False,True,0.0,策略|休闲,False,5k+,fill
+126844,Sample Game 126844,game,65745,16,Roguelike|Indie|Tower Defense|Puzzle|City Builder|Simulation|Platformer|Racing|Adventure|Action|Visual Novel|Farming Sim|Deckbuilder|Metroidvania|Roguelite|Souls-like,False,False,True,48.0,冒险|角色扮演,False,5k+,tag:Roguelite
+126910,Sample Game 126910,game,30995,8,Platformer|Souls-like|Racing|Strategy|Farming Sim|Roguelite|Visual Novel|Tower Defense,False,False,True,48.0,独立|策略,False,5k+,tag:Platformer
+127006,Sample Game 127006,game,332,12,Shooter|Visual Novel|Puzzle|Roguelike|Indie|Farming Sim|City Builder|Simulation|Metroidvania|Tower Defense|Souls-like|Platformer,False,False,True,18.0,模拟|冒险,False,200-999,fill
+127019,Sample Game 127019,game,160496,12,Deckbuilder|City Builder|Visual Novel|Indie|Action|Racing|Shooter|Simulation|Roguelike|Farming Sim|Adventure|Roguelite,False,False,True,198.0,冒险|模拟,False,5k+,tag:City Builder
+127053,Sample Game 127053,game,63254,12,Colony Sim|Puzzle|Deckbuilder|Roguelike|Roguelite|Strategy|Metroidvania|Simulation|Indie|RPG|Platformer|Souls-like,False,False,True,98.0,模拟|独立,False,5k+,tag:Indie
+127097,Sample Game 127097,game,92,8,Deckbuilder|Visual Novel|Shooter|Tower Defense|City Builder|Puzzle|Action|Souls-like,False,False,False,98.0,冒险|独立,False,50-199,tag:City Builder
+127195,Sample Game 127195,game,27,8,Roguelike|Visual Novel|Souls-like|Simulation|Colony Sim|Adventure|Platformer|Puzzle,False,False,True,48.0,独立|角色扮演,False,10-49,tag:Puzzle
+127204,Sample Game 127204,game,96,16,Shooter|RPG|Farming Sim|Souls-like|Adventure|City Builder|Simulation|Strategy|Visual Novel|Indie|Deckbuilder|Roguelike|Roguelite|Metroidvania|Colony Sim|Action,False,False,True,48.0,动作|角色扮演,False,50-199,fill
+127436,Sample Game 127436,game,2881,12,Strategy|Adventure|Shooter|Platformer|Deckbuilder|Tower Defense|Visual Novel|Farming Sim|Simulation|Metroidvania|Racing|City Builder,False,False,True,0.0,休闲|模拟,False,1k-5k,tag:Tower Defense
+127447,Sample Game 127447,game,17,16,Deckbuilder|Adventure|Visual Novel|Souls-like|Farming Sim|Racing|Action|Simulation|Tower Defense|Colony Sim|Shooter|Roguelike|Roguelite|City Builder|Metroidvania|Puzzle,False,False,True,0.0,冒险|动作,False,10-49,tag:Colony Sim
+127603,Sample Game 127603,game,1,16,Action|Metroidvania|Deckbuilder|RPG|Tower Defense|Roguelite|Strategy|Puzzle|City Builder|Shooter|Simulation|Visual Novel|Colony Sim|Farming Sim|Platformer|Adventure,False,False,False,0.0,模拟|休闲,False,1-9,tag:City Builder
+127626,Sample Game 127626,game,98283,8,Action|Roguelite|Puzzle|Shooter|Racing|City Builder|Adventure|Metroidvania,False,False,False,18.0,休闲|角色扮演,False,5k+,tag:Racing
+127715,Sample Game 127715,game,249,16,Platformer|Farming Sim|Visual Novel|Roguelite|Colony Sim|Adventure|Deckbuilder|Metroidvania|Simulation|Racing|RPG|Action|City Builder|Tower Defense|Souls-like|Strategy,False,False,False,98.0,冒险|休闲,False,200-999,tag:Souls-like
+127851,Sample Game 127851,game,1,3,Deckbuilder|Farming Sim|Puzzle,False,False,True,18.0,角色扮演|冒险,False,1-9,tag:Puzzle
+127869,Sample Game 127869,game,16119,5,Visual Novel|City Builder|Colony Sim|Indie|Farming Sim,False,False,True,198.0,策略|独立,False,5k+,tag:Farming Sim
+127911,Sample Game 127911,game,9846,5,Souls-like|Indie|Tower Defense|Adventure|Visual Novel,False,False,True,18.0,模拟|策略,False,5k+,tag:Souls-like
+127936,Sample Game 127936,game,137451,3,Puzzle|Tower Defense|Indie,False,False,False,198.0,动作|休闲,False,5k+,tag:Tower Defense
+127956,Sample Game 127956,game,1,16,Racing|Simulation|Roguelike|Visual Novel|Tower Defense|Adventure|Puzzle|RPG|City Builder|Metroidvania|Souls-like|Strategy|Deckbuilder|Shooter|Indie|Colony Sim,False,False,True,0.0,模拟|策略,False,1-9,tag:Roguelike
+128114,Sample Game 128114,game,222,5,Shooter|Racing|Roguelite|Platformer|Adventure,False,False,True,98.0,角色扮演|动作,False,200-999,fill
+128155,Sample Game 128155,game,1,16,Action|City Builder|Racing|Tower Defense|Visual Novel|Simulation|Souls-like|RPG|Deckbuilder|Roguelike|Platformer|Roguelite|Strategy|Colony Sim|Puzzle|Indie,False,False,False,0.0,策略|冒险,False,1-9,tag:Simulation
+128225,Sample Game 128225,game,101,12,Roguelite|Action|Simulation|Indie|Shooter|Farming Sim|Deckbuilder|Metroidvania|Adventure|Tower Defense|City Builder|Platformer,False,False,False,48.0,策略|动作,False,50-199,fill
+128293,Sample Game 128293,game,2,5,Farming Sim|Action|Tower Defense|RPG|Visual Novel,False,False,True,98.0,独立|动作,False,1-9,tag:Farming Sim
+128348,Sample Game 128348,game,4392,3,RPG|Roguelike|Shooter,False,False,True,48.0,独立|策略,False,1k-5k,tag:RPG
+128368,Sample Game 128368,game,679,3,Tower Defense|Deckbuilder|Visual Novel,False,False,False,48.0,独立|模拟,False,200-999,fill
+128408,Sample Game 128408,game,165,8,Adventure|Simulation|Action|Metroidvania|Platformer|RPG|Deckbuilder|Strategy,False,False,False,98.0,独立|冒险,False,50-199,tag:Action
+128444,Sample Game 128444,game,42,8,Indie|Adventure|Action|Roguelike|Puzzle|Farming Sim|Strategy|Shooter,False,False,True,98.0,独立|动作,False,10-49,tag:Farming Sim
+128500,Sample Game 128500,game,5,8,Roguelite|Racing|Indie|Colony Sim|Tower Defense|Visual Novel|Shooter|Adventure,False,False,True,198.0,独立|动作,False,1-9,tag:Racing
+128529,Sample Game 128529,game,25748,5,RPG|Visual Novel|Racing|Deckbuilder|Shooter,False,False,True,18.0,模拟|独立,False,5k+,fill
+128553,Sample Game 128553,game,441,16,RPG|Roguelike|Platformer|Action|Indie|Racing|Metroidvania|Tower Defense|Farming Sim|Shooter|Simulation|Puzzle|Roguelite|Visual Novel|City Builder|Souls-like,False,False,False,198.0,策略|角色扮演,False,200-999,tag:Tower Defense
+128855,Sample Game 128855,game,59,0,,False,False,True,98.0,独立|策略,False,50-199,fill
+128905,Sample Game 128905,game,42070,5,Roguelike|RPG|Roguelite|Racing|Strategy,False,False,True,198.0,动作|冒险,False,5k+,tag:Strategy
+128957,Sample Game 128957,game,104,12,Action|Simulation|RPG|Souls-like|Tower Defense|Roguelite|Metroidvania|City Builder|Platformer|Farming Sim|Puzzle|Shooter,False,False,True,198.0,模拟|冒险,False,50-199,tag:Farming Sim
+129192,Sample Game 129192,game,13,0,,False,False,False,18.0,策略|动作,False,10-49,fill
+129212,Sample Game 129212,game,834,5,Deckbuilder|Strategy|Shooter|Adventure|Visual Novel,False,False,True,198.0,动作|独立,False,200-999,fill
+129234,Sample Game 129234,game,3449,3,Racing|Tower Defense|Roguelike,False,False,False,0.0,独立|冒险,False,1k-5k,fill
+129267,Sample Game 129267,game,5,5,Shooter|Tower Defense|Adventure|Indie|Platformer,False,False,True,48.0,模拟|策略,False,1-9,fill
+129315,Sample Game 129315,game,4,12,Tower Defense|Action|Deckbuilder|Adventure|Metroidvania|RPG|Shooter|Platformer|Souls-like|City Builder|Puzzle|Simulation,False,False,True,48.0,休闲|策略,False,1-9,tag:Adventure
+129421,Sample Game 129421,game,2339,3,Racing|Adventure|Colony Sim,False,False,True,198.0,角色扮演|冒险,False,1k-5k,tag:Colony Sim
+129571,Sample Game 129571,game,107199,16,Shooter|Visual Novel|Souls-like|Strategy|Platformer|City Builder|Roguelite|Indie|Tower Defense|Simulation|Metroidvania|Deckbuilder|Colony Sim|RPG|Adventure|Action,False,False,True,98.0,角色扮演|模拟,False,5k+,tag:Strategy
+129605,Sample Game 129605,game,1,5,Visual Novel|Tower Defense|RPG|Racing|Indie,False,False,True,0.0,独立|模拟,False,1-9,tag:Visual Novel
+129642,Sample Game 129642,game,2,0,,False,False,True,48.0,独立|角色扮演,False,1-9,fill
+129737,Sample Game 129737,game,2,3,Platformer|Deckbuilder|Roguelike,False,False,False,48.0,休闲|动作,False,1-9,fill
+129760,Sample Game 129760,game,1378,12,Strategy|Shooter|Action|Farming Sim|Roguelite|Platformer|Puzzle|Adventure|Deckbuilder|Metroidvania|City Builder|Souls-like,False,False,True,198.0,动作|独立,False,1k-5k,tag:Souls-like
+129803,Sample Game 129803,game,9205,16,Souls-like|Strategy|Puzzle|Farming Sim|Metroidvania|RPG|Visual Novel|Indie|Shooter|Colony Sim|Roguelike|Roguelite|Deckbuilder|Tower Defense|Simulation|City Builder,False,False,False,98.0,独立|策略,False,5k+,tag:Strategy
+129825,Sample Game 129825,game,3072,5,RPG|Racing|Platformer|Shooter|Tower Defense,False,False,False,0.0,角色扮演|独立,False,1k-5k,tag:Shooter
+129829,Sample Game 129829,game,1,12,Platformer|Tower Defense|Roguelite|Roguelike|Metroidvania|Racing|Simulation|Colony Sim|RPG|Souls-like|Shooter|Strategy,False,False,False,98.0,休闲|模拟,False,1-9,tag:Platformer
+129907,Sample Game 129907,game,4,16,Simulation|Tower Defense|Indie|Roguelike|Roguelite|Souls-like|Farming Sim|RPG|Shooter|Visual Novel|Strategy|Action|Colony Sim|Racing|Deckbuilder|Metroidvania,False,False,True,0.0,独立|动作,False,1-9,tag:Deckbuilder
+130001,Sample Game 130001,game,1794,5,Racing|Deckbuilder|Puzzle|Roguelite|Roguelike,False,False,False,48.0,动作|角色扮演,False,1k-5k,tag:Puzzle
+130014,Sample Game 130014,game,7,12,Action|Puzzle|Metroidvania|Farming Sim|Shooter|Indie|Visual Novel|Deckbuilder|Roguelite|Platformer|Racing|Strategy,False,False,True,48.0,策略|冒险,False,1-9,tag:Roguelite
+130020,Sample Game 130020,game,9759,5,Visual Novel|Simulation|Metroidvania|Adventure|Platformer,False,False,False,18.0,角色扮演|冒险,False,5k+,tag:Visual Novel
+130044,Sample Game 130044,game,168320,12,Racing|Action|City Builder|Adventure|RPG|Platformer|Shooter|Souls-like|Tower Defense|Colony Sim|Roguelike|Deckbuilder,False,False,True,198.0,独立|角色扮演,False,5k+,tag:Shooter
+130063,Sample Game 130063,game,13065,12,Metroidvania|Strategy|Shooter|Farming Sim|Roguelike|Visual Novel|Action|Colony Sim|City Builder|Platformer|Racing|Roguelite,False,False,False,18.0,冒险|策略,False,5k+,tag:Racing
+130198,Sample Game 130198,game,319,0,,False,False,True,98.0,冒险|休闲,False,200-999,fill
+130244,Sample Game 130244,game,1227,0,,False,False,False,48.0,模拟|独立,False,1k-5k,fill
+130247,Sample Game 130247,game,32,3,Platformer|Colony Sim|Adventure,False,False,True,0.0,冒险|休闲,False,10-49,fill
+130260,Sample Game 130260,game,2,16,Adventure|Farming Sim|Puzzle|City Builder|Platformer|Tower Defense|Deckbuilder|Racing|Visual Novel|Roguelite|Colony Sim|Souls-like|Shooter|Strategy|Metroidvania|Simulation,False,False,True,48.0,动作|策略,False,1-9,tag:Strategy
+130352,Sample Game 130352,game,76,0,,False,False,True,18.0,策略|冒险,False,50-199,fill
+130367,Sample Game 130367,game,15,3,Simulation|Roguelike|Puzzle,False,False,True,98.0,冒险|独立,False,10-49,fill
+130420,Sample Game 130420,game,5,12,Action|Roguelike|Tower Defense|Visual Novel|Racing|Souls-like|Shooter|Deckbuilder|Roguelite|Colony Sim|Adventure|RPG,False,False,True,0.0,动作|休闲,False,1-9,tag:Racing
+130549,Sample Game 130549,game,192,16,City Builder|Metroidvania|Souls-like|Deckbuilder|Roguelike|Adventure|Tower Defense|Racing|Roguelite|RPG|Visual Novel|Simulation|Strategy|Colony Sim|Indie|Platformer,False,False,True,48.0,动作|休闲,False,50-199,tag:RPG
+130604,Sample Game 130604,game,2562,5,Action|Souls-like|Roguelike|Tower Defense|Indie,False,False,False,48.0,独立|休闲,False,1k-5k,tag:Roguelike
+130634,Sample Game 130634,game,72,3,Visual Novel|Roguelike|Colony Sim,False,False,True,98.0,策略|休闲,False,50-199,fill
+130639,Sample Game 130639,game,18,5,Adventure|Indie|Racing|Souls-like|Shooter,False,False,False,0.0,策略|模拟,False,10-49,fill
+130677,Sample Game 130677,game,148,8,Action|Platformer|Colony Sim|Visual Novel|RPG|Roguelite|Strategy|Shooter,False,False,True,18.0,角色扮演|休闲,False,50-199,fill
+130729,Sample Game 130729,game,606,3,Colony Sim|Roguelike|Farming Sim,False,False,False,18.0,冒险|独立,False,200-999,fill
+130764,Sample Game 130764,game,2,12,Colony Sim|Souls-like|Visual Novel|Roguelike|RPG|Tower Defense|Action|Racing|Platformer|Simulation|Roguelite|Strategy,False,False,True,48.0,模拟|休闲,False,1-9,fill
+130878,Sample Game 130878,game,1,12,Tower Defense|Souls-like|City Builder|Metroidvania|Action|Adventure|Shooter|Colony Sim|RPG|Puzzle|Strategy|Roguelite,False,False,True,0.0,休闲|动作,False,1-9,tag:Metroidvania
+130891,Sample Game 130891,game,3,5,Tower Defense|Racing|Roguelite|Metroidvania|Souls-like,False,False,True,18.0,模拟|角色扮演,False,1-9,tag:Metroidvania
+130921,Sample Game 130921,game,37,0,,False,False,True,18.0,冒险|动作,False,10-49,fill
+130990,Sample Game 130990,game,4036,8,Puzzle|Deckbuilder|Indie|Simulation|Farming Sim|City Builder|Roguelike|Strategy,False,False,True,98.0,独立|冒险,False,1k-5k,fill
+131078,Sample Game 131078,game,84222,5,Simulation|Strategy|Visual Novel|Roguelite|Adventure,False,False,True,18.0,模拟|角色扮演,False,5k+,tag:Adventure
+131168,Sample Game 131168,game,113693,16,Racing|Indie|Shooter|Souls-like|Metroidvania|Platformer|Strategy|RPG|Action|Simulation|Visual Novel|Puzzle|Tower Defense|Roguelite|Deckbuilder|Colony Sim,False,False,True,98.0,策略|动作,False,5k+,tag:Metroidvania
+131190,Sample Game 131190,game,4750,3,Racing|City Builder|Strategy,False,False,True,98.0,休闲|动作,False,1k-5k,tag:Racing
+131246,Sample Game 131246,game,278,8,Colony Sim|Platformer|Puzzle|Souls-like|Deckbuilder|Shooter|RPG|Farming Sim,False,False,True,198.0,角色扮演|动作,False,200-999,fill
+131264,Sample Game 131264,game,51,8,Racing|Tower Defense|Puzzle|Colony Sim|RPG|Platformer|Deckbuilder|Roguelike,False,False,False,98.0,休闲|角色扮演,False,50-199,fill
+131275,Sample Game 131275,game,671,5,Farming Sim|Souls-like|Metroidvania|Tower Defense|Simulation,False,False,True,0.0,角色扮演|策略,False,200-999,tag:Simulation
+131435,Sample Game 131435,game,287,16,Farming Sim|Shooter|Souls-like|Puzzle|Platformer|Deckbuilder|Racing|Roguelike|Simulation|Action|Metroidvania|Adventure|City Builder|Tower Defense|Indie|Colony Sim,False,False,False,48.0,策略|独立,False,200-999,tag:Indie
+131491,Sample Game 131491,game,37458,8,Colony Sim|Indie|Shooter|City Builder|Platformer|Simulation|Adventure|Visual Novel,False,False,True,18.0,策略|冒险,False,5k+,fill
+131542,Sample Game 131542,game,3021,16,Roguelike|Racing|Adventure|Visual Novel|Metroidvania|Colony Sim|Tower Defense|Souls-like|City Builder|Puzzle|Strategy|Deckbuilder|Action|Farming Sim|RPG|Simulation,False,False,False,198.0,策略|角色扮演,False,1k-5k,tag:Simulation
+131554,Sample Game 131554,game,576,5,Indie|Farming Sim|Roguelite|RPG|City Builder,False,False,True,198.0,模拟|角色扮演,False,200-999,tag:City Builder
+131582,Sample Game 131582,game,9,8,Shooter|Action|Puzzle|Indie|RPG|Metroidvania|Roguelite|Farming Sim,False,False,False,48.0,动作|独立,False,1-9,tag:Metroidvania
+131640,Sample Game 131640,game,16,0,,False,False,True,48.0,策略|休闲,False,10-49,fill
+131651,Sample Game 131651,game,44,5,Farming Sim|Puzzle|Action|Visual Novel|Metroidvania,False,False,False,198.0,独立|冒险,False,10-49,fill
+131720,Sample Game 131720,game,238,16,Visual Novel|Souls-like|Metroidvania|Roguelite|Tower Defense|Action|Puzzle|Strategy|Farming Sim|Deckbuilder|Roguelike|Shooter|Adventure|City Builder|RPG|Colony Sim,False,False,True,98.0,休闲|独立,False,200-999,tag:Roguelike
+131740,Sample Game 131740,game,140,16,Colony Sim|Visual Novel|Farming Sim|Roguelike|Souls-like|Shooter|Simulation|Indie|Action|City Builder|Strategy|Platformer|Adventure|Metroidvania|Puzzle|Roguelite,False,False,False,0.0,动作|策略,False,50-199,fill
+131788,Sample Game 131788,game,33,3,Metroidvania|Puzzle|Colony Sim,False,False,True,198.0,冒险|策略,False,10-49,fill
+131821,Sample Game 131821,game,1,16,Simulation|Deckbuilder|Souls-like|Action|Tower Defense|City Builder|Platformer|Visual Novel|Strategy|Roguelite|Shooter|Adventure|RPG|Colony Sim|Puzzle|Roguelike,False,False,False,48.0,策略|休闲,False,1-9,tag:Simulation
+131867,Sample Game 131867,game,403,12,Souls-like|Colony Sim|Platformer|Simulation|Adventure|Strategy|Roguelite|Racing|Roguelike|Action|City Builder|RPG,False,False,False,198.0,角色扮演|策略,False,200-999,tag:RPG
+131875,Sample Game 131875,game,130,16,Colony Sim|Puzzle|Souls-like|Visual Novel|Shooter|Action|Roguelite|Racing|Tower Defense|Simulation|RPG|Strategy|Roguelike|Deckbuilder|Indie|City Builder,False,False,True,0.0,动作|休闲,False,50-199,tag:Indie
+131919,Sample Game 131919,game,1542,16,Puzzle|Tower Defense|Platformer|Shooter|Colony Sim|Roguelite|Simulation|Indie|City Builder|Souls-like|Adventure|RPG|Roguelike|Strategy|Deckbuilder|Racing,False,False,False,98.0,冒险|策略,False,1k-5k,fill
+131932,Sample Game 131932,game,92,5,Racing|Souls-like|Roguelite|Action|Roguelike,False,False,False,98.0,策略|角色扮演,False,50-199,fill
+132051,Sample Game 132051,game,115,16,Roguelike|Farming Sim|Simulation|Shooter|Roguelite|Souls-like|Deckbuilder|Tower Defense|Racing|Strategy|Puzzle|Metroidvania|Action|City Builder|Indie|Platformer,False,False,True,18.0,独立|策略,False,50-199,tag:Racing
+132279,Sample Game 132279,game,386,16,Roguelite|Action|Racing|Puzzle|Visual Novel|Metroidvania|Roguelike|Souls-like|Shooter|Farming Sim|Strategy|Indie|City Builder|Deckbuilder|Simulation|Adventure,False,False,True,18.0,冒险|角色扮演,False,200-999,tag:Souls-like
+132290,Sample Game 132290,game,308,8,Racing|Farming Sim|RPG|Roguelite|Simulation|Action|Deckbuilder|Roguelike,False,False,True,18.0,冒险|动作,False,200-999,fill
+132466,Sample Game 132466,game,240,5,Indie|Puzzle|Metroidvania|Roguelite|Shooter,False,False,False,48.0,冒险|模拟,False,200-999,tag:Puzzle
+132498,Sample Game 132498,game,2979,8,Action|Roguelike|Colony Sim|Visual Novel|Simulation|Adventure|Strategy|Souls-like,False,False,True,98.0,模拟|动作,False,1k-5k,fill
+132633,Sample Game 132633,game,135,8,Puzzle|Indie|Simulation|Metroidvania|Racing|Action|Roguelite|Visual Novel,False,False,False,98.0,独立|动作,False,50-199,fill
+132742,Sample Game 132742,game,4060,8,Indie|Colony Sim|Simulation|Racing|Deckbuilder|Platformer|Puzzle|Strategy,False,False,False,98.0,冒险|模拟,False,1k-5k,tag:Strategy
+132761,Sample Game 132761,game,1923,16,Racing|Colony Sim|Deckbuilder|Roguelike|Tower Defense|RPG|City Builder|Roguelite|Farming Sim|Puzzle|Metroidvania|Platformer|Action|Adventure|Indie|Visual Novel,False,False,False,198.0,模拟|休闲,False,1k-5k,tag:Puzzle
+132802,Sample Game 132802,game,72,0,,False,False,False,0.0,冒险|模拟,False,50-199,fill
+132978,Sample Game 132978,game,1,16,Roguelite|Shooter|Visual Novel|Indie|Deckbuilder|Strategy|Platformer|Roguelike|Souls-like|Adventure|Puzzle|Metroidvania|RPG|Colony Sim|Action|Tower Defense,False,False,True,48.0,休闲|动作,False,1-9,tag:Action
+133008,Sample Game 133008,game,9363,3,Deckbuilder|Roguelike|Souls-like,False,False,True,98.0,策略|休闲,False,5k+,fill
+133028,Sample Game 133028,game,14,5,Adventure|Deckbuilder|Puzzle|City Builder|Indie,False,False,True,98.0,模拟|冒险,False,10-49,tag:City Builder
+133108,Sample Game 133108,game,1117,8,Souls-like|Platformer|Puzzle|Roguelite|Strategy|Roguelike|Action|Tower Defense,False,False,True,0.0,冒险|独立,False,1k-5k,fill
+133314,Sample Game 133314,game,1866,5,Puzzle|RPG|Shooter|Racing|City Builder,False,False,True,98.0,冒险|动作,False,1k-5k,tag:Racing
+133365,Sample Game 133365,game,27,12,Simulation|Roguelite|Deckbuilder|Strategy|Shooter|City Builder|Visual Novel|Souls-like|Metroidvania|Action|RPG|Adventure,False,False,True,98.0,动作|冒险,False,10-49,fill
+133504,Sample Game 133504,game,48,8,Adventure|Deckbuilder|Action|Roguelite|Platformer|Farming Sim|Shooter|Racing,False,False,False,198.0,独立|冒险,False,10-49,fill
+133524,Sample Game 133524,game,116,5,Roguelike|City Builder|Platformer|Visual Novel|Roguelite,False,False,True,48.0,休闲|独立,False,50-199,tag:Visual Novel
+133548,Sample Game 133548,game,56,12,Action|Indie|Platformer|Colony Sim|Tower Defense|Racing|Metroidvania|Souls-like|RPG|Strategy|Shooter|Simulation,False,False,True,0.0,模拟|动作,False,50-199,tag:RPG
+133570,Sample Game 133570,game,811,8,Roguelite|City Builder|Metroidvania|Farming Sim|Shooter|Adventure|Platformer|Colony Sim,False,False,True,18.0,角色扮演|动作,False,200-999,tag:Shooter
+133588,Sample Game 133588,game,122,5,Racing|Colony Sim|Metroidvania|Deckbuilder|Indie,False,False,True,48.0,冒险|独立,False,50-199,tag:Indie
+133714,Sample Game 133714,game,482,16,Colony Sim|RPG|Metroidvania|Souls-like|Platformer|Visual Novel|Simulation|Adventure|Roguelike|Tower Defense|Racing|Action|Roguelite|Strategy|Shooter|Indie,False,False,True,18.0,角色扮演|模拟,False,200-999,fill
+133869,Sample Game 133869,game,14,8,Roguelike|Action|Racing|Tower Defense|Farming Sim|Simulation|Metroidvania|Indie,False,False,True,48.0,独立|休闲,False,10-49,tag:Racing
+133930,Sample Game 133930,game,773,16,RPG|Tower Defense|Strategy|Puzzle|Action|Adventure|Roguelike|Roguelite|Platformer|Farming Sim|Racing|City Builder|Visual Novel|Colony Sim|Shooter|Deckbuilder,False,False,True,198.0,模拟|独立,False,200-999,fill
+133989,Sample Game 133989,game,1344,8,Strategy|Colony Sim|City Builder|Platformer|Visual Novel|Deckbuilder|Shooter|Tower Defense,False,False,False,98.0,冒险|休闲,False,1k-5k,tag:Deckbuilder
+134076,Sample Game 134076,game,10,12,Indie|Roguelike|Tower Defense|Strategy|Colony Sim|Platformer|Adventure|Racing|Simulation|Metroidvania|Action|Roguelite,False,False,True,98.0,独立|冒险,False,10-49,tag:Roguelike
+134248,Sample Game 134248,game,26,3,Platformer|Farming Sim|Tower Defense,False,False,True,198.0,动作|角色扮演,False,10-49,tag:Platformer
+134266,Sample Game 134266,game,84752,5,Shooter|Indie|City Builder|Souls-like|Farming Sim,False,False,True,48.0,冒险|策略,False,5k+,tag:Souls-like
+134476,Sample Game 134476,game,325,3,Deckbuilder|Action|Metroidvania,False,False,False,48.0,冒险|角色扮演,False,200-999,tag:Deckbuilder
+134617,Sample Game 134617,game,240,12,Souls-like|City Builder|Roguelike|RPG|Platformer|Roguelite|Action|Indie|Shooter|Colony Sim|Farming Sim|Strategy,False,False,True,198.0,休闲|动作,False,200-999,tag:Platformer
+134749,Sample Game 134749,game,47258,8,Deckbuilder|Indie|Tower Defense|RPG|Simulation|Visual Novel|Racing|Shooter,False,False,False,48.0,模拟|角色扮演,False,5k+,tag:RPG
+134904,Sample Game 134904,game,193873,8,Visual Novel|RPG|Deckbuilder|Tower Defense|Metroidvania|Indie|Shooter|Puzzle,False,False,True,18.0,角色扮演|策略,False,5k+,tag:Visual Novel
+134924,Sample Game 134924,game,260,16,Tower Defense|Roguelite|Simulation|Action|Deckbuilder|Strategy|Roguelike|Visual Novel|Metroidvania|Indie|Souls-like|Colony Sim|Puzzle|Adventure|Shooter|City Builder,False,False,False,48.0,冒险|策略,False,200-999,tag:Strategy
+134944,Sample Game 134944,game,4613,12,Metroidvania|Farming Sim|Roguelike|Strategy|Platformer|Visual Novel|Indie|Souls-like|RPG|Tower Defense|City Builder|Racing,False,False,True,198.0,独立|角色扮演,False,1k-5k,tag:Racing
+134977,Sample Game 134977,game,449,5,Puzzle|Deckbuilder|Simulation|Visual Novel|Strategy,False,False,False,198.0,角色扮演|冒险,False,200-999,tag:Puzzle
+135198,Sample Game 135198,game,16553,16,Puzzle|Platformer|Colony Sim|Tower Defense|Strategy|Action|Farming Sim|Roguelite|Visual Novel|Adventure|Indie|Simulation|Shooter|Metroidvania|RPG|City Builder,False,False,False,0.0,休闲|冒险,False,5k+,tag:Roguelite
+135213,Sample Game 135213,game,20,12,Puzzle|Action|Metroidvania|RPG|Souls-like|Colony Sim|City Builder|Strategy|Deckbuilder|Indie|Roguelike|Tower Defense,False,False,False,0.0,休闲|策略,False,10-49,tag:Deckbuilder
+135293,Sample Game 135293,game,266,8,Puzzle|Adventure|Roguelike|Visual Novel|City Builder|Farming Sim|Racing|Deckbuilder,False,False,True,0.0,模拟|独立,False,200-999,tag:Farming Sim
+135323,Sample Game 135323,game,689,8,Adventure|Visual Novel|City Builder|Colony Sim|Action|RPG|Souls-like|Simulation,False,False,True,198.0,角色扮演|冒险,False,200-999,tag:Action
+135470,Sample Game 135470,game,1241,8,Simulation|Roguelike|Souls-like|Strategy|RPG|Racing|City Builder|Puzzle,False,False,True,198.0,策略|角色扮演,False,1k-5k,tag:City Builder
+135534,Sample Game 135534,game,145,12,Racing|Roguelike|RPG|Action|Colony Sim|Platformer|City Builder|Shooter|Souls-like|Visual Novel|Strategy|Tower Defense,False,False,False,98.0,动作|休闲,False,50-199,tag:Shooter
+135583,Sample Game 135583,game,257,16,Visual Novel|Deckbuilder|Shooter|Adventure|Roguelite|Puzzle|Platformer|Farming Sim|Racing|Strategy|Souls-like|Simulation|Indie|Colony Sim|Action|RPG,False,False,True,0.0,动作|冒险,False,200-999,tag:Adventure
+135605,Sample Game 135605,game,61,12,Platformer|Deckbuilder|Visual Novel|Simulation|RPG|Roguelite|Farming Sim|Souls-like|Strategy|Shooter|Metroidvania|Puzzle,False,False,False,48.0,策略|休闲,False,50-199,tag:Metroidvania
+135621,Sample Game 135621,game,435,0,,False,False,True,18.0,冒险|独立,False,200-999,fill
+135694,Sample Game 135694,game,14,16,Visual Novel|RPG|Platformer|Puzzle|Colony Sim|Tower Defense|Action|City Builder|Adventure|Farming Sim|Racing|Roguelike|Indie|Strategy|Deckbuilder|Souls-like,False,False,False,98.0,动作|角色扮演,False,10-49,tag:Strategy
+135804,Sample Game 135804,game,92046,12,City Builder|Visual Novel|Deckbuilder|RPG|Colony Sim|Metroidvania|Simulation|Shooter|Platformer|Puzzle|Adventure|Roguelike,False,False,True,98.0,动作|策略,False,5k+,tag:Puzzle
+135914,Sample Game 135914,game,980,16,Simulation|Adventure|Racing|Metroidvania|Deckbuilder|Action|Farming Sim|Roguelike|Platformer|City Builder|Indie|Shooter|Roguelite|Strategy|Tower Defense|RPG,False,False,True,98.0,冒险|独立,False,200-999,tag:Farming Sim
+135951,Sample Game 135951,game,3374,5,Roguelite|Adventure|Tower Defense|Action|Puzzle,False,False,False,198.0,独立|冒险,False,1k-5k,tag:Action
+136070,Sample Game 136070,game,1,3,City Builder|Adventure|Colony Sim,False,False,False,0.0,动作|角色扮演,False,1-9,tag:Adventure
+136148,Sample Game 136148,game,189,8,Action|Tower Defense|Strategy|RPG|Farming Sim|Platformer|Adventure|Deckbuilder,False,False,True,0.0,独立|角色扮演,False,50-199,tag:Farming Sim
+136355,Sample Game 136355,game,472,3,RPG|Action|Strategy,False,False,True,0.0,模拟|冒险,False,200-999,tag:Action
+136447,Sample Game 136447,game,7,5,Colony Sim|City Builder|Strategy|Souls-like|Simulation,False,False,True,198.0,角色扮演|冒险,False,1-9,tag:Colony Sim
+136527,Sample Game 136527,game,127,16,Metroidvania|Roguelike|Shooter|Roguelite|Farming Sim|Platformer|Visual Novel|Souls-like|Adventure|Indie|Strategy|Racing|Colony Sim|City Builder|Deckbuilder|Tower Defense,False,False,False,18.0,角色扮演|独立,False,50-199,tag:Souls-like
+136559,Sample Game 136559,game,160,8,City Builder|Platformer|Visual Novel|Metroidvania|Deckbuilder|Action|Roguelike|Shooter,False,False,True,0.0,休闲|动作,False,50-199,tag:Platformer
+136629,Sample Game 136629,game,25,8,Platformer|Simulation|Colony Sim|RPG|Action|Roguelite|Racing|Indie,False,False,False,98.0,休闲|冒险,False,10-49,tag:Platformer
+136743,Sample Game 136743,game,613,12,RPG|Racing|Action|Colony Sim|Adventure|Roguelike|Shooter|Strategy|Metroidvania|Deckbuilder|Souls-like|Platformer,False,False,True,198.0,模拟|策略,False,200-999,tag:Adventure
+136797,Sample Game 136797,game,7,8,Roguelike|Roguelite|Adventure|RPG|Shooter|Action|Platformer|Tower Defense,False,False,True,48.0,策略|角色扮演,False,1-9,tag:Action
+136823,Sample Game 136823,game,160,12,Adventure|RPG|Platformer|Deckbuilder|Racing|Tower Defense|Roguelike|Souls-like|Puzzle|Colony Sim|City Builder|Indie,False,False,True,18.0,策略|休闲,False,50-199,tag:Puzzle
+136837,Sample Game 136837,game,30,12,Strategy|Action|Racing|Platformer|Shooter|City Builder|Colony Sim|Indie|Tower Defense|RPG|Simulation|Visual Novel,False,False,False,198.0,休闲|策略,False,10-49,tag:Simulation
+136966,Sample Game 136966,game,69542,12,Action|Metroidvania|Adventure|Platformer|Visual Novel|Puzzle|Strategy|Roguelike|Simulation|Racing|Roguelite|Souls-like,False,False,True,48.0,休闲|模拟,False,5k+,tag:Roguelite
+136984,Sample Game 136984,game,32,3,Tower Defense|Metroidvania|Visual Novel,False,False,True,0.0,独立|策略,False,10-49,tag:Tower Defense
+136985,Sample Game 136985,game,22279,8,Shooter|Souls-like|Visual Novel|Roguelike|City Builder|Puzzle|Simulation|Farming Sim,False,False,True,48.0,独立|休闲,False,5k+,tag:City Builder
+136999,Sample Game 136999,game,10716,16,Racing|Colony Sim|Adventure|Metroidvania|Shooter|Platformer|City Builder|Roguelite|RPG|Puzzle|Tower Defense|Visual Novel|Strategy|Roguelike|Souls-like|Action,False,False,False,0.0,模拟|动作,False,5k+,tag:Adventure
+137000,Sample Game 137000,game,34,16,Indie|Adventure|Roguelite|Souls-like|Platformer|RPG|City Builder|Puzzle|Simulation|Farming Sim|Shooter|Tower Defense|Action|Metroidvania|Colony Sim|Strategy,False,False,True,198.0,冒险|角色扮演,False,10-49,tag:Adventure
+137065,Sample Game 137065,game,3,0,,False,False,False,0.0,独立|冒险,False,1-9,fill
+137156,Sample Game 137156,game,62,12,Roguelike|Visual Novel|Farming Sim|Strategy|Action|Metroidvania|Tower Defense|Platformer|Roguelite|Shooter|Colony Sim|Adventure,False,False,False,0.0,模拟|策略,False,50-199,tag:Action
+137179,Sample Game 137179,game,24,8,Strategy|Simulation|Souls-like|RPG|Farming Sim|Platformer|Tower Defense|Puzzle,False,False,True,48.0,独立|休闲,False,10-49,tag:Farming Sim
+137204,Sample Game 137204,game,181,16,Metroidvania|Racing|Deckbuilder|RPG|Souls-like|Roguelite|Visual Novel|Shooter|Puzzle|Platformer|City Builder|Strategy|Indie|Tower Defense|Colony Sim|Simulation,False,False,True,48.0,动作|休闲,False,50-199,tag:Indie
+137219,Sample Game 137219,game,438,3,Metroidvania|Tower Defense|Strategy,False,False,True,98.0,独立|冒险,False,200-999,tag:Tower Defense
+137230,Sample Game 137230,game,27025,12,Racing|Souls-like|Roguelike|City Builder|RPG|Action|Tower Defense|Metroidvania|Farming Sim|Simulation|Puzzle|Strategy,False,False,True,18.0,冒险|独立,False,5k+,tag:Roguelike
+137269,Sample Game 137269,game,31,5,Metroidvania|Deckbuilder|Racing|Puzzle|Action,False,False,True,98.0,角色扮演|策略,False,10-49,tag:Racing
+137272,Sample Game 137272,game,26,5,Shooter|Simulation|Farming Sim|Indie|Racing,False,False,False,18.0,角色扮演|独立,False,10-49,tag:Simulation
+137393,Sample Game 137393,game,2435,8,Metroidvania|Tower Defense|Platformer|City Builder|Racing|RPG|Roguelite|Puzzle,False,False,True,198.0,动作|角色扮演,False,1k-5k,tag:Puzzle
+137401,Sample Game 137401,game,9204,16,Tower Defense|Colony Sim|Platformer|City Builder|Indie|Deckbuilder|Shooter|Puzzle|Souls-like|Roguelike|Visual Novel|Adventure|Strategy|Action|Simulation|Racing,False,False,True,198.0,独立|冒险,False,5k+,tag:Souls-like
+137434,Sample Game 137434,game,681,5,Roguelite|Colony Sim|RPG|Action|Deckbuilder,False,False,True,98.0,角色扮演|冒险,False,200-999,tag:Deckbuilder
+137463,Sample Game 137463,game,39766,12,Roguelike|Colony Sim|Action|Metroidvania|Strategy|City Builder|Simulation|Farming Sim|Indie|Souls-like|Puzzle|Deckbuilder,False,False,True,18.0,动作|角色扮演,False,5k+,fill
+137492,Sample Game 137492,game,9457,16,Puzzle|Souls-like|Simulation|Visual Novel|Roguelite|RPG|Action|Indie|Farming Sim|Strategy|Tower Defense|Adventure|City Builder|Shooter|Platformer|Racing,False,False,True,98.0,休闲|动作,False,5k+,tag:Visual Novel
+137518,Sample Game 137518,game,34471,12,Roguelike|Racing|Colony Sim|Platformer|Farming Sim|RPG|Roguelite|City Builder|Action|Puzzle|Metroidvania|Adventure,False,False,True,98.0,模拟|策略,False,5k+,tag:Farming Sim
+137632,Sample Game 137632,game,127,5,Indie|Adventure|Platformer|Simulation|City Builder,False,False,False,198.0,冒险|独立,False,50-199,tag:Indie
+137697,Sample Game 137697,game,984,5,Shooter|Metroidvania|Souls-like|Adventure|Visual Novel,False,False,True,18.0,模拟|冒险,False,200-999,tag:Visual Novel
+137957,Sample Game 137957,game,69,16,Roguelite|Puzzle|Farming Sim|Action|Colony Sim|Simulation|Visual Novel|Roguelike|Metroidvania|Souls-like|Racing|Deckbuilder|Adventure|City Builder|Shooter|Platformer,False,False,False,198.0,冒险|休闲,False,50-199,tag:Deckbuilder
+138057,Sample Game 138057,game,62,12,Shooter|Indie|Puzzle|Simulation|Roguelike|Strategy|Adventure|Farming Sim|Tower Defense|Deckbuilder|RPG|Platformer,False,False,True,98.0,策略|独立,False,50-199,tag:RPG
+138077,Sample Game 138077,game,1,12,Visual Novel|Puzzle|Platformer|Colony Sim|Indie|RPG|Adventure|Action|Strategy|Racing|Roguelike|Metroidvania,False,False,True,48.0,角色扮演|动作,False,1-9,tag:Puzzle
+138107,Sample Game 138107,game,3345,0,,False,False,True,48.0,模拟|冒险,False,1k-5k,fill
+138182,Sample Game 138182,game,10,3,Farming Sim|Platformer|Roguelite,False,False,False,0.0,角色扮演|休闲,False,10-49,tag:Platformer
+138452,Sample Game 138452,game,2,5,Puzzle|Visual Novel|RPG|Farming Sim|Shooter,False,False,False,198.0,动作|模拟,False,1-9,tag:RPG
+138491,Sample Game 138491,game,1198,16,Adventure|City Builder|RPG|Action|Tower Defense|Roguelike|Racing|Visual Novel|Simulation|Shooter|Deckbuilder|Platformer|Indie|Metroidvania|Puzzle|Strategy,False,False,False,48.0,模拟|独立,False,1k-5k,tag:Roguelike
+138537,Sample Game 138537,game,179,16,Souls-like|Platformer|Adventure|Strategy|Racing|Puzzle|Deckbuilder|City Builder|Shooter|Metroidvania|RPG|Colony Sim|Action|Indie|Visual Novel|Tower Defense,False,False,True,48.0,休闲|动作,False,50-199,tag:Visual Novel
+138543,Sample Game 138543,game,5,12,Deckbuilder|Roguelike|Strategy|Shooter|Farming Sim|City Builder|Indie|Platformer|Racing|Souls-like|Adventure|Metroidvania,False,False,True,48.0,模拟|动作,False,1-9,tag:Souls-like
+138611,Sample Game 138611,game,43,8,Strategy|Colony Sim|Farming Sim|Platformer|Indie|RPG|Shooter|Adventure,False,False,True,18.0,策略|冒险,False,10-49,tag:Strategy
+138630,Sample Game 138630,game,47,8,City Builder|Colony Sim|Strategy|Roguelike|Platformer|Racing|Visual Novel|Metroidvania,False,False,True,48.0,冒险|动作,False,10-49,tag:Colony Sim
+138657,Sample Game 138657,game,11,3,Shooter|Colony Sim|Visual Novel,False,False,False,98.0,角色扮演|冒险,False,10-49,tag:Visual Novel
+138687,Sample Game 138687,game,1346,5,Roguelite|Farming Sim|Deckbuilder|Shooter|Puzzle,False,False,False,48.0,策略|动作,False,1k-5k,tag:Roguelite
+138779,Sample Game 138779,game,6922,5,Action|Racing|Deckbuilder|Visual Novel|Metroidvania,False,False,True,48.0,休闲|冒险,False,5k+,fill
+138813,Sample Game 138813,game,1038,3,Roguelite|Deckbuilder|RPG,False,False,True,18.0,冒险|角色扮演,False,1k-5k,tag:RPG
+138852,Sample Game 138852,game,3203,12,Strategy|Metroidvania|Action|Roguelite|Simulation|Puzzle|Roguelike|City Builder|Racing|Platformer|Visual Novel|Colony Sim,False,False,False,98.0,独立|模拟,False,1k-5k,tag:City Builder
+138920,Sample Game 138920,game,83301,12,Farming Sim|Strategy|Visual Novel|Deckbuilder|Action|Shooter|Colony Sim|Souls-like|RPG|Racing|Platformer|Indie,False,False,True,98.0,休闲|动作,False,5k+,fill
+138928,Sample Game 138928,game,9,16,Roguelite|Simulation|City Builder|Racing|Strategy|RPG|Souls-like|Action|Metroidvania|Roguelike|Tower Defense|Puzzle|Visual Novel|Adventure|Indie|Platformer,False,False,False,0.0,模拟|策略,False,1-9,tag:Adventure
+138953,Sample Game 138953,game,94,0,,False,False,True,0.0,策略|模拟,False,50-199,fill
+138972,Sample Game 138972,game,3,3,Simulation|City Builder|Metroidvania,False,False,True,98.0,动作|休闲,False,1-9,fill
+139002,Sample Game 139002,game,306,8,RPG|Souls-like|City Builder|Metroidvania|Racing|Strategy|Tower Defense|Roguelite,False,False,False,98.0,动作|独立,False,200-999,tag:Metroidvania
+139101,Sample Game 139101,game,105,16,Souls-like|Platformer|Metroidvania|Action|Tower Defense|Puzzle|Farming Sim|Strategy|Roguelike|Visual Novel|Roguelite|Deckbuilder|Simulation|Indie|Shooter|Adventure,False,False,False,98.0,冒险|独立,False,50-199,tag:Deckbuilder
+139179,Sample Game 139179,game,504,16,Shooter|Roguelite|Puzzle|Deckbuilder|Platformer|Strategy|Racing|Visual Novel|Metroidvania|City Builder|Souls-like|Tower Defense|RPG|Roguelike|Farming Sim|Adventure,False,False,True,0.0,休闲|独立,False,200-999,tag:Roguelite
+139222,Sample Game 139222,game,527,12,Indie|Puzzle|Strategy|Roguelike|Tower Defense|Metroidvania|Adventure|Action|Colony Sim|Roguelite|Racing|Platformer,False,False,True,18.0,模拟|独立,False,200-999,tag:Colony Sim
+139278,Sample Game 139278,game,1,16,Souls-like|Roguelite|Visual Novel|Simulation|Platformer|RPG|Roguelike|Puzzle|Tower Defense|Metroidvania|Deckbuilder|City Builder|Shooter|Indie|Colony Sim|Adventure,False,False,False,98.0,休闲|独立,False,1-9,tag:Deckbuilder
+139324,Sample Game 139324,game,11,8,Tower Defense|City Builder|Visual Novel|Puzzle|Roguelite|Colony Sim|Metroidvania|Shooter,False,False,True,48.0,动作|独立,False,10-49,tag:Visual Novel
+139359,Sample Game 139359,game,8,16,Platformer|Roguelite|Roguelike|Metroidvania|Tower Defense|Farming Sim|Puzzle|Deckbuilder|Visual Novel|Shooter|Souls-like|City Builder|Adventure|Strategy|Indie|RPG,False,False,True,98.0,策略|休闲,False,1-9,tag:Platformer
+139413,Sample Game 139413,game,221,8,Platformer|Farming Sim|Racing|Strategy|Shooter|Adventure|Deckbuilder|RPG,False,False,False,98.0,模拟|策略,False,200-999,tag:Farming Sim
+139448,Sample Game 139448,game,599,12,Strategy|Racing|RPG|Action|Puzzle|Metroidvania|Roguelike|Indie|Tower Defense|Visual Novel|Adventure|Simulation,False,False,True,0.0,策略|模拟,False,200-999,tag:Roguelike
+139465,Sample Game 139465,game,28844,12,Racing|Deckbuilder|Visual Novel|RPG|Metroidvania|City Builder|Indie|Roguelite|Action|Adventure|Puzzle|Strategy,False,False,False,198.0,冒险|动作,False,5k+,tag:Visual Novel
+139552,Sample Game 139552,game,2,16,Puzzle|City Builder|Strategy|Deckbuilder|RPG|Platformer|Action|Simulation|Roguelite|Adventure|Farming Sim|Roguelike|Visual Novel|Shooter|Tower Defense|Metroidvania,False,False,True,198.0,策略|休闲,False,1-9,tag:Metroidvania
+139553,Sample Game 139553,game,8346,16,Farming Sim|Deckbuilder|Roguelite|Tower Defense|Roguelike|Strategy|RPG|Shooter|Visual Novel|Platformer|Action|Adventure|City Builder|Racing|Metroidvania|Souls-like,False,False,True,18.0,模拟|休闲,False,5k+,tag:Action
+139633,Sample Game 139633,game,258,16,Action|Tower Defense|Shooter|Souls-like|Puzzle|Platformer|Adventure|Strategy|Simulation|City Builder|Farming Sim|Racing|Indie|Colony Sim|Roguelite|Deckbuilder,False,False,True,18.0,休闲|策略,False,200-999,tag:Tower Defense
+139671,Sample Game 139671,game,407,8,Tower Defense|Indie|Shooter|Colony Sim|Action|Racing|Platformer|Roguelite,False,False,False,198.0,冒险|角色扮演,False,200-999,tag:Roguelite
+139701,Sample Game 139701,game,668,8,Adventure|Racing|Deckbuilder|Action|Platformer|Tower Defense|Roguelite|Colony Sim,False,False,False,0.0,动作|独立,False,200-999,tag:Colony Sim
+139706,Sample Game 139706,game,503,5,Racing|Roguelite|Platformer|Action|Strategy,False,False,False,98.0,角色扮演|模拟,False,200-999,tag:Racing
+139772,Sample Game 139772,game,160,0,,False,False,True,18.0,动作|策略,False,50-199,fill
+139807,Sample Game 139807,game,2764,5,Platformer|Visual Novel|Shooter|Action|Roguelite,False,False,True,18.0,角色扮演|动作,False,1k-5k,tag:Action
+139820,Sample Game 139820,game,8177,16,Action|Roguelike|Metroidvania|Indie|Roguelite|Colony Sim|Puzzle|City Builder|Tower Defense|Platformer|Souls-like|Farming Sim|Racing|Simulation|Strategy|Shooter,False,False,True,198.0,模拟|独立,False,5k+,tag:Souls-like
+139860,Sample Game 139860,game,1,8,Strategy|Tower Defense|Metroidvania|Indie|Platformer|Roguelike|Puzzle|Roguelite,False,False,False,48.0,冒险|模拟,False,1-9,tag:Indie
+139902,Sample Game 139902,game,6677,12,Tower Defense|Deckbuilder|Action|Roguelike|Adventure|Farming Sim|Visual Novel|Colony Sim|City Builder|Metroidvania|Roguelite|Racing,False,False,False,198.0,动作|独立,False,5k+,fill
+139984,Sample Game 139984,game,109,16,Deckbuilder|Racing|Roguelite|Colony Sim|Roguelike|Strategy|Action|Puzzle|Farming Sim|Adventure|Shooter|Souls-like|RPG|City Builder|Metroidvania|Simulation,False,False,False,18.0,角色扮演|冒险,False,50-199,tag:Roguelite
+140009,Sample Game 140009,game,9221,8,Visual Novel|Roguelite|Indie|Deckbuilder|Strategy|Roguelike|Metroidvania|Action,False,False,True,0.0,策略|角色扮演,False,5k+,tag:Action
+140075,Sample Game 140075,game,35,16,Racing|Adventure|Souls-like|Deckbuilder|Simulation|Roguelite|Shooter|Action|Tower Defense|Puzzle|Roguelike|Visual Novel|Strategy|Metroidvania|Platformer|RPG,False,False,True,48.0,角色扮演|策略,False,10-49,tag:Action
+140112,Sample Game 140112,game,18,3,Action|Racing|Adventure,False,False,True,98.0,休闲|独立,False,10-49,tag:Action
+140117,Sample Game 140117,game,79968,3,Souls-like|Roguelike|Colony Sim,False,False,True,98.0,冒险|角色扮演,False,5k+,fill
+140126,Sample Game 140126,game,71,8,Souls-like|City Builder|Action|Simulation|Puzzle|Indie|Roguelike|RPG,False,False,True,18.0,角色扮演|休闲,False,50-199,tag:Roguelike
+140134,Sample Game 140134,game,12,12,Shooter|Deckbuilder|RPG|Simulation|Action|Roguelike|City Builder|Platformer|Racing|Visual Novel|Indie|Colony Sim,False,False,False,0.0,动作|独立,False,10-49,tag:RPG
+140264,Sample Game 140264,game,93,3,City Builder|Shooter|Roguelite,False,False,True,48.0,动作|角色扮演,False,50-199,fill
+140331,Sample Game 140331,game,2,16,Puzzle|Roguelike|Simulation|Metroidvania|Colony Sim|Tower Defense|Deckbuilder|Souls-like|Strategy|Platformer|Shooter|Roguelite|Visual Novel|Adventure|RPG|Action,False,False,True,0.0,角色扮演|独立,False,1-9,tag:Tower Defense
+140356,Sample Game 140356,game,532,16,Colony Sim|Adventure|Simulation|Metroidvania|Roguelite|Roguelike|Puzzle|Deckbuilder|Racing|Farming Sim|City Builder|RPG|Action|Indie|Strategy|Souls-like,False,False,False,0.0,策略|动作,False,200-999,tag:Metroidvania
+140380,Sample Game 140380,game,13764,5,Souls-like|Shooter|Roguelike|Platformer|Adventure,False,False,True,18.0,动作|角色扮演,False,5k+,tag:Shooter
+140446,Sample Game 140446,game,1489,5,Souls-like|Puzzle|Metroidvania|Strategy|Tower Defense,False,False,False,18.0,模拟|策略,False,1k-5k,tag:Tower Defense
+140515,Sample Game 140515,game,3437,16,Farming Sim|Deckbuilder|Racing|Simulation|RPG|Adventure|Indie|Platformer|Souls-like|Metroidvania|Action|Puzzle|Strategy|City Builder|Tower Defense|Colony Sim,False,False,True,0.0,角色扮演|动作,False,1k-5k,tag:City Builder
+140542,Sample Game 140542,game,103424,3,Roguelike|Visual Novel|Roguelite,False,False,True,98.0,模拟|策略,False,5k+,tag:Visual Novel
+140594,Sample Game 140594,game,194,5,Action|Roguelite|Souls-like|RPG|Tower Defense,False,False,True,98.0,冒险|角色扮演,False,50-199,tag:Tower Defense
+140646,Sample Game 140646,game,441,3,Strategy|Deckbuilder|RPG,False,False,True,48.0,策略|休闲,False,200-999,fill
+140702,Sample Game 140702,game,1740,8,Action|Souls-like|Indie|Metroidvania|Farming Sim|Racing|Deckbuilder|Roguelike,False,False,True,18.0,模拟|冒险,False,1k-5k,tag:Racing
+140720,Sample Game 140720,game,3,8,Indie|Platformer|RPG|Deckbuilder|Adventure|Farming Sim|Racing|Roguelike,False,False,True,198.0,休闲|策略,False,1-9,tag:Platformer
+140784,Sample Game 140784,game,4828,12,Farming Sim|Adventure|Puzzle|Shooter|Strategy|Roguelite|Racing|Simulation|Souls-like|Metroidvania|Platformer|Visual Novel,False,False,True,48.0,模拟|角色扮演,False,1k-5k,tag:Adventure
+140864,Sample Game 140864,game,1341,5,Deckbuilder|Racing|Colony Sim|Strategy|Visual Novel,False,False,True,98.0,独立|动作,False,1k-5k,fill
+140885,Sample Game 140885,game,149,12,Tower Defense|Strategy|Racing|Metroidvania|Deckbuilder|Souls-like|Farming Sim|Roguelite|Roguelike|Adventure|Action|Indie,False,False,True,198.0,独立|模拟,False,50-199,tag:Souls-like
+140918,Sample Game 140918,game,18,12,Simulation|Action|Adventure|Farming Sim|Roguelike|Colony Sim|Shooter|Metroidvania|Platformer|RPG|Visual Novel|City Builder,False,False,True,48.0,休闲|冒险,False,10-49,tag:City Builder
+140944,Sample Game 140944,game,16593,12,Farming Sim|Colony Sim|RPG|Deckbuilder|Metroidvania|Tower Defense|Strategy|Action|Roguelite|Platformer|Visual Novel|Shooter,False,False,True,48.0,角色扮演|休闲,False,5k+,tag:Farming Sim
+141013,Sample Game 141013,game,952,12,City Builder|Simulation|Souls-like|Indie|Platformer|Deckbuilder|Adventure|Visual Novel|Racing|Tower Defense|Action|Farming Sim,False,False,True,198.0,休闲|独立,False,200-999,tag:Souls-like
+141121,Sample Game 141121,game,78891,12,Racing|Simulation|Strategy|Metroidvania|Platformer|Action|Adventure|City Builder|Roguelite|Tower Defense|Farming Sim|Roguelike,False,False,False,0.0,独立|冒险,False,5k+,tag:Action
+141144,Sample Game 141144,game,20883,3,Platformer|Adventure|Indie,False,False,True,198.0,动作|策略,False,5k+,tag:Indie
+141231,Sample Game 141231,game,628,8,Puzzle|Shooter|Tower Defense|Platformer|Colony Sim|Racing|Action|Farming Sim,False,False,True,48.0,冒险|休闲,False,200-999,tag:Colony Sim
+141261,Sample Game 141261,game,61481,16,Colony Sim|Puzzle|Metroidvania|Strategy|Deckbuilder|Platformer|Adventure|RPG|Action|City Builder|Souls-like|Visual Novel|Racing|Roguelike|Indie|Simulation,False,False,True,0.0,休闲|独立,False,5k+,tag:Metroidvania
+141280,Sample Game 141280,game,1357,16,Racing|Roguelike|RPG|Simulation|Adventure|Platformer|Strategy|Souls-like|Roguelite|Shooter|City Builder|Action|Tower Defense|Farming Sim|Colony Sim|Puzzle,False,False,True,98.0,角色扮演|动作,False,1k-5k,tag:Racing
+141296,Sample Game 141296,game,63,16,Platformer|Farming Sim|Metroidvania|Shooter|Tower Defense|Souls-like|Indie|Strategy|Roguelike|Colony Sim|Simulation|Racing|Roguelite|RPG|Visual Novel|Deckbuilder,False,False,True,0.0,独立|角色扮演,False,50-199,tag:Roguelike
+141385,Sample Game 141385,game,13,12,Deckbuilder|Colony Sim|Platformer|Souls-like|Adventure|Visual Novel|City Builder|Racing|Shooter|Tower Defense|Roguelike|Indie,False,False,False,98.0,独立|动作,False,10-49,tag:Roguelike
+141425,Sample Game 141425,game,1,16,Puzzle|Colony Sim|Roguelite|Racing|Metroidvania|City Builder|Tower Defense|Platformer|Adventure|Farming Sim|Action|Visual Novel|Simulation|RPG|Shooter|Roguelike,False,False,True,18.0,角色扮演|休闲,False,1-9,tag:Shooter
+141476,Sample Game 141476,game,419,3,Tower Defense|Farming Sim|Visual Novel,False,False,True,198.0,动作|角色扮演,False,200-999,tag:Visual Novel
+141522,Sample Game 141522,game,58,16,Action|RPG|Farming Sim|Puzzle|Visual Novel|City Builder|Tower Defense|Racing|Colony Sim|Roguelite|Platformer|Shooter|Roguelike|Deckbuilder|Strategy|Souls-like,False,False,True,98.0,休闲|独立,False,50-199,tag:Colony Sim
+141550,Sample Game 141550,game,48,16,Strategy|Platformer|Simulation|Tower Defense|Deckbuilder|Puzzle|RPG|Metroidvania|City Builder|Colony Sim|Indie|Farming Sim|Action|Souls-like|Roguelite|Adventure,False,False,False,0.0,休闲|冒险,False,10-49,tag:Tower Defense
+141626,Sample Game 141626,game,264,12,Roguelite|Action|Puzzle|Strategy|Deckbuilder|City Builder|Tower Defense|Adventure|Metroidvania|Visual Novel|Simulation|Souls-like,False,False,True,0.0,角色扮演|模拟,False,200-999,tag:Action
+141682,Sample Game 141682,game,43,16,Puzzle|Colony Sim|Platformer|Action|Racing|City Builder|Visual Novel|Farming Sim|Souls-like|Roguelite|Indie|Adventure|Deckbuilder|Strategy|RPG|Metroidvania,False,False,False,48.0,休闲|模拟,False,10-49,tag:Metroidvania
+141785,Sample Game 141785,game,101,12,Roguelite|Souls-like|Puzzle|Simulation|Metroidvania|Farming Sim|Tower Defense|Roguelike|Colony Sim|Adventure|Strategy|Platformer,False,False,False,98.0,独立|动作,False,50-199,tag:Strategy
+141813,Sample Game 141813,game,58538,16,RPG|Racing|Adventure|Simulation|City Builder|Indie|Roguelike|Colony Sim|Roguelite|Strategy|Tower Defense|Deckbuilder|Shooter|Platformer|Puzzle|Souls-like,False,False,False,48.0,休闲|独立,False,5k+,tag:Strategy
+141866,Sample Game 141866,game,6,3,Action|Deckbuilder|Souls-like,False,False,True,0.0,策略|独立,False,1-9,tag:Action
+141894,Sample Game 141894,game,458,3,Souls-like|Deckbuilder|RPG,False,False,True,98.0,角色扮演|冒险,False,200-999,tag:Deckbuilder
+141913,Sample Game 141913,game,2077,16,Indie|Platformer|Simulation|Deckbuilder|Adventure|Shooter|Roguelite|Metroidvania|Tower Defense|Roguelike|Racing|Puzzle|Farming Sim|Visual Novel|City Builder|RPG,False,False,True,0.0,模拟|角色扮演,False,1k-5k,tag:Simulation
+141989,Sample Game 141989,game,1104,5,Strategy|Souls-like|Visual Novel|Roguelike|Colony Sim,False,False,True,48.0,休闲|冒险,False,1k-5k,tag:Strategy
+142133,Sample Game 142133,game,413,5,Simulation|Souls-like|Indie|Platformer|Adventure,False,False,True,0.0,角色扮演|动作,False,200-999,tag:Souls-like
+142160,Sample Game 142160,game,4,5,Roguelike|Souls-like|Platformer|Roguelite|Adventure,False,False,False,0.0,角色扮演|策略,False,1-9,fill
+142271,Sample Game 142271,game,43511,12,Tower Defense|Indie|Deckbuilder|Platformer|Adventure|Puzzle|Farming Sim|Souls-like|Metroidvania|City Builder|Roguelike|Colony Sim,False,False,True,0.0,独立|角色扮演,False,5k+,tag:Deckbuilder
+142310,Sample Game 142310,game,280,5,Colony Sim|Roguelike|Strategy|Simulation|Souls-like,False,False,True,0.0,策略|冒险,False,200-999,tag:Strategy
+142406,Sample Game 142406,game,956,5,Indie|Visual Novel|Adventure|Metroidvania|Puzzle,False,False,True,198.0,角色扮演|独立,False,200-999,tag:Indie
+142451,Sample Game 142451,game,33,5,Colony Sim|Roguelike|City Builder|Adventure|Simulation,False,False,False,18.0,休闲|模拟,False,10-49,fill
+142477,Sample Game 142477,game,63,16,Puzzle|RPG|Action|Roguelite|Strategy|Platformer|Tower Defense|Shooter|Roguelike|Metroidvania|Souls-like|City Builder|Deckbuilder|Farming Sim|Indie|Adventure,False,False,False,18.0,独立|模拟,False,50-199,tag:Farming Sim
+142572,Sample Game 142572,game,3403,8,Indie|Roguelike|Souls-like|City Builder|Action|Colony Sim|Roguelite|Tower Defense,False,False,False,0.0,冒险|模拟,False,1k-5k,tag:Colony Sim
+142647,Sample Game 142647,game,173,8,Indie|Racing|Visual Novel|Roguelike|Platformer|Roguelite|Tower Defense|Adventure,False,False,True,48.0,角色扮演|冒险,False,50-199,tag:Adventure
+142649,Sample Game 142649,game,3,8,Farming Sim|RPG|Adventure|Colony Sim|Metroidvania|Strategy|Indie|Tower Defense,False,False,True,98.0,模拟|动作,False,1-9,tag:Adventure
+142664,Sample Game 142664,game,334,5,Indie|Puzzle|Souls-like|Deckbuilder|Roguelite,False,False,True,18.0,模拟|策略,False,200-999,tag:Roguelite
+142686,Sample Game 142686,game,3793,3,Simulation|Roguelike|Farming Sim,False,False,False,0.0,独立|模拟,False,1k-5k,fill
+142703,Sample Game 142703,game,494,12,City Builder|Farming Sim|Adventure|Colony Sim|Indie|Strategy|Roguelike|Simulation|Puzzle|Tower Defense|Souls-like|RPG,False,False,True,98.0,模拟|角色扮演,False,200-999,tag:Tower Defense
+142731,Sample Game 142731,game,1054,12,Adventure|Action|City Builder|Puzzle|Souls-like|Platformer|Roguelite|Metroidvania|Simulation|Indie|Farming Sim|Tower Defense,False,False,True,0.0,冒险|角色扮演,False,1k-5k,fill
+142929,Sample Game 142929,game,188,12,Strategy|Metroidvania|Colony Sim|Adventure|Platformer|City Builder|Tower Defense|Visual Novel|Souls-like|Puzzle|Deckbuilder|Roguelite,False,False,True,0.0,模拟|动作,False,50-199,tag:Puzzle
+142953,Sample Game 142953,game,607,12,RPG|Visual Novel|Shooter|Indie|Strategy|Roguelike|Racing|Colony Sim|Farming Sim|City Builder|Simulation|Action,False,False,False,98.0,策略|模拟,False,200-999,tag:Indie
+143020,Sample Game 143020,game,77,16,Indie|RPG|Tower Defense|Deckbuilder|Roguelike|Souls-like|Colony Sim|Adventure|City Builder|Puzzle|Visual Novel|Platformer|Racing|Shooter|Roguelite|Strategy,False,False,True,198.0,模拟|策略,False,50-199,tag:Racing
+143091,Sample Game 143091,game,71,12,Platformer|RPG|Metroidvania|Indie|Racing|Souls-like|City Builder|Farming Sim|Deckbuilder|Adventure|Tower Defense|Strategy,False,False,True,0.0,策略|冒险,False,50-199,tag:Metroidvania
+143121,Sample Game 143121,game,70,12,Puzzle|Racing|Roguelite|Metroidvania|Souls-like|Shooter|Adventure|Tower Defense|Simulation|Indie|Visual Novel|Farming Sim,False,False,False,0.0,独立|休闲,False,50-199,tag:Racing
+143131,Sample Game 143131,game,4,12,Shooter|Visual Novel|Racing|RPG|Metroidvania|Colony Sim|Farming Sim|Deckbuilder|Souls-like|Roguelike|Strategy|Simulation,False,False,False,198.0,模拟|策略,False,1-9,tag:Visual Novel
+143160,Sample Game 143160,game,3929,8,Roguelite|Indie|RPG|Deckbuilder|Metroidvania|Farming Sim|Visual Novel|Tower Defense,False,False,False,98.0,模拟|角色扮演,False,1k-5k,tag:Metroidvania
+143241,Sample Game 143241,game,649,5,Roguelike|RPG|Indie|Adventure|Tower Defense,False,False,True,0.0,角色扮演|动作,False,200-999,tag:RPG
+143261,Sample Game 143261,game,1005,16,Strategy|Indie|Souls-like|City Builder|Metroidvania|Roguelite|Racing|Action|Platformer|Shooter|Visual Novel|Simulation|Puzzle|RPG|Tower Defense|Deckbuilder,False,False,True,18.0,模拟|独立,False,1k-5k,tag:Souls-like
+143330,Sample Game 143330,game,34,12,Simulation|Indie|Visual Novel|Adventure|Strategy|Souls-like|Racing|Farming Sim|Shooter|Roguelite|Action|RPG,False,False,True,48.0,冒险|独立,False,10-49,tag:Souls-like
+143335,Sample Game 143335,game,2330,3,Platformer|Tower Defense|Strategy,False,False,False,98.0,角色扮演|模拟,False,1k-5k,tag:Platformer
+143636,Sample Game 143636,game,83,3,Roguelike|City Builder|Tower Defense,False,False,True,48.0,动作|休闲,False,50-199,fill
+143649,Sample Game 143649,game,34,5,RPG|Visual Novel|Action|Farming Sim|Simulation,False,False,True,98.0,角色扮演|模拟,False,10-49,tag:Simulation
+143666,Sample Game 143666,game,5,3,Racing|Souls-like|Roguelike,False,False,True,98.0,角色扮演|策略,False,1-9,tag:Roguelike
+143712,Sample Game 143712,game,7,8,RPG|Platformer|Colony Sim|Roguelike|Action|Tower Defense|Souls-like|City Builder,False,False,False,98.0,冒险|策略,False,1-9,tag:City Builder
+143760,Sample Game 143760,game,899,16,City Builder|Metroidvania|Indie|Colony Sim|Platformer|Farming Sim|Roguelike|Adventure|Tower Defense|Racing|RPG|Roguelite|Souls-like|Shooter|Visual Novel|Simulation,False,False,False,48.0,休闲|模拟,False,200-999,tag:Visual Novel
+143800,Sample Game 143800,game,459,16,Colony Sim|Racing|Farming Sim|Metroidvania|Indie|Deckbuilder|Simulation|Visual Novel|Souls-like|Action|Strategy|Shooter|Roguelike|RPG|Platformer|Roguelite,False,False,False,198.0,休闲|角色扮演,False,200-999,tag:Indie
+143873,Sample Game 143873,game,128,0,,False,False,True,198.0,休闲|独立,False,50-199,fill
+144021,Sample Game 144021,game,68,8,Tower Defense|Indie|Simulation|Roguelike|Souls-like|RPG|Platformer|Metroidvania,False,False,True,18.0,休闲|动作,False,50-199,tag:Souls-like
+144031,Sample Game 144031,game,153,12,City Builder|Metroidvania|Action|RPG|Roguelite|Racing|Visual Novel|Souls-like|Deckbuilder|Farming Sim|Strategy|Tower Defense,False,False,False,0.0,角色扮演|休闲,False,50-199,tag:Racing
+144135,Sample Game 144135,game,5402,16,City Builder|RPG|Simulation|Action|Platformer|Indie|Deckbuilder|Farming Sim|Souls-like|Tower Defense|Shooter|Metroidvania|Adventure|Strategy|Puzzle|Racing,False,False,False,48.0,动作|角色扮演,False,5k+,tag:Shooter
+144145,Sample Game 144145,game,407,8,Colony Sim|Shooter|Visual Novel|Deckbuilder|Platformer|Strategy|Puzzle|Tower Defense,False,False,True,198.0,模拟|动作,False,200-999,tag:Colony Sim
+144165,Sample Game 144165,game,3261,16,Action|Racing|Visual Novel|Platformer|Shooter|Deckbuilder|RPG|Puzzle|Colony Sim|Metroidvania|Simulation|Adventure|Farming Sim|Tower Defense|Roguelite|City Builder,False,False,False,0.0,冒险|独立,False,1k-5k,tag:Farming Sim
+144239,Sample Game 144239,game,49,3,Roguelite|Deckbuilder|Adventure,False,False,True,98.0,独立|模拟,False,10-49,fill
+144409,Sample Game 144409,game,95,16,Adventure|Shooter|Colony Sim|Racing|RPG|Roguelike|Simulation|Souls-like|Indie|Roguelite|Metroidvania|Puzzle|Platformer|Action|Farming Sim|City Builder,False,False,True,18.0,角色扮演|动作,False,50-199,tag:City Builder
+144414,Sample Game 144414,game,4,12,Tower Defense|Indie|Farming Sim|Strategy|Puzzle|Racing|City Builder|Roguelite|Roguelike|Adventure|Platformer|Metroidvania,False,False,True,98.0,角色扮演|动作,False,1-9,fill
+144477,Sample Game 144477,game,24,16,Metroidvania|Roguelite|Roguelike|RPG|Adventure|Souls-like|City Builder|Strategy|Indie|Tower Defense|Puzzle|Racing|Deckbuilder|Shooter|Simulation|Action,False,False,True,0.0,动作|模拟,False,10-49,tag:Metroidvania
+144488,Sample Game 144488,game,3,16,Roguelike|Souls-like|Visual Novel|Roguelite|Colony Sim|Action|Tower Defense|Puzzle|RPG|Racing|Metroidvania|Simulation|Deckbuilder|Strategy|City Builder|Farming Sim,False,False,False,18.0,模拟|角色扮演,False,1-9,tag:Roguelite
+144512,Sample Game 144512,game,81,8,Simulation|Deckbuilder|Souls-like|Roguelite|Puzzle|Adventure|Shooter|Farming Sim,False,False,True,198.0,动作|冒险,False,50-199,tag:Shooter
+144560,Sample Game 144560,game,90,3,Action|Indie|Metroidvania,False,False,True,0.0,动作|独立,False,50-199,fill
+144568,Sample Game 144568,game,620,3,Tower Defense|Action|City Builder,False,False,True,98.0,独立|动作,False,200-999,fill
+144726,Sample Game 144726,game,2,5,Tower Defense|Action|Roguelite|Racing|Platformer,False,False,True,198.0,休闲|动作,False,1-9,tag:Action
+144743,Sample Game 144743,game,76,3,Colony Sim|Souls-like|Action,False,False,False,18.0,角色扮演|动作,False,50-199,fill
+144884,Sample Game 144884,game,240,16,Indie|Strategy|Racing|Action|Adventure|Tower Defense|Shooter|RPG|Deckbuilder|Puzzle|Platformer|Roguelite|Simulation|Metroidvania|Visual Novel|Souls-like,False,False,True,18.0,休闲|策略,False,200-999,tag:Adventure
+144963,Sample Game 144963,game,256,5,Colony Sim|Simulation|Strategy|Indie|Shooter,False,False,True,98.0,动作|模拟,False,200-999,fill
+144982,Sample Game 144982,game,1733,12,City Builder|Indie|Shooter|Puzzle|Colony Sim|Action|RPG|Racing|Simulation|Roguelite|Deckbuilder|Strategy,False,False,False,18.0,模拟|独立,False,1k-5k,tag:Shooter
+145235,Sample Game 145235,game,31587,16,Roguelike|Shooter|Roguelite|Action|Strategy|Indie|City Builder|Visual Novel|Adventure|Farming Sim|Deckbuilder|Simulation|Platformer|Metroidvania|RPG|Tower Defense,False,False,True,18.0,独立|冒险,False,5k+,tag:Shooter
+145264,Sample Game 145264,game,10439,12,Action|RPG|Deckbuilder|Strategy|Simulation|Tower Defense|Racing|Shooter|Roguelike|Metroidvania|Farming Sim|Souls-like,False,False,True,98.0,模拟|动作,False,5k+,tag:Metroidvania
+145333,Sample Game 145333,game,3808,8,Roguelite|RPG|Roguelike|City Builder|Adventure|Indie|Tower Defense|Strategy,False,False,False,48.0,策略|独立,False,1k-5k,fill
+145361,Sample Game 145361,game,319,8,City Builder|Action|Visual Novel|Farming Sim|Shooter|Simulation|Indie|Roguelike,False,False,False,0.0,角色扮演|动作,False,200-999,tag:Action
+145431,Sample Game 145431,game,5,5,Adventure|Colony Sim|RPG|Simulation|Metroidvania,False,False,True,198.0,独立|角色扮演,False,1-9,tag:Simulation
+145438,Sample Game 145438,game,29518,12,City Builder|Action|RPG|Deckbuilder|Colony Sim|Souls-like|Adventure|Visual Novel|Platformer|Indie|Shooter|Racing,False,False,False,198.0,休闲|动作,False,5k+,tag:City Builder
+145473,Sample Game 145473,game,1,3,Metroidvania|RPG|Visual Novel,False,False,False,98.0,冒险|独立,False,1-9,tag:RPG
+145481,Sample Game 145481,game,2,12,Roguelite|Strategy|Metroidvania|Deckbuilder|Action|Platformer|Visual Novel|Souls-like|Farming Sim|Adventure|Puzzle|Racing,False,False,False,198.0,冒险|模拟,False,1-9,tag:Roguelite
+145533,Sample Game 145533,game,1,5,Platformer|Tower Defense|Strategy|RPG|Farming Sim,False,False,True,198.0,动作|休闲,False,1-9,tag:Tower Defense
+145591,Sample Game 145591,game,11,5,Tower Defense|Adventure|Racing|Puzzle|Metroidvania,False,False,True,48.0,动作|模拟,False,10-49,tag:Tower Defense
+145609,Sample Game 145609,game,35606,16,Indie|RPG|Tower Defense|Action|Roguelite|Metroidvania|Simulation|Roguelike|Strategy|Farming Sim|City Builder|Puzzle|Adventure|Visual Novel|Platformer|Colony Sim,False,False,True,0.0,休闲|冒险,False,5k+,tag:City Builder
+145736,Sample Game 145736,game,592,12,Roguelike|Deckbuilder|Action|Racing|Shooter|Metroidvania|Simulation|Farming Sim|Adventure|Visual Novel|Colony Sim|Platformer,False,False,False,48.0,动作|策略,False,200-999,tag:Metroidvania
+145752,Sample Game 145752,game,499,5,Roguelike|RPG|Souls-like|Farming Sim|Action,False,False,False,0.0,休闲|策略,False,200-999,tag:Farming Sim
+145813,Sample Game 145813,game,3,12,Souls-like|Strategy|Simulation|City Builder|Puzzle|Deckbuilder|Racing|Indie|Visual Novel|RPG|Tower Defense|Farming Sim,False,False,False,0.0,策略|动作,False,1-9,tag:Deckbuilder
+145868,Sample Game 145868,game,142,12,Indie|Metroidvania|Action|Platformer|Shooter|Deckbuilder|Souls-like|Farming Sim|Roguelite|Racing|Puzzle|Visual Novel,False,False,False,48.0,休闲|模拟,False,50-199,tag:Indie
+145881,Sample Game 145881,game,11,12,Puzzle|Roguelite|Tower Defense|Indie|Shooter|Adventure|Souls-like|Deckbuilder|Metroidvania|Racing|Visual Novel|Simulation,False,False,True,198.0,独立|模拟,False,10-49,tag:Souls-like
+145916,Sample Game 145916,game,524,3,Puzzle|Colony Sim|Strategy,False,False,False,48.0,休闲|策略,False,200-999,tag:Colony Sim
+145945,Sample Game 145945,game,1780,3,Deckbuilder|Roguelike|Action,False,False,True,98.0,休闲|冒险,False,1k-5k,fill
+145963,Sample Game 145963,game,1,16,City Builder|Metroidvania|Racing|Simulation|Indie|Adventure|RPG|Action|Deckbuilder|Roguelite|Platformer|Puzzle|Farming Sim|Tower Defense|Colony Sim|Souls-like,False,False,True,48.0,休闲|模拟,False,1-9,tag:Farming Sim
+145974,Sample Game 145974,game,28,5,Puzzle|Colony Sim|Simulation|Action|Roguelite,False,False,False,18.0,独立|策略,False,10-49,tag:Roguelite
+145994,Sample Game 145994,game,1296,12,Racing|Souls-like|Deckbuilder|RPG|Metroidvania|Indie|Simulation|Puzzle|Farming Sim|Platformer|City Builder|Visual Novel,False,False,False,48.0,动作|策略,False,1k-5k,tag:Souls-like
+146070,Sample Game 146070,game,7,8,Colony Sim|Strategy|Action|Visual Novel|RPG|Tower Defense|Racing|Metroidvania,False,False,True,98.0,角色扮演|模拟,False,1-9,tag:Strategy
+146087,Sample Game 146087,game,395,5,Farming Sim|Strategy|Metroidvania|Tower Defense|Roguelike,False,False,True,98.0,动作|休闲,False,200-999,tag:Roguelike
+146108,Sample Game 146108,game,70521,12,Deckbuilder|Racing|Adventure|Puzzle|Action|Strategy|Indie|Colony Sim|Metroidvania|Shooter|Roguelite|Roguelike,False,False,True,0.0,策略|模拟,False,5k+,tag:Deckbuilder
+146155,Sample Game 146155,game,200,16,Colony Sim|Action|Farming Sim|Strategy|Puzzle|RPG|Roguelite|Metroidvania|Deckbuilder|Souls-like|Indie|Platformer|Shooter|Simulation|Racing|Visual Novel,False,False,True,18.0,冒险|模拟,False,200-999,tag:Racing
+146227,Sample Game 146227,game,40,16,Simulation|Indie|Shooter|Roguelite|Platformer|Action|Farming Sim|Metroidvania|Deckbuilder|Puzzle|Roguelike|Adventure|Tower Defense|RPG|City Builder|Visual Novel,False,False,True,198.0,策略|模拟,False,10-49,tag:Deckbuilder
+146269,Sample Game 146269,game,11,12,Shooter|Action|Racing|Puzzle|Strategy|Colony Sim|Adventure|City Builder|Tower Defense|Roguelite|Platformer|RPG,False,False,True,0.0,模拟|策略,False,10-49,fill
+146307,Sample Game 146307,game,275,3,City Builder|Racing|Deckbuilder,False,False,True,98.0,休闲|角色扮演,False,200-999,tag:City Builder
+146425,Sample Game 146425,game,1,5,RPG|Roguelite|Platformer|Indie|Simulation,False,False,False,98.0,策略|动作,False,1-9,tag:Simulation
+146475,Sample Game 146475,game,5,12,Deckbuilder|Strategy|Puzzle|Indie|Souls-like|Action|Shooter|Tower Defense|Farming Sim|Simulation|Roguelite|RPG,False,False,True,0.0,动作|策略,False,1-9,tag:Strategy
+146488,Sample Game 146488,game,12,8,Adventure|Visual Novel|Action|Farming Sim|Tower Defense|Roguelike|RPG|Puzzle,False,False,True,48.0,角色扮演|策略,False,10-49,tag:Farming Sim
+146500,Sample Game 146500,game,100,8,Roguelike|Farming Sim|Racing|Roguelite|Visual Novel|Colony Sim|Souls-like|Adventure,False,False,True,0.0,休闲|角色扮演,False,50-199,fill
+146559,Sample Game 146559,game,156,0,,False,False,True,0.0,休闲|动作,False,50-199,fill
+146574,Sample Game 146574,game,3316,12,Visual Novel|RPG|Shooter|Metroidvania|Farming Sim|Souls-like|Deckbuilder|Puzzle|Roguelite|Simulation|City Builder|Roguelike,False,False,False,48.0,模拟|角色扮演,False,1k-5k,fill
+146647,Sample Game 146647,game,320,3,Shooter|City Builder|Metroidvania,False,False,True,198.0,独立|休闲,False,200-999,fill
+146722,Sample Game 146722,game,1,16,Shooter|Souls-like|Metroidvania|Platformer|Racing|Action|Deckbuilder|City Builder|RPG|Colony Sim|Farming Sim|Roguelike|Roguelite|Simulation|Indie|Visual Novel,False,False,False,98.0,休闲|冒险,False,1-9,tag:Indie
+146775,Sample Game 146775,game,538,0,,False,False,True,198.0,独立|模拟,False,200-999,fill
+146805,Sample Game 146805,game,1084,12,City Builder|Platformer|Visual Novel|Strategy|Roguelike|Racing|Shooter|Indie|Metroidvania|Puzzle|Simulation|Farming Sim,False,False,True,18.0,独立|模拟,False,1k-5k,tag:Roguelike
+146861,Sample Game 146861,game,2,5,Strategy|Indie|Roguelite|Racing|Deckbuilder,False,False,True,48.0,策略|独立,False,1-9,fill
+146885,Sample Game 146885,game,26,12,Colony Sim|Action|Visual Novel|RPG|Deckbuilder|Simulation|Roguelite|Shooter|Roguelike|Strategy|Platformer|Tower Defense,False,False,True,18.0,独立|冒险,False,10-49,tag:Shooter
+146893,Sample Game 146893,game,12,8,Roguelite|Platformer|Visual Novel|RPG|Strategy|Simulation|Indie|Tower Defense,False,False,True,198.0,角色扮演|模拟,False,10-49,tag:Simulation
+147058,Sample Game 147058,game,11,16,Metroidvania|Roguelite|Indie|Colony Sim|Visual Novel|Adventure|Souls-like|Shooter|Deckbuilder|Tower Defense|City Builder|Action|Puzzle|Roguelike|Platformer|Racing,False,False,False,48.0,动作|策略,False,10-49,tag:Puzzle
+147072,Sample Game 147072,game,770,8,Colony Sim|Farming Sim|Simulation|Roguelike|Action|Metroidvania|Souls-like|Roguelite,False,False,True,18.0,冒险|休闲,False,200-999,tag:Roguelite
+147100,Sample Game 147100,game,32,8,Colony Sim|Visual Novel|Roguelike|Simulation|City Builder|Puzzle|Metroidvania|RPG,False,False,True,18.0,策略|模拟,False,10-49,tag:City Builder
+147175,Sample Game 147175,game,41,16,Roguelite|Indie|Simulation|Racing|Visual Novel|Adventure|Tower Defense|Shooter|RPG|Farming Sim|Platformer|Action|Metroidvania|Roguelike|City Builder|Colony Sim,False,False,True,48.0,冒险|独立,False,10-49,tag:Action
+147268,Sample Game 147268,game,599,5,Tower Defense|Visual Novel|Indie|Roguelite|Souls-like,False,False,True,0.0,策略|独立,False,200-999,tag:Souls-like
+147272,Sample Game 147272,game,3393,12,City Builder|Platformer|Visual Novel|Farming Sim|Tower Defense|Racing|Roguelite|Adventure|Souls-like|Action|RPG|Puzzle,False,False,True,98.0,角色扮演|冒险,False,1k-5k,tag:Racing
+147286,Sample Game 147286,game,367,0,,False,False,True,98.0,角色扮演|动作,False,200-999,fill
+147355,Sample Game 147355,game,12,12,Puzzle|Indie|City Builder|Shooter|Visual Novel|Deckbuilder|RPG|Simulation|Action|Platformer|Farming Sim|Roguelite,False,False,False,0.0,休闲|动作,False,10-49,tag:Indie
+147410,Sample Game 147410,game,444,5,Simulation|Colony Sim|Indie|Shooter|Action,False,False,True,198.0,模拟|动作,False,200-999,fill
+147429,Sample Game 147429,game,74,12,Farming Sim|Roguelite|Adventure|Puzzle|Strategy|Racing|Roguelike|Indie|Visual Novel|Simulation|RPG|Action,False,False,False,0.0,独立|冒险,False,50-199,tag:Roguelike
+147470,Sample Game 147470,game,18,5,Indie|Colony Sim|Adventure|Tower Defense|Action,False,False,False,0.0,休闲|动作,False,10-49,tag:Colony Sim
+147536,Sample Game 147536,game,104358,12,Simulation|Action|Farming Sim|Deckbuilder|Roguelike|Metroidvania|Shooter|RPG|Platformer|Colony Sim|Puzzle|Tower Defense,False,False,False,48.0,策略|休闲,False,5k+,tag:Simulation
+147645,Sample Game 147645,game,56455,3,Indie|Tower Defense|RPG,False,False,False,0.0,动作|休闲,False,5k+,tag:RPG
+147693,Sample Game 147693,game,6,16,Deckbuilder|Platformer|Metroidvania|City Builder|Souls-like|Roguelike|Strategy|Adventure|Shooter|Farming Sim|Simulation|Racing|Roguelite|RPG|Visual Novel|Indie,False,False,True,18.0,动作|策略,False,1-9,tag:Visual Novel
+147740,Sample Game 147740,game,1,16,Shooter|Action|Metroidvania|RPG|Roguelite|Simulation|Adventure|Deckbuilder|Indie|Racing|Tower Defense|Farming Sim|Colony Sim|Puzzle|Roguelike|Visual Novel,False,False,False,48.0,策略|动作,False,1-9,tag:Roguelike
+147766,Sample Game 147766,game,252,16,Racing|Simulation|Shooter|City Builder|Roguelite|Roguelike|Indie|Platformer|Souls-like|Puzzle|Colony Sim|Strategy|Visual Novel|Deckbuilder|Metroidvania|RPG,False,False,True,48.0,策略|角色扮演,False,200-999,tag:Racing
+147776,Sample Game 147776,game,605,16,Simulation|Strategy|Deckbuilder|Visual Novel|City Builder|Indie|Shooter|Platformer|Roguelike|RPG|Colony Sim|Puzzle|Souls-like|Roguelite|Tower Defense|Metroidvania,False,False,True,0.0,动作|独立,False,200-999,tag:Shooter
+147789,Sample Game 147789,game,845,8,Adventure|RPG|Roguelite|Platformer|Colony Sim|Metroidvania|Farming Sim|Simulation,False,False,True,48.0,独立|角色扮演,False,200-999,tag:Simulation
+147857,Sample Game 147857,game,2729,16,Colony Sim|Strategy|RPG|Simulation|Indie|Adventure|City Builder|Farming Sim|Deckbuilder|Racing|Roguelike|Action|Platformer|Visual Novel|Roguelite|Souls-like,False,False,False,198.0,模拟|角色扮演,False,1k-5k,tag:Deckbuilder
+147878,Sample Game 147878,game,1,5,Strategy|Shooter|Puzzle|Roguelite|Metroidvania,False,False,False,48.0,动作|策略,False,1-9,tag:Roguelite
+147989,Sample Game 147989,game,110,8,Roguelike|Roguelite|Deckbuilder|Farming Sim|Adventure|RPG|City Builder|Simulation,False,False,False,48.0,角色扮演|独立,False,50-199,tag:Deckbuilder
+148129,Sample Game 148129,game,263,8,City Builder|Action|Indie|Farming Sim|Metroidvania|Roguelike|Shooter|Platformer,False,False,True,198.0,休闲|动作,False,200-999,tag:Platformer
+148205,Sample Game 148205,game,4,12,Deckbuilder|Souls-like|Roguelite|City Builder|Simulation|Indie|Colony Sim|Racing|Action|Tower Defense|RPG|Strategy,False,False,True,18.0,休闲|动作,False,1-9,tag:Tower Defense
+148224,Sample Game 148224,game,82,16,Souls-like|Metroidvania|Shooter|Action|Visual Novel|Deckbuilder|Roguelike|Puzzle|Simulation|RPG|Colony Sim|Tower Defense|Racing|Farming Sim|Strategy|Indie,False,False,True,198.0,休闲|动作,False,50-199,tag:Tower Defense
+148255,Sample Game 148255,game,1087,12,Strategy|RPG|City Builder|Colony Sim|Simulation|Platformer|Farming Sim|Souls-like|Puzzle|Roguelike|Deckbuilder|Metroidvania,False,False,True,48.0,动作|角色扮演,False,1k-5k,tag:Simulation
+148286,Sample Game 148286,game,55437,16,Action|Tower Defense|Roguelike|Farming Sim|Adventure|Metroidvania|Platformer|Racing|Indie|Puzzle|Roguelite|Simulation|Deckbuilder|Strategy|Colony Sim|City Builder,False,False,True,198.0,动作|策略,False,5k+,tag:Indie
+148293,Sample Game 148293,game,3,16,Adventure|Deckbuilder|Tower Defense|Puzzle|Indie|Racing|Roguelite|Colony Sim|Simulation|Visual Novel|RPG|Roguelike|Strategy|Souls-like|Action|Farming Sim,False,False,True,48.0,策略|休闲,False,1-9,tag:Deckbuilder
+148307,Sample Game 148307,game,9145,8,Roguelike|Indie|Puzzle|Farming Sim|Racing|Adventure|Action|Tower Defense,False,False,True,48.0,动作|模拟,False,5k+,tag:Puzzle
+148411,Sample Game 148411,game,56,5,Souls-like|Deckbuilder|Tower Defense|Colony Sim|Shooter,False,False,True,198.0,独立|休闲,False,50-199,fill
+148449,Sample Game 148449,game,2,16,Strategy|Shooter|Souls-like|RPG|Racing|Platformer|Roguelike|Roguelite|Puzzle|Metroidvania|Deckbuilder|Farming Sim|Tower Defense|City Builder|Simulation|Action,False,False,True,48.0,模拟|休闲,False,1-9,tag:Racing
+148507,Sample Game 148507,game,1838,5,Simulation|Deckbuilder|Strategy|Roguelite|Tower Defense,False,False,True,48.0,角色扮演|冒险,False,1k-5k,fill
+148542,Sample Game 148542,game,7595,12,City Builder|Farming Sim|Colony Sim|Tower Defense|Roguelike|Metroidvania|Platformer|Roguelite|Puzzle|Racing|Deckbuilder|Adventure,False,False,True,0.0,策略|休闲,False,5k+,tag:Platformer
+148586,Sample Game 148586,game,18639,3,Roguelike|Action|RPG,False,False,True,98.0,冒险|休闲,False,5k+,tag:Roguelike
+148623,Sample Game 148623,game,105630,12,Deckbuilder|City Builder|Colony Sim|Roguelike|Adventure|Shooter|Racing|Roguelite|Tower Defense|Strategy|RPG|Platformer,False,False,False,198.0,冒险|休闲,False,5k+,tag:Adventure
+148797,Sample Game 148797,game,9,8,RPG|Tower Defense|Shooter|Metroidvania|Indie|Platformer|Roguelike|Simulation,False,False,True,198.0,休闲|策略,False,1-9,tag:Indie
+148869,Sample Game 148869,game,27357,16,Roguelike|Simulation|Racing|Shooter|City Builder|Deckbuilder|Colony Sim|Metroidvania|Roguelite|Visual Novel|Puzzle|RPG|Action|Indie|Adventure|Farming Sim,False,False,False,98.0,动作|策略,False,5k+,tag:Colony Sim
+149291,Sample Game 149291,game,92088,8,Racing|Platformer|Indie|Deckbuilder|Colony Sim|Adventure|Shooter|Farming Sim,False,False,True,198.0,动作|模拟,False,5k+,tag:Indie
+149319,Sample Game 149319,game,359,16,Roguelite|Indie|Action|RPG|Platformer|Simulation|Souls-like|Adventure|Visual Novel|Deckbuilder|Farming Sim|City Builder|Puzzle|Tower Defense|Shooter|Strategy,False,False,True,98.0,冒险|策略,False,200-999,fill
+149358,Sample Game 149358,game,9013,12,Roguelike|Deckbuilder|Adventure|Colony Sim|Visual Novel|RPG|Farming Sim|Tower Defense|Metroidvania|Action|Souls-like|Strategy,False,False,True,48.0,策略|休闲,False,5k+,tag:Deckbuilder
+149500,Sample Game 149500,game,10213,8,Strategy|Action|Deckbuilder|Racing|Souls-like|City Builder|Visual Novel|Simulation,False,False,True,98.0,冒险|策略,False,5k+,tag:Strategy

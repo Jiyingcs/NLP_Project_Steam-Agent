@@ -1,0 +1,14 @@
+[
+  {
+    "reason": "type_missing",
+    "count": 1
+  },
+  {
+    "reason": "exclude_adult",
+    "count": 2
+  },
+  {
+    "reason": "kept",
+    "count": 9
+  }
+]

@@ -1,0 +1,20 @@
+﻿steamid,tag,weight,weight_recent,n_games,weighted_hours,coverage,confidence
+demo,RPG,0.414603,0.0,1,0.1102,1.0,0.2858
+demo,Roguelite,0.386521,0.0,2,0.1027,1.0,0.2858
+demo,City Builder,0.348424,0.0,1,0.0926,1.0,0.2858
+demo,Adventure,0.327945,0.0,2,0.0871,1.0,0.2858
+demo,Shooter,0.300798,0.0,1,0.0799,1.0,0.2858
+demo,Souls-like,0.2891,0.0,1,0.0768,1.0,0.2858
+demo,Action,0.221421,0.0,1,0.0588,1.0,0.2858
+demo,Colony Sim,0.202203,0.0,1,0.0537,1.0,0.2858
+demo,Deckbuilder,0.201319,0.0,2,0.0535,1.0,0.2858
+demo,Metroidvania,0.198929,0.0,2,0.0529,1.0,0.2858
+demo,Platformer,0.181314,0.0,1,0.0482,1.0,0.2858
+demo,Simulation,0.134024,0.0,2,0.0356,1.0,0.2858
+demo,Indie,0.126842,0.0,1,0.0337,1.0,0.2858
+demo,Puzzle,0.12361,0.0,2,0.0328,1.0,0.2858
+demo,Roguelike,0.120277,0.0,2,0.032,1.0,0.2858
+demo,Strategy,0.094935,0.0,2,0.0252,1.0,0.2858
+demo,Visual Novel,0.0,0.0,3,0.0,1.0,0.2858
+demo,Racing,0.0,0.0,3,0.0,1.0,0.2858
+demo,Farming Sim,0.0,0.0,3,0.0,1.0,0.2858
