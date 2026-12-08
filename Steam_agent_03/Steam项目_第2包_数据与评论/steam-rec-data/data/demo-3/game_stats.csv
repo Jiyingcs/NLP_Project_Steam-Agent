@@ -1,0 +1,4 @@
+﻿appid,ts,owners_min,owners_max,owners_mid,ccu_now,review_total,review_positive,review_negative,review_ratio,bayes_ratio,wilson_lower,review_agg_level,review_agg_source,review_scope,review_ratio_estimated,avg_playtime_forever,median_playtime_forever,price_per_hour,sources_ok,sources_failed
+100015,2026-11-20T08:29:15Z,1200,3600,2078.460969082653,2719,40,29,11,0.725,0.725,0.5716,exact,appreviews,unspecified,False,469,1129,5.21,appreviews|spy|ccu,
+100036,2026-11-20T08:29:15Z,7230,21690,12522.727338722983,3155,241,119,122,0.4938,0.4937800687285223,0.4312,exact,appreviews,unspecified,False,193,453,0.0,appreviews|spy|ccu,
+100106,2026-11-20T08:29:15Z,39900,119700,69108.8272219982,1406,1330,605,725,0.4549,0.4548876811594203,0.4283,exact,appreviews,unspecified,False,741,454,0.0,appreviews|spy|ccu,

@@ -1,0 +1,191 @@
+﻿tag_a,tag_b,cooc,n_a,n_b,pmi,jaccard
+Action,Puzzle,210,384,361,0.1922,0.3925
+Action,RPG,244,384,387,0.2727,0.463
+Puzzle,RPG,215,361,387,0.2079,0.4034
+Colony Sim,Racing,221,372,387,0.2055,0.4108
+Colony Sim,Souls-like,220,372,366,0.2567,0.4247
+Racing,Souls-like,226,387,366,0.2441,0.4288
+Action,Adventure,219,384,375,0.1961,0.4056
+Action,City Builder,220,384,366,0.225,0.4151
+Action,Colony Sim,226,384,372,0.2356,0.4264
+Action,Deckbuilder,223,384,378,0.2062,0.4137
+Action,Farming Sim,226,384,364,0.2574,0.433
+Action,Platformer,238,384,400,0.2148,0.4359
+Action,Racing,231,384,387,0.218,0.4278
+Action,Roguelike,221,384,376,0.2025,0.41
+Action,Roguelite,249,384,393,0.2776,0.4716
+Action,Shooter,228,384,371,0.2471,0.4326
+Action,Simulation,224,384,376,0.216,0.4179
+Action,Souls-like,228,384,366,0.2607,0.4368
+Action,Strategy,231,384,377,0.2441,0.4358
+Action,Visual Novel,219,384,374,0.1988,0.4063
+Adventure,City Builder,220,375,366,0.2487,0.4223
+Adventure,Colony Sim,222,375,372,0.2415,0.4229
+Adventure,Deckbuilder,227,375,378,0.2477,0.4316
+Adventure,Farming Sim,214,375,364,0.2265,0.4076
+Adventure,Platformer,245,375,400,0.2675,0.4623
+Adventure,RPG,221,375,387,0.1974,0.4085
+Adventure,Racing,220,375,387,0.1929,0.4059
+Adventure,Roguelike,223,375,376,0.2353,0.4223
+Adventure,Roguelite,239,375,393,0.2603,0.4518
+Adventure,Shooter,220,375,371,0.2351,0.4183
+Adventure,Simulation,218,375,376,0.2126,0.409
+Adventure,Souls-like,211,375,366,0.2069,0.3981
+Adventure,Strategy,216,375,377,0.2007,0.403
+Adventure,Visual Novel,214,375,374,0.1994,0.4
+City Builder,Colony Sim,215,366,372,0.2337,0.4111
+City Builder,Deckbuilder,223,366,378,0.2543,0.428
+City Builder,Farming Sim,225,366,364,0.3009,0.4455
+City Builder,Platformer,245,366,400,0.2918,0.4702
+City Builder,RPG,227,366,387,0.2485,0.4316
+City Builder,Racing,226,366,387,0.2441,0.4288
+City Builder,Roguelike,232,366,376,0.2991,0.4549
+City Builder,Roguelite,231,366,393,0.2506,0.4375
+City Builder,Shooter,223,366,371,0.2729,0.4339
+City Builder,Simulation,232,366,376,0.2991,0.4549
+City Builder,Souls-like,217,366,366,0.2592,0.4214
+City Builder,Strategy,216,366,377,0.225,0.4099
+City Builder,Visual Novel,217,366,374,0.2376,0.4149
+Colony Sim,Deckbuilder,219,372,378,0.2199,0.4124
+Colony Sim,Farming Sim,195,372,364,0.1416,0.3604
+Colony Sim,Platformer,231,372,400,0.2167,0.427
+Colony Sim,RPG,229,372,387,0.241,0.4321
+Colony Sim,Roguelike,226,372,376,0.2567,0.433
+Colony Sim,Roguelite,225,372,393,0.208,0.4167
+Colony Sim,Shooter,221,372,371,0.2477,0.4234
+Colony Sim,Simulation,220,372,376,0.2298,0.4167
+Colony Sim,Strategy,218,372,377,0.218,0.4105
+Colony Sim,Visual Novel,218,372,374,0.226,0.4129
+Deckbuilder,Farming Sim,216,378,364,0.2278,0.4106
+Deckbuilder,Platformer,242,378,400,0.2472,0.4515
+Deckbuilder,RPG,237,378,387,0.2594,0.4489
+Deckbuilder,Racing,230,378,387,0.2294,0.4299
+Deckbuilder,Roguelike,211,378,376,0.172,0.3886
+Deckbuilder,Roguelite,235,378,393,0.2355,0.4384
+Deckbuilder,Shooter,228,378,371,0.2629,0.4376
+Deckbuilder,Simulation,222,378,376,0.2228,0.4173
+Deckbuilder,Souls-like,224,378,366,0.2587,0.4308
+Deckbuilder,Strategy,229,378,377,0.2512,0.4354
+Deckbuilder,Visual Novel,226,378,374,0.246,0.4297
+Farming Sim,Platformer,236,364,400,0.2598,0.447
+Farming Sim,RPG,222,364,387,0.2317,0.4197
+Farming Sim,Racing,224,364,387,0.2407,0.425
+Farming Sim,Roguelike,216,364,376,0.2331,0.4122
+Farming Sim,Roguelite,231,364,393,0.2561,0.4392
+Farming Sim,Shooter,218,364,371,0.2558,0.4217
+Farming Sim,Simulation,227,364,376,0.2828,0.4425
+Farming Sim,Souls-like,207,364,366,0.2175,0.3958
+Farming Sim,Strategy,216,364,377,0.2305,0.4114
+Farming Sim,Visual Novel,210,364,374,0.2103,0.3977
+Platformer,RPG,244,400,387,0.2319,0.4494
+Platformer,Racing,247,400,387,0.2441,0.4574
+Platformer,Roguelike,233,400,376,0.2146,0.4291
+Platformer,Roguelite,253,400,393,0.2527,0.4685
+Platformer,Shooter,247,400,371,0.2863,0.4714
+Platformer,Simulation,236,400,376,0.2274,0.437
+Platformer,Souls-like,229,400,366,0.2242,0.4264
+Platformer,Strategy,242,400,377,0.2498,0.4523
+Platformer,Visual Novel,236,400,374,0.2327,0.4387
+RPG,Racing,228,387,387,0.1971,0.4176
+RPG,Roguelike,232,387,376,0.2433,0.4369
+RPG,Roguelite,232,387,393,0.1991,0.4234
+RPG,Shooter,231,387,371,0.2524,0.4383
+RPG,Simulation,240,387,376,0.2772,0.4589
+RPG,Souls-like,223,387,366,0.2307,0.4208
+RPG,Strategy,237,387,377,0.262,0.4497
+RPG,Visual Novel,222,387,374,0.2046,0.4119
+Racing,Roguelike,228,387,376,0.2259,0.4262
+Racing,Roguelite,245,387,393,0.2536,0.4579
+Racing,Shooter,225,387,371,0.2261,0.4221
+Racing,Simulation,225,387,376,0.2127,0.4182
+Racing,Strategy,225,387,377,0.21,0.4174
+Racing,Visual Novel,219,387,374,0.191,0.4041
+Roguelike,Roguelite,233,376,393,0.2323,0.4347
+Roguelike,Shooter,219,376,371,0.2279,0.4148
+Roguelike,Simulation,231,376,376,0.2679,0.4434
+Roguelike,Souls-like,227,376,366,0.2773,0.4408
+Roguelike,Strategy,234,376,377,0.2781,0.4509
+Roguelike,Visual Novel,223,376,374,0.2379,0.4231
+Roguelite,Shooter,234,393,371,0.2499,0.4415
+Roguelite,Simulation,236,393,376,0.245,0.4428
+Roguelite,Souls-like,236,393,366,0.272,0.4512
+Roguelite,Strategy,235,393,377,0.2381,0.4393
+Roguelite,Visual Novel,233,393,374,0.2376,0.4363
+Shooter,Simulation,228,371,376,0.2682,0.4393
+Shooter,Souls-like,217,371,366,0.2457,0.4173
+Shooter,Strategy,224,371,377,0.2478,0.4275
+Shooter,Visual Novel,227,371,374,0.2691,0.4382
+Simulation,Souls-like,229,376,366,0.2861,0.4464
+Simulation,Strategy,233,376,377,0.2738,0.4481
+Simulation,Visual Novel,225,376,374,0.2469,0.4286
+Souls-like,Strategy,230,366,377,0.2878,0.4483
+Souls-like,Visual Novel,219,366,374,0.2468,0.4203
+Strategy,Visual Novel,211,377,374,0.18,0.3907
+City Builder,Indie,219,366,377,0.2388,0.4179
+City Builder,Metroidvania,215,366,370,0.2391,0.4127
+City Builder,Tower Defense,220,366,383,0.2276,0.4159
+Deckbuilder,Indie,217,378,377,0.1974,0.4033
+Deckbuilder,Metroidvania,221,378,370,0.2344,0.4194
+Deckbuilder,Tower Defense,207,378,383,0.1344,0.3736
+Farming Sim,Indie,225,364,377,0.2713,0.436
+Farming Sim,Metroidvania,222,364,370,0.2766,0.4336
+Farming Sim,Tower Defense,204,364,383,0.1575,0.3757
+Indie,Metroidvania,217,377,370,0.2188,0.4094
+Indie,Platformer,239,377,400,0.2374,0.4442
+Indie,Racing,241,377,387,0.2787,0.4608
+Indie,Roguelite,234,377,393,0.2339,0.4366
+Indie,Simulation,239,377,376,0.2992,0.465
+Indie,Souls-like,215,377,366,0.2204,0.4072
+Indie,Tower Defense,233,377,383,0.2554,0.4421
+Indie,Visual Novel,220,377,374,0.2217,0.4143
+Metroidvania,Platformer,229,370,400,0.2134,0.4233
+Metroidvania,Racing,228,370,387,0.242,0.431
+Metroidvania,Roguelite,237,370,393,0.2654,0.4506
+Metroidvania,Simulation,226,370,376,0.2621,0.4346
+Metroidvania,Souls-like,207,370,366,0.2012,0.3913
+Metroidvania,Tower Defense,223,370,383,0.2302,0.4208
+Metroidvania,Visual Novel,222,370,374,0.2495,0.4253
+Platformer,Tower Defense,234,400,383,0.2004,0.4262
+Racing,Tower Defense,227,387,383,0.2031,0.418
+Roguelite,Tower Defense,237,393,383,0.2308,0.4397
+Simulation,Tower Defense,220,376,383,0.2006,0.4082
+Souls-like,Tower Defense,215,366,383,0.2046,0.4026
+Tower Defense,Visual Novel,221,383,374,0.2105,0.4123
+Action,Indie,225,384,377,0.2178,0.4198
+Action,Metroidvania,230,384,370,0.2585,0.4389
+Action,Tower Defense,224,384,383,0.1976,0.4125
+Adventure,Indie,224,375,377,0.2371,0.4242
+Adventure,Metroidvania,218,375,370,0.2287,0.4137
+Adventure,Puzzle,204,375,361,0.1869,0.3835
+Adventure,Tower Defense,221,375,383,0.2078,0.4115
+City Builder,Puzzle,211,366,361,0.245,0.4089
+Colony Sim,Indie,209,372,377,0.1758,0.387
+Colony Sim,Metroidvania,209,372,370,0.1945,0.3921
+Colony Sim,Puzzle,199,372,361,0.1701,0.3727
+Colony Sim,Tower Defense,215,372,383,0.1883,0.3981
+Deckbuilder,Puzzle,214,378,361,0.2268,0.4076
+Farming Sim,Puzzle,208,364,361,0.2361,0.4023
+Indie,Puzzle,208,377,361,0.201,0.3925
+Indie,RPG,239,377,387,0.2704,0.4552
+Indie,Roguelike,222,377,376,0.2255,0.4181
+Indie,Strategy,217,377,377,0.2,0.4041
+Metroidvania,Puzzle,213,370,361,0.2435,0.4112
+Metroidvania,RPG,219,370,387,0.2018,0.4071
+Metroidvania,Roguelike,223,370,376,0.2487,0.4264
+Metroidvania,Strategy,219,370,377,0.2279,0.4148
+Platformer,Puzzle,214,400,361,0.1702,0.3912
+Puzzle,Roguelike,201,361,376,0.1694,0.375
+Puzzle,Souls-like,207,361,366,0.2258,0.3981
+Puzzle,Strategy,212,361,377,0.2201,0.403
+Puzzle,Tower Defense,211,361,383,0.1996,0.3959
+Puzzle,Visual Novel,196,361,374,0.1496,0.3636
+RPG,Tower Defense,238,387,383,0.2504,0.4474
+Roguelike,Tower Defense,222,376,383,0.2097,0.4134
+Strategy,Tower Defense,222,377,383,0.207,0.4126
+Puzzle,Simulation,222,361,376,0.2688,0.4311
+Metroidvania,Shooter,217,370,371,0.2348,0.4141
+Indie,Shooter,225,377,371,0.2523,0.4302
+Puzzle,Shooter,213,361,371,0.2408,0.4104
+Puzzle,Racing,202,361,387,0.1456,0.37
+Shooter,Tower Defense,223,371,383,0.2275,0.42
+Puzzle,Roguelite,223,361,393,0.2291,0.42

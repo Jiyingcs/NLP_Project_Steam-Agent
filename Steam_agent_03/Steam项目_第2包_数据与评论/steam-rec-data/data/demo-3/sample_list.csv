@@ -1,0 +1,4 @@
+﻿appid,name,type,review_count,tag_count,tag_names,is_adult,is_vr,has_schinese,price_cny,genres,unavailable,review_bucket,sample_layer
+100015,Sample Game 100015,game,40,12,Visual Novel|RPG|Metroidvania|Racing|Puzzle|Strategy|Farming Sim|Adventure|Deckbuilder|Roguelike|Indie|Simulation,False,False,False,98.0,冒险|策略,False,10-49,tag:Roguelike
+100036,Sample Game 100036,game,241,5,Racing|Roguelite|Farming Sim|Adventure|Visual Novel,False,False,False,0.0,冒险|动作,False,200-999,tag:Roguelite
+100106,Sample Game 100106,game,1330,16,City Builder|Deckbuilder|Farming Sim|Shooter|Simulation|Souls-like|Action|Colony Sim|Platformer|Roguelike|Roguelite|Metroidvania|Racing|Puzzle|Visual Novel|Strategy,False,False,False,0.0,独立|动作,False,1k-5k,tag:Deckbuilder

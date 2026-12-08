@@ -1,0 +1,22 @@
+[
+  {
+    "reason": "exclude_adult",
+    "count": 87
+  },
+  {
+    "reason": "exclude_vr",
+    "count": 152
+  },
+  {
+    "reason": "store_unavailable",
+    "count": 151
+  },
+  {
+    "reason": "no_signal_reviews_and_tags",
+    "count": 118
+  },
+  {
+    "reason": "kept",
+    "count": 2692
+  }
+]

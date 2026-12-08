@@ -1,0 +1,21 @@
+﻿tag,n_games,idf,n_games_in_sample
+Platformer,400,0.6931,400
+Roguelite,393,0.7108,393
+RPG,387,0.7262,387
+Racing,387,0.7262,387
+Action,384,0.734,384
+Tower Defense,383,0.7366,383
+Deckbuilder,378,0.7497,378
+Strategy,377,0.7524,377
+Indie,377,0.7524,377
+Roguelike,376,0.755,376
+Simulation,376,0.755,376
+Adventure,375,0.7577,375
+Visual Novel,374,0.7604,374
+Colony Sim,372,0.7657,372
+Shooter,371,0.7684,371
+Metroidvania,370,0.7711,370
+Souls-like,366,0.782,366
+City Builder,366,0.782,366
+Farming Sim,364,0.7875,364
+Puzzle,361,0.7957,361

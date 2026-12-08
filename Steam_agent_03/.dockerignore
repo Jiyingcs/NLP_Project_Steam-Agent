@@ -1,0 +1,14 @@
+.git
+.venv
+.vscode
+**/__pycache__
+**/.pytest_cache
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/steam_agent.sqlite3*
+data/source_archives
+*.zip
+*.log
+release

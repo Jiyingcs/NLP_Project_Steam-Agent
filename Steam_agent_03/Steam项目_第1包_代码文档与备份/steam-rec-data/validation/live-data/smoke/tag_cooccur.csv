@@ -1,0 +1,64 @@
+﻿tag_a,tag_b,cooc,n_a,n_b,pmi,jaccard
+Automobile Sim,Driving,1,1,1,1.0986,1.0
+Automobile Sim,Moddable,1,1,1,1.0986,1.0
+Automobile Sim,Open World,1,1,1,1.0986,1.0
+Automobile Sim,Realistic,1,1,1,1.0986,1.0
+Automobile Sim,Simulation,1,1,1,1.0986,1.0
+Automobile Sim,Transportation,1,1,1,1.0986,1.0
+Driving,Moddable,1,1,1,1.0986,1.0
+Driving,Open World,1,1,1,1.0986,1.0
+Driving,Realistic,1,1,1,1.0986,1.0
+Driving,Simulation,1,1,1,1.0986,1.0
+Driving,Transportation,1,1,1,1.0986,1.0
+Moddable,Open World,1,1,1,1.0986,1.0
+Moddable,Realistic,1,1,1,1.0986,1.0
+Moddable,Simulation,1,1,1,1.0986,1.0
+Moddable,Transportation,1,1,1,1.0986,1.0
+Open World,Realistic,1,1,1,1.0986,1.0
+Open World,Simulation,1,1,1,1.0986,1.0
+Open World,Transportation,1,1,1,1.0986,1.0
+Realistic,Simulation,1,1,1,1.0986,1.0
+Realistic,Transportation,1,1,1,1.0986,1.0
+Simulation,Transportation,1,1,1,1.0986,1.0
+Action,Cinematic,1,1,1,1.0986,1.0
+Action,FPS,1,1,1,1.0986,1.0
+Action,First-Person,1,1,1,1.0986,1.0
+Action,Multiplayer,1,1,2,0.4055,0.5
+Action,Shooter,1,1,1,1.0986,1.0
+Action,Singleplayer,1,1,1,1.0986,1.0
+Cinematic,FPS,1,1,1,1.0986,1.0
+Cinematic,First-Person,1,1,1,1.0986,1.0
+Cinematic,Multiplayer,1,1,2,0.4055,0.5
+Cinematic,Shooter,1,1,1,1.0986,1.0
+Cinematic,Singleplayer,1,1,1,1.0986,1.0
+FPS,First-Person,1,1,1,1.0986,1.0
+FPS,Multiplayer,1,1,2,0.4055,0.5
+FPS,Shooter,1,1,1,1.0986,1.0
+FPS,Singleplayer,1,1,1,1.0986,1.0
+First-Person,Multiplayer,1,1,2,0.4055,0.5
+First-Person,Shooter,1,1,1,1.0986,1.0
+First-Person,Singleplayer,1,1,1,1.0986,1.0
+Multiplayer,Shooter,1,2,1,0.4055,0.5
+Multiplayer,Singleplayer,1,2,1,0.4055,0.5
+Shooter,Singleplayer,1,1,1,1.0986,1.0
+Competitive,Free to Play,1,1,1,1.0986,1.0
+Competitive,MOBA,1,1,1,1.0986,1.0
+Competitive,Multiplayer,1,1,2,0.4055,0.5
+Competitive,Strategy,1,1,1,1.0986,1.0
+Competitive,Team-Based,1,1,1,1.0986,1.0
+Competitive,eSports,1,1,1,1.0986,1.0
+Free to Play,MOBA,1,1,1,1.0986,1.0
+Free to Play,Multiplayer,1,1,2,0.4055,0.5
+Free to Play,Strategy,1,1,1,1.0986,1.0
+Free to Play,Team-Based,1,1,1,1.0986,1.0
+Free to Play,eSports,1,1,1,1.0986,1.0
+MOBA,Multiplayer,1,1,2,0.4055,0.5
+MOBA,Strategy,1,1,1,1.0986,1.0
+MOBA,Team-Based,1,1,1,1.0986,1.0
+MOBA,eSports,1,1,1,1.0986,1.0
+Multiplayer,Strategy,1,2,1,0.4055,0.5
+Multiplayer,Team-Based,1,2,1,0.4055,0.5
+Multiplayer,eSports,1,2,1,0.4055,0.5
+Strategy,Team-Based,1,1,1,1.0986,1.0
+Strategy,eSports,1,1,1,1.0986,1.0
+Team-Based,eSports,1,1,1,1.0986,1.0

@@ -1,0 +1,60 @@
+{
+  "_comment": "数据采集层主配置。改这里，不要改代码。",
+
+  "out_dir": "data",
+  "cache_dir": ".cache",
+  "state_db": ".cache/state.sqlite",
+  "seed": 20261116,
+  "dataset_version": "v0.2",
+
+  "http": {
+    "timeout": 25,
+    "max_retries": 4,
+    "backoff_base": 1.5,
+    "qps": 1.2,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "proxies": null
+  },
+
+  "locale": {
+    "cc": "cn",
+    "l": "schinese"
+  },
+
+  "sample": {
+    "target_n": 800,
+    "review_buckets": [
+      {"name": "1-9",     "min": 1,    "max": 9,       "quota": 96},
+      {"name": "10-49",   "min": 10,   "max": 49,      "quota": 120},
+      {"name": "50-199",  "min": 50,   "max": 199,     "quota": 144},
+      {"name": "200-999", "min": 200,  "max": 999,     "quota": 160},
+      {"name": "1k-5k",   "min": 1000, "max": 4999,    "quota": 160},
+      {"name": "5k+",     "min": 5000, "max": null,    "quota": 120}
+    ],
+    "target_tags": [
+      "Roguelike", "Roguelite", "Deckbuilder", "Metroidvania", "Souls-like",
+      "Colony Sim", "Farming Sim", "City Builder", "Visual Novel", "Tower Defense",
+      "Action", "Adventure", "RPG", "Strategy", "Simulation",
+      "Indie", "Puzzle", "Platformer", "Shooter", "Racing"
+    ],
+    "per_tag_quota": 30,
+    "hard_fill_ratio": 0.25
+  },
+
+  "crawl": {
+    "reviews_max_pages_deep": 10,
+    "reviews_max_pages_shallow": 3,
+    "deep_review_threshold": 500,
+    "review_languages": ["all"],
+    "snapshot_keep_days": 90,
+    "ccu_enabled": true,
+    "steamspy_enabled": true
+  },
+
+  "filters": {
+    "exclude_types": ["dlc", "demo", "music", "video", "series", "hardware", "software"],
+    "exclude_adult": true,
+    "exclude_vr": true,
+    "min_signal": "reviews_or_tags"
+  }
+}

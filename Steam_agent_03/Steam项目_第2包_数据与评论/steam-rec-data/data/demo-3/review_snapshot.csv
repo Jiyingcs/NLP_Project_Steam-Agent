@@ -1,0 +1,4 @@
+﻿appid,snapshot_date,total_reviews,total_positive,total_negative,ratio_all,recent_total,recent_positive,ratio_recent,trend_delta,fetched_at
+100015,2026-11-20,40,29,11,0.725,1,1,1.0,0.275,2026-11-20T08:29:15Z
+100036,2026-11-20,241,119,122,0.4938,11,5,0.4545,-0.0393,2026-11-20T08:29:15Z
+100106,2026-11-20,1330,605,725,0.4549,66,30,0.4545,-0.0004,2026-11-20T08:29:15Z

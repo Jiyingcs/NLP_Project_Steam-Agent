@@ -1,0 +1,12 @@
+{
+  "appid": 570,
+  "language": "schinese",
+  "pages_this_run": 2,
+  "saved_reviews": 200,
+  "exhausted": false,
+  "csv": "C:\\Users\\lenovo\\Documents\\ChatGPT\\steam游戏推荐\\steam-rec-data\\data\\player-reviews\\570-schinese\\reviews.csv",
+  "source": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "filter": "recent",
+  "purchase_type": "all",
+  "off_topic_filtered": true
+}

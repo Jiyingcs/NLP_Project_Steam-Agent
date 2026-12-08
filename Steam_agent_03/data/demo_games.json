@@ -1,0 +1,699 @@
+[
+  {
+    "appid": 910000001,
+    "name": "雾岛漫游",
+    "description": "虚构演示：沿海岛线索缓慢探索，解决轻量环境谜题。",
+    "tags": [
+      "探索",
+      "解谜",
+      "慢节奏"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 4800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000001",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000001-1",
+        "appid": 910000001,
+        "text": "演示评论：可以自由探索岛上的小路，没有每日任务催促。",
+        "aspects": [
+          "探索",
+          "慢节奏"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000001/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000001-2",
+        "appid": 910000001,
+        "text": "演示评论：后段需要回访几个旧地点，介意重复路线的玩家应留意。",
+        "aspects": [
+          "探索",
+          "重复刷资源"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000001/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000002,
+    "name": "星港来信",
+    "description": "虚构演示：阅读星港居民的来信，探索不同区域并推进剧情。",
+    "tags": [
+      "探索",
+      "剧情",
+      "慢节奏"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 6800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000002",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000002-1",
+        "appid": 910000002,
+        "text": "演示评论：探索和剧情结合得很自然，阅读节奏由自己决定。",
+        "aspects": [
+          "探索",
+          "剧情",
+          "慢节奏"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000002/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000002-2",
+        "appid": 910000002,
+        "text": "演示评论：文字量大，想持续操作的玩家可能觉得节奏慢。",
+        "aspects": [
+          "剧情",
+          "慢节奏"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000002/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000003,
+    "name": "岛屿手记",
+    "description": "虚构演示：经营小岛农场，采集资源并探索像素风村落。",
+    "tags": [
+      "探索",
+      "经营",
+      "慢节奏",
+      "像素风",
+      "重复刷资源"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 4200,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000003",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000003-1",
+        "appid": 910000003,
+        "text": "演示评论：经营和探索可以交替进行，像素风画面很放松。",
+        "aspects": [
+          "经营",
+          "探索",
+          "像素风"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000003/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000003-2",
+        "appid": 910000003,
+        "text": "演示评论：升级建筑需要反复采集同一类资源，后期重复劳动较多。",
+        "aspects": [
+          "重复刷资源",
+          "经营"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000003/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000004,
+    "name": "森林守望",
+    "description": "虚构演示：在可暂停的关卡中布置防线，运用塔防与策略。",
+    "tags": [
+      "塔防",
+      "策略",
+      "慢节奏"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 5800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000004",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000004-1",
+        "appid": 910000004,
+        "text": "演示评论：塔防关卡可以暂停，主要考验布局，不需要高强度操作。",
+        "aspects": [
+          "塔防",
+          "策略",
+          "高强度操作",
+          "战斗"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000004/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000004-2",
+        "appid": 910000004,
+        "text": "演示评论：后面的塔防关卡难度升高，需要多次调整阵型。",
+        "aspects": [
+          "塔防",
+          "难度"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000004/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "light"
+  },
+  {
+    "appid": 910000005,
+    "name": "齿轮堡垒",
+    "description": "虚构演示：搭建机械炮塔，可独自或合作挑战实时防守关卡。",
+    "tags": [
+      "塔防",
+      "策略",
+      "合作",
+      "高强度操作"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "modes": [
+      "singleplayer",
+      "multiplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 7900,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000005",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000005-1",
+        "appid": 910000005,
+        "text": "演示评论：塔防与合作元素丰富，尝试不同机械组合很有趣。",
+        "aspects": [
+          "塔防",
+          "合作",
+          "策略",
+          "战斗"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000005/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000005-2",
+        "appid": 910000005,
+        "text": "演示评论：高波次需要频繁切换部署，操作压力较大。",
+        "aspects": [
+          "高强度操作",
+          "难度"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000005/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "light"
+  },
+  {
+    "appid": 910000006,
+    "name": "赤焰竞技",
+    "description": "虚构演示：以快速移动和精确操作为核心的多人竞技场。",
+    "tags": [
+      "动作",
+      "高强度操作"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "modes": [
+      "multiplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 12500,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000006",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000006-1",
+        "appid": 910000006,
+        "text": "演示评论：多人竞技节奏紧凑，动作反馈直接。",
+        "aspects": [
+          "动作",
+          "高强度操作",
+          "战斗"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000006/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000006-2",
+        "appid": 910000006,
+        "text": "演示评论：新玩家需要练习，无法暂停，操作压力较高。",
+        "aspects": [
+          "高强度操作",
+          "难度"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000006/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "core"
+  },
+  {
+    "appid": 910000007,
+    "name": "静谧书屋",
+    "description": "虚构演示：整理书页中的线索，以轻量解谜阅读温和的故事。",
+    "tags": [
+      "解谜",
+      "剧情",
+      "慢节奏"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 3200,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000007",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000007-1",
+        "appid": 910000007,
+        "text": "演示评论：解谜不需要手速，慢慢读故事很适合放松。",
+        "aspects": [
+          "解谜",
+          "剧情",
+          "慢节奏"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000007/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000007-2",
+        "appid": 910000007,
+        "text": "演示评论：流程较短，追求长线游玩的玩家可能不够尽兴。",
+        "aspects": [
+          "剧情",
+          "流程长度"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000007/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000008,
+    "name": "遗迹远征",
+    "description": "虚构演示：探索遗迹、战斗并重复收集装备，可单人或联机。",
+    "tags": [
+      "探索",
+      "动作",
+      "重复刷资源"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "modes": [
+      "singleplayer",
+      "multiplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 9800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000008",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000008-1",
+        "appid": 910000008,
+        "text": "演示评论：遗迹探索路线多，动作战斗和收集很充实。",
+        "aspects": [
+          "探索",
+          "动作",
+          "战斗"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000008/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000008-2",
+        "appid": 910000008,
+        "text": "演示评论：装备升级要求重复刷资源，同一副本需要多次挑战。",
+        "aspects": [
+          "重复刷资源"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000008/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "core"
+  },
+  {
+    "appid": 910000009,
+    "name": "云端拼图",
+    "description": "虚构演示：在云端场景中完成轻量空间拼图，仅提供英语文本。",
+    "tags": [
+      "解谜",
+      "慢节奏"
+    ],
+    "languages": [
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 2500,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000009",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000009-1",
+        "appid": 910000009,
+        "text": "演示评论：空间拼图清晰，慢节奏关卡适合短时间游玩。",
+        "aspects": [
+          "解谜",
+          "慢节奏"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000009/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000009-2",
+        "appid": 910000009,
+        "text": "演示评论：目前演示资料只标注英语，中文支持未知。",
+        "aspects": [
+          "语言"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000009/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000010,
+    "name": "星河航线",
+    "description": "虚构演示：规划长途航线并探索星系，以策略决策推进。",
+    "tags": [
+      "探索",
+      "策略"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 16800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000010",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000010-1",
+        "appid": 910000010,
+        "text": "演示评论：探索星系与航线策略结合得好，可自行规划目标。",
+        "aspects": [
+          "探索",
+          "策略"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000010/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000010-2",
+        "appid": 910000010,
+        "text": "演示评论：初期需要学习较多系统，入门时间较长。",
+        "aspects": [
+          "难度",
+          "策略"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000010/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000011,
+    "name": "双人修理铺",
+    "description": "虚构演示：两位玩家配合搬运工具、修复机械并解决谜题。",
+    "tags": [
+      "合作",
+      "解谜"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "mac"
+    ],
+    "modes": [
+      "multiplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": 3800,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000011",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000011-1",
+        "appid": 910000011,
+        "text": "演示评论：合作分工明确，适合朋友一起解谜。",
+        "aspects": [
+          "合作",
+          "解谜"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000011/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000011-2",
+        "appid": 910000011,
+        "text": "演示评论：需要两人配合，演示资料没有单机模式。",
+        "aspects": [
+          "合作"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000011/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  },
+  {
+    "appid": 910000012,
+    "name": "月面档案",
+    "description": "虚构演示：在月面基地寻找档案并梳理剧情，价格快照缺失。",
+    "tags": [
+      "探索",
+      "剧情"
+    ],
+    "languages": [
+      "简体中文",
+      "英语"
+    ],
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "modes": [
+      "singleplayer"
+    ],
+    "store_url": "",
+    "edition": "标准版（演示）",
+    "region": "CN",
+    "currency": "CNY",
+    "price_minor": null,
+    "price_checked_at": "2026-11-16T00:00:00+00:00",
+    "price_source": "demo://catalogue/910000012",
+    "source_kind": "demo",
+    "reviews": [
+      {
+        "evidence_id": "demo-910000012-1",
+        "appid": 910000012,
+        "text": "演示评论：档案线索与探索路线相互关联，剧情有悬念。",
+        "aspects": [
+          "探索",
+          "剧情"
+        ],
+        "sentiment": "positive",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000012/1",
+        "source_kind": "demo"
+      },
+      {
+        "evidence_id": "demo-910000012-2",
+        "appid": 910000012,
+        "text": "演示评论：部分区域较暗，方向提示有限。",
+        "aspects": [
+          "探索",
+          "难度"
+        ],
+        "sentiment": "negative",
+        "created_at": "2026-11-15T00:00:00+00:00",
+        "source": "demo://reviews/910000012/2",
+        "source_kind": "demo"
+      }
+    ],
+    "combat": "none"
+  }
+]

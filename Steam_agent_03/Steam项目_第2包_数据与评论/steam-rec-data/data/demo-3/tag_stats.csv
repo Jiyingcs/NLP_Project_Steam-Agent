@@ -1,0 +1,20 @@
+﻿tag,n_games,idf,n_games_in_sample
+Farming Sim,3,0.0,3
+Visual Novel,3,0.0,3
+Racing,3,0.0,3
+Adventure,2,0.4055,2
+Simulation,2,0.4055,2
+Metroidvania,2,0.4055,2
+Strategy,2,0.4055,2
+Deckbuilder,2,0.4055,2
+Roguelike,2,0.4055,2
+Puzzle,2,0.4055,2
+Roguelite,2,0.4055,2
+RPG,1,1.0986,1
+Indie,1,1.0986,1
+City Builder,1,1.0986,1
+Colony Sim,1,1.0986,1
+Shooter,1,1.0986,1
+Platformer,1,1.0986,1
+Souls-like,1,1.0986,1
+Action,1,1.0986,1

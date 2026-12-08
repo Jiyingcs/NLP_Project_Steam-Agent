@@ -1,0 +1,4 @@
+﻿appid,name,type,review_count,tag_count,tag_names,tags,is_adult,is_vr,has_schinese,price_cny,genres,unavailable,review_bucket,sample_layer
+570,Dota 2,game,14374.0,7.0,Free to Play|MOBA|Multiplayer|Strategy|eSports|Team-Based|Competitive,Free to Play:1|MOBA:1|Multiplayer:1|Strategy:1|eSports:1|Team-Based:1|Competitive:1,False,False,True,0.0,动作|策略|免费开玩,False,5k+,tag:Strategy
+227300,Euro Truck Simulator 2,game,797101.0,7.0,Driving|Transportation|Simulation|Open World|Automobile Sim|Realistic|Moddable,Driving:1|Transportation:1|Simulation:1|Open World:1|Automobile Sim:1|Realistic:1|Moddable:1,False,False,True,23.24,独立|模拟,False,5k+,tag:Simulation
+4435490,Call of Duty®: Modern Warfare® 4,game,12600.0,7.0,Shooter|Action|FPS|Multiplayer|Singleplayer|Cinematic|First-Person,Shooter:1|Action:1|FPS:1|Multiplayer:1|Singleplayer:1|Cinematic:1|First-Person:1,False,False,True,298.0,动作,False,5k+,tag:Action
